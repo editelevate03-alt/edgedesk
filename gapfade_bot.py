@@ -75,6 +75,8 @@ def main():
     if now.weekday() >= 5:
         return
     today = now.date().isoformat()
+    if now.hour * 60 + now.minute < 8 * 60 + 30:
+        log("started before 8:30 AM IST (early/stray scheduled run) - exiting so it does not block the real 9:05 start"); return
     if now.hour * 60 + now.minute > 9 * 60 + 50 and not s["days"].get(today, {}).get("open"):
         log("started after 9:50 AM IST (late scheduled run) - the gap-fade window has passed, exiting quietly")
         return

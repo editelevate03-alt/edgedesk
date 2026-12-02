@@ -127,6 +127,8 @@ def main():
     today = now.date().isoformat()
     if now.weekday() >= 5:
         log("weekend - nothing to do"); return
+    if now.hour * 60 + now.minute < 8 * 60 + 30:
+        log("started before 8:30 AM IST (early/stray scheduled run) - exiting so it does not block the real 9:05 start"); return
     if now.hour * 60 + now.minute > LAST_ENTRY_MIN and today_has_no_entry(state, now):
         log("started after 1:00 PM IST (late scheduled run) - no new trades possible today, exiting quietly"); return
     day = state.setdefault("days", {}).setdefault(today, {})
