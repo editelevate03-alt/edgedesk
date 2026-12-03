@@ -9,6 +9,16 @@
    "news_agrees": true,
    "global_score": 8,
    "global_agrees": null
+  },
+  {
+   "date": "2026-12-03",
+   "cp": -1,
+   "reason": "protected stop hit - profit kept (never let a profit become a loss)",
+   "est_pnl": 377.0,
+   "news_mood": -43,
+   "news_agrees": true,
+   "global_score": -12,
+   "global_agrees": null
   }
  ],
  "days": {
@@ -66,6 +76,37 @@
     "War / geopolitics"
    ],
    "global_score": 1
+  },
+  "2026-12-03": {
+   "hello": true,
+   "news_mood": -43,
+   "news_events": [
+    "RBI policy",
+    "US Fed",
+    "War / geopolitics"
+   ],
+   "global_score": -12,
+   "range_hi": 64084.0,
+   "range_lo": 63567.8984375,
+   "entry": {
+    "time": "2026-12-03T09:45:00+05:30",
+    "cp": -1,
+    "S": 63532.8984375,
+    "stop_idx": 64084.0,
+    "tgt_idx": 62500.6953125,
+    "K": 59800,
+    "prem": 64.42207803694328,
+    "iv": 15.2524995803833,
+    "exp": "2026-12-29T15:30:00+05:30"
+   },
+   "be_sent": true,
+   "exit": {
+    "reason": "protected stop hit - profit kept (never let a profit become a loss)",
+    "index": 63231.099609375,
+    "est_pnl": 377.0,
+    "time": "2026-12-03T13:15:42.232334+05:30"
+   },
+   "summary": true
   }
  }
 }
