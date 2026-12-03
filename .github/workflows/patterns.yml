@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "edgedesk-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/pattern_lab.json data/pattern_lab.md data/pattern_state.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/pattern_lab.json data/pattern_lab.md data/pattern_state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet && exit 0
           git commit -m "Pattern lab $(date -u +'%Y-%m-%d')"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && exit 0; sleep $((i * 5)); done
