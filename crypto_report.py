@@ -7,7 +7,9 @@ import bot
 from bot import fetch, log
 
 coin = os.getenv("COIN", "CRO-USD")
-inr = os.getenv("FX", "INR=X")
+CUR = os.getenv("CUR", "INR").upper()
+inr = {"INR": "INR=X", "EUR": "EUR=X", "USD": None}.get(CUR, "INR=X")
+SYM = {"INR": "₹", "EUR": "€", "USD": "$"}.get(CUR, "₹")
 
 
 def daily(t):
@@ -16,9 +18,9 @@ def daily(t):
 
 c, b = daily(coin), daily("BTC-USD")
 try:
-    fx = float(daily(inr).iloc[-1])
+    fx = float(daily(inr).iloc[-1]) if inr else 1.0
 except Exception:
-    fx = 88.0
+    fx = {"INR": 88.0, "EUR": 0.86}.get(CUR, 1.0)
 r = np.log(c).diff().dropna()
 last = float(c.iloc[-1])
 ma50, ma200 = c.rolling(50).mean().iloc[-1], c.rolling(200).mean().iloc[-1]
@@ -52,12 +54,12 @@ print("CRYPTO_JSON=" + json.dumps(bot.clean(out)))
 
 
 def easy(o):
-    rs = lambda usd: f"₹{usd * o['fx']:,.2f}"
+    rs = lambda usd: f"{SYM}{usd * o['fx']:,.4f}" if usd * o["fx"] < 1 else f"{SYM}{usd * o['fx']:,.2f}"
     name = o["coin"].replace("-USD", "")
     trend_down = o["price"] < o["ma50"] and o["price"] < o["ma200"]
     lo5, lo25, mid, hi75, hi95 = o["range_1y"]
     L = [f"🪙 <b>{name} - simple report</b> ({o['date']})", "",
-         f"💰 <b>Price today:</b> {rs(o['price'])} (${o['price']:.4f})",
+         f"💰 <b>Price today:</b> {rs(o['price'])}" + (f" (${o['price']:.4f})" if CUR != "USD" else ""),
          f"📉 1 year ago it was about 3x higher: down <b>{o['chg_1y']}%</b> in 1 year, {o['chg_30d']}% in 1 month."
          if o["chg_1y"] and o["chg_1y"] < 0 else f"📈 Up {o['chg_1y']}% in 1 year.",
          f"🏔️ Highest ever: {rs(o['ath'])} ({o['ath_date'][:4]}). Today it is <b>{abs(o['below_ath'])}% below</b> that.", "",
@@ -78,7 +80,7 @@ def easy(o):
          "✋ " + ("Don't buy now - wait until the price climbs back above " + rs(o["ma50"])
                  + " AND Bitcoin is back above its 200-day line." if trend_down else "Trend is up - only small money, with a stop."),
          "💸 If you still buy: only money you can lose fully (1-2% of savings).",
-         "🧾 India tax: 30% on crypto profit + 1% TDS on every sale, losses can't be adjusted.",
+         ("🧾 India tax: 30% on crypto profit + 1% TDS on every sale, losses can't be adjusted." if CUR == "INR" else "🧾 Remember: crypto profits are taxed - check your country's rules."),
          "🏆 Your NIFTY SIP and the gap-fade bot have better odds than this coin.",
          "<i>Not investment advice.</i>"]
     return "\n".join(L)
