@@ -5,6 +5,9 @@ on:
       coin:
         description: "Yahoo symbol, e.g. CRO-USD, BTC-USD"
         default: "CRO-USD"
+      telegram:
+        description: "1 = send easy report to Telegram"
+        default: "1"
 permissions:
   contents: read
 jobs:
@@ -21,3 +24,6 @@ jobs:
       - run: python crypto_report.py
         env:
           COIN: ${{ github.event.inputs.coin }}
+          SEND_TG: ${{ github.event.inputs.telegram }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -49,3 +49,45 @@ out = dict(coin=coin, date=str(c.index[-1].date()), price=last, inr=last * fx, m
            p_half=round(float((sims < 0.5 * last).mean() * 100)), range_1y=[float(x) for x in q], fx=fx,
            btc=float(b.iloc[-1]), btc_vs_ma200=round((float(b.iloc[-1]) / float(b.rolling(200).mean().iloc[-1]) - 1) * 100, 1))
 print("CRYPTO_JSON=" + json.dumps(bot.clean(out)))
+
+
+def easy(o):
+    rs = lambda usd: f"₹{usd * o['fx']:,.2f}"
+    name = o["coin"].replace("-USD", "")
+    trend_down = o["price"] < o["ma50"] and o["price"] < o["ma200"]
+    lo5, lo25, mid, hi75, hi95 = o["range_1y"]
+    L = [f"🪙 <b>{name} - simple report</b> ({o['date']})", "",
+         f"💰 <b>Price today:</b> {rs(o['price'])} (${o['price']:.4f})",
+         f"📉 1 year ago it was about 3x higher: down <b>{o['chg_1y']}%</b> in 1 year, {o['chg_30d']}% in 1 month."
+         if o["chg_1y"] and o["chg_1y"] < 0 else f"📈 Up {o['chg_1y']}% in 1 year.",
+         f"🏔️ Highest ever: {rs(o['ath'])} ({o['ath_date'][:4]}). Today it is <b>{abs(o['below_ath'])}% below</b> that.", "",
+         "<b>What is happening (easy words)</b>",
+         ("🔴 The price is going DOWN. It is below its 50-day and 200-day average lines - like a ball still rolling downhill."
+          if trend_down else "🟢 The price is above its average lines - the trend is up."),
+         (f"😮 It fell very fast (RSI {o['rsi']}). A small bounce can come, but a bounce in a falling coin is NOT a buy signal."
+          if o["rsi"] < 30 else f"RSI {o['rsi']} - normal."),
+         f"₿ It moves with Bitcoin (link {o['corr_btc']}). Bitcoin itself is {o['btc_vs_ma200']}% vs its 200-day line"
+         + (" - the whole crypto market is weak now." if o["btc_vs_ma200"] < 0 else " - crypto market is healthy."),
+         f"🎢 Very risky: it can swing about {o['vol_1y']:.0f}% in a year. Once it fell {abs(o['max_drawdown'])}% from the top.", "",
+         "<b>Past years</b>: " + " · ".join(f"{y}: {v:+.0f}%" for y, v in o["yearly"].items()), "",
+         "<b>Where can it be in 1 year?</b> (computer replayed its real past moves 20,000 times - a RANGE, not a promise)",
+         f"😟 Bad case: {rs(lo25)}  ·  🙂 Middle: <b>{rs(mid)}</b>  ·  😀 Good case: {rs(hi75)}",
+         f"Extreme: as low as {rs(lo5)} or as high as {rs(hi95)}",
+         f"Chance higher than today: <b>{o['p_up_1y']}%</b> · double: {o['p_double']}% · half: {o['p_half']}%", "",
+         "<b>My advice in simple words</b>",
+         "✋ " + ("Don't buy now - wait until the price climbs back above " + rs(o["ma50"])
+                 + " AND Bitcoin is back above its 200-day line." if trend_down else "Trend is up - only small money, with a stop."),
+         "💸 If you still buy: only money you can lose fully (1-2% of savings).",
+         "🧾 India tax: 30% on crypto profit + 1% TDS on every sale, losses can't be adjusted.",
+         "🏆 Your NIFTY SIP and the gap-fade bot have better odds than this coin.",
+         "<i>Not investment advice.</i>"]
+    return "\n".join(L)
+
+
+if os.getenv("SEND_TG") == "1":
+    try:
+        st = json.loads((bot.DATA / "state.json").read_text())
+    except Exception:
+        st = {}
+    os.environ["EDGEDESK_CHAT"] = bot.find_chat_id(st)
+    print("telegram:", bot.telegram(easy(out)))
