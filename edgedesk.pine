@@ -1,0 +1,49 @@
+//@version=5
+// EdgeDesk levels for TradingView (free account is enough). Shows the SAME rules our Telegram bots use,
+// live on your TradingView chart. Info only - not investment advice.
+//   • Opening range (9:15-9:30) high/low  -> NIFTY spread bot / ORB idea (use on a 5-min chart)
+//   • Gap-fade target = yesterday's close   (intraday, use on a 5-min chart)
+//   • 200-day average (green above = uptrend, red below = downtrend) -> analyser rule "don't buy below it"
+//   • 🟡 Big-drop bounce marker: day fell > 5% while above the 200-day average (pattern lab, not proven)
+//   • 8% stop line for the latest big-drop signal
+indicator("EdgeDesk levels", overlay = true, max_labels_count = 100)
+
+showOR   = input.bool(true, "Opening range 9:15-9:30")
+showGap  = input.bool(true, "Gap-fade target (yesterday's close)")
+showMA   = input.bool(true, "200-day average")
+showDrop = input.bool(true, "Big-drop bounce markers (yellow, not proven)")
+
+// ---- daily values (work on any timeframe) ----
+dClose1 = request.security(syminfo.tickerid, "D", close[1], lookahead = barmerge.lookahead_on)
+ma200   = request.security(syminfo.tickerid, "D", ta.sma(close, 200)[1], lookahead = barmerge.lookahead_on)
+dRet    = request.security(syminfo.tickerid, "D", close / close[1] - 1, lookahead = barmerge.lookahead_off)
+dUp     = request.security(syminfo.tickerid, "D", close > ta.sma(close, 200), lookahead = barmerge.lookahead_off)
+
+// ---- opening range (intraday charts) ----
+inOR = not na(time(timeframe.period, "0915-0930", "Asia/Kolkata"))
+var float orHi = na
+var float orLo = na
+newDay = ta.change(time("D")) != 0
+if newDay
+    orHi := na
+    orLo := na
+if inOR and timeframe.isintraday
+    orHi := na(orHi) ? high : math.max(orHi, high)
+    orLo := na(orLo) ? low : math.min(orLo, low)
+
+plot(showOR and timeframe.isintraday ? orHi : na, "Range high", color.new(color.teal, 0), 2, plot.style_linebr)
+plot(showOR and timeframe.isintraday ? orLo : na, "Range low", color.new(color.orange, 0), 2, plot.style_linebr)
+plot(showGap and timeframe.isintraday ? dClose1 : na, "Gap-fade target (prev close)", color.new(color.gray, 0), 1, plot.style_linebr)
+plot(showMA ? ma200 : na, "200-day avg", close > ma200 ? color.new(color.green, 0) : color.new(color.red, 0), 2)
+
+// ---- big-drop bounce (daily chart) ----
+drop = timeframe.isdaily and dRet < -0.05 and close[1] > ta.sma(close, 200)[1]
+plotshape(showDrop and drop, "Big-drop bounce (yellow)", shape.triangleup, location.belowbar, color.new(color.yellow, 0), size = size.small, text = "🟡")
+var float stopLine = na
+if drop
+    stopLine := close * 0.92
+plot(showDrop and timeframe.isdaily ? stopLine : na, "8% stop for last signal", color.new(color.red, 40), 1, plot.style_linebr)
+
+alertcondition(timeframe.isintraday and ta.crossover(close, orHi), "Breakout above opening range", "EdgeDesk: price closed above the 9:15-9:30 range")
+alertcondition(timeframe.isintraday and ta.crossunder(close, orLo), "Breakdown below opening range", "EdgeDesk: price closed below the 9:15-9:30 range")
+alertcondition(drop, "Big-drop bounce (yellow)", "EdgeDesk: fell >5% in an uptrend - yellow pattern, not proven")

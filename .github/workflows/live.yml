@@ -1,7 +1,7 @@
 name: EdgeDesk website refresher (market hours)
 
 on:
-  workflow_dispatch:   # started automatically at ~9:05 IST; refreshes the website every 15 min until 15:35 IST
+  workflow_dispatch:   # started automatically at ~9:05 IST; refreshes the website every 5 min until 15:35 IST
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Refresh every 15 minutes until 15:35 IST
+      - name: Refresh every 5 minutes until 15:35 IST
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -38,5 +38,5 @@ jobs:
               git commit -q -m "Live refresh $(TZ=Asia/Kolkata date +'%H:%M IST')"
               git pull -q --rebase --autostash -X theirs && git push -q || true
             fi
-            sleep 900
+            sleep 300
           done

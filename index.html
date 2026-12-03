@@ -115,6 +115,17 @@ body.locked main,body.locked header{visibility:hidden}
 </header>
 
 <main class="wrap">
+  <section id="tape" style="padding:6px 0">
+    <div class="small" style="margin-bottom:4px">🌍 <b>Live global cues</b> (TradingView, updates every second) - they move NIFTY's opening gap</div>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+    {"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"},
+     {"proName":"FX_IDC:USDINR","title":"USD/INR"},{"proName":"TVC:USOIL","title":"Crude oil"},
+     {"proName":"OANDA:XAUUSD","title":"Gold"},{"proName":"TVC:DXY","title":"Dollar index"},
+     {"proName":"TVC:US10Y","title":"US 10Y yield"},{"proName":"TVC:NI225","title":"Nikkei"},{"proName":"TVC:HSI","title":"Hang Seng"}],
+     "showSymbolLogo":true,"isTransparent":false,"displayMode":"adaptive","colorTheme":"dark","locale":"en"}
+    </script></div>
+  </section>
   <div class="notice"><b>Paper trading only · Not investment advice.</b> Signals are not guaranteed and can lose money. Backtests do not predict the future. Every idea has a stop-loss and uses 1% risk. Practise on paper first.</div>
   <div id="halt"></div>
   <div class="kpis" id="kpis"></div>
