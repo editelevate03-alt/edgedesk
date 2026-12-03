@@ -1,0 +1,42 @@
+name: EdgeDesk NIFTY spread bot
+
+on:
+  schedule:
+    - cron: "50 3 * * 1-5"   # 09:20 IST Mon-Fri (the 9:05 scheduled task also starts it)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edgedesk-spread
+  cancel-in-progress: false
+
+jobs:
+  spread:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Watch NIFTY and send spread alerts
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SPREAD_CAPITAL: "20000"
+        run: python spread_bot.py
+      - name: Save the spread record
+        if: always()
+        run: |
+          git config user.name "edgedesk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash -q || true
+          git add data/spread_state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "NIFTY spread record $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && exit 0; sleep $((i * 5)); done
+          exit 1

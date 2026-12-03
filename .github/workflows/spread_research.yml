@@ -1,0 +1,35 @@
+name: EdgeDesk NIFTY spread backtest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "33 13 * * 5"    # Fridays 19:03 IST - re-test every week with fresh data
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Backtest the NIFTY debit spread
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python spread_research.py
+      - name: Save the result
+        run: |
+          git config user.name "edgedesk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/spread_research.json
+          git diff --cached --quiet && exit 0
+          git commit -m "NIFTY spread backtest $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && exit 0; sleep $((i * 5)); done
+          exit 1
