@@ -32,6 +32,11 @@ MONTH_FLOOR = float(os.getenv("GAPFADE_MONTH_FLOOR", "1600"))   # stop for the m
 MAX_RISK = 0.02 * CAPITAL       # Sperandeo rule 3: a stop-out costs at most 2% of capital (Rs 40 on Rs 2,000)
 EXIT_MIN = 15 * 60 + 10
 END_MIN = 15 * 60 + 20
+# GitHub stops a run after ~6 hours: always send the exit message before that cut-off
+_t0 = datetime.now(IST)
+_DEADLINE = _t0.hour * 60 + _t0.minute + 340
+EXIT_MIN = min(EXIT_MIN, _DEADLINE)
+END_MIN = min(END_MIN, _DEADLINE + 5)
 
 
 def now_ist():

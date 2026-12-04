@@ -35,6 +35,11 @@ STATE = bot.DATA / "orb_state.json"
 END_MIN = 15 * 60 + 20
 LAST_ENTRY_MIN = 13 * 60
 EXIT_MIN = 15 * 60 + 15
+# GitHub stops a run after ~6 hours: always send the exit message before that cut-off
+_t0 = datetime.now(IST)
+_DEADLINE = _t0.hour * 60 + _t0.minute + 340
+EXIT_MIN = min(EXIT_MIN, _DEADLINE)
+END_MIN = min(END_MIN, _DEADLINE + 5)
 
 
 def now_ist():
