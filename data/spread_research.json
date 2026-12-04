@@ -1,42 +1,32 @@
 {
- "generated": "03 Dec 2026 13:14 IST",
+ "generated": "05 Dec 2026 03:04 IST",
  "lot": 65,
  "cost_per_trade": 295,
  "verdict": "RED",
  "tests": {
   "5min_60d_filters": {
    "summary": {
-    "trades": 43,
+    "trades": 44,
     "win": 23,
-    "avg": -196,
-    "total": -8433,
+    "avg": -198,
+    "total": -8694,
     "worst": -654,
     "best": 724,
-    "max_dd": -8433,
-    "t": -3.89
+    "max_dd": -8694,
+    "t": -4.0
    },
    "verdict": "RED",
    "days": 60,
    "trades": [
     {
-     "date": "2026-09-04",
-     "side": "CALL",
-     "entry": "09:55",
-     "K": 23950,
-     "debit": 24.3,
-     "exit": 24.1,
-     "why": "back in range",
-     "pnl": -307
-    },
-    {
      "date": "2026-09-07",
      "side": "PUT",
-     "entry": "09:50",
+     "entry": "09:55",
      "K": 23800,
-     "debit": 20.3,
+     "debit": 20.4,
      "exit": 19.8,
      "why": "back in range",
-     "pnl": -325
+     "pnl": -331
     },
     {
      "date": "2026-09-09",
@@ -126,7 +116,7 @@
      "debit": 22.7,
      "exit": 34.3,
      "why": "time",
-     "pnl": 463
+     "pnl": 464
     },
     {
      "date": "2026-09-30",
@@ -153,10 +143,10 @@
      "side": "CALL",
      "entry": "09:30",
      "K": 22600,
-     "debit": 23.2,
+     "debit": 23.1,
      "exit": 21.6,
      "why": "back in range",
-     "pnl": -403
+     "pnl": -398
     },
     {
      "date": "2026-10-07",
@@ -226,7 +216,7 @@
      "debit": 22.1,
      "exit": 28.4,
      "why": "time",
-     "pnl": 112
+     "pnl": 116
     },
     {
      "date": "2026-10-21",
@@ -306,7 +296,7 @@
      "debit": 23.9,
      "exit": 23.0,
      "why": "back in range",
-     "pnl": -348
+     "pnl": -349
     },
     {
      "date": "2026-11-05",
@@ -373,10 +363,10 @@
      "side": "CALL",
      "entry": "09:55",
      "K": 25300,
-     "debit": 23.9,
+     "debit": 24.0,
      "exit": 22.7,
      "why": "back in range",
-     "pnl": -375
+     "pnl": -379
     },
     {
      "date": "2026-11-20",
@@ -436,7 +426,7 @@
      "debit": 24.4,
      "exit": 23.1,
      "why": "back in range",
-     "pnl": -376
+     "pnl": -377
     },
     {
      "date": "2026-12-02",
@@ -447,33 +437,43 @@
      "exit": 23.8,
      "why": "time",
      "pnl": -248
+    },
+    {
+     "date": "2026-12-03",
+     "side": "PUT",
+     "entry": "09:55",
+     "K": 25650,
+     "debit": 23.1,
+     "exit": 25.1,
+     "why": "time",
+     "pnl": -161
+    },
+    {
+     "date": "2026-12-04",
+     "side": "CALL",
+     "entry": "10:15",
+     "K": 25700,
+     "debit": 25.3,
+     "exit": 23.6,
+     "why": "back in range",
+     "pnl": -405
     }
    ]
   },
   "5min_60d_nofilter": {
    "summary": {
-    "trades": 46,
-    "win": 20,
-    "avg": -220,
-    "total": -10099,
-    "worst": -654,
+    "trades": 47,
+    "win": 21,
+    "avg": -225,
+    "total": -10571,
+    "worst": -801,
     "best": 724,
-    "max_dd": -10099,
-    "t": -4.59
+    "max_dd": -10571,
+    "t": -4.62
    },
    "verdict": "RED",
    "days": 60,
    "trades": [
-    {
-     "date": "2026-09-04",
-     "side": "CALL",
-     "entry": "09:55",
-     "K": 23950,
-     "debit": 24.3,
-     "exit": 24.1,
-     "why": "back in range",
-     "pnl": -307
-    },
     {
      "date": "2026-09-07",
      "side": "PUT",
@@ -582,7 +582,7 @@
      "debit": 22.7,
      "exit": 34.3,
      "why": "time",
-     "pnl": 463
+     "pnl": 464
     },
     {
      "date": "2026-09-30",
@@ -609,10 +609,10 @@
      "side": "CALL",
      "entry": "09:30",
      "K": 22600,
-     "debit": 23.2,
+     "debit": 23.1,
      "exit": 21.6,
      "why": "back in range",
-     "pnl": -403
+     "pnl": -398
     },
     {
      "date": "2026-10-07",
@@ -682,7 +682,7 @@
      "debit": 22.1,
      "exit": 28.4,
      "why": "time",
-     "pnl": 112
+     "pnl": 116
     },
     {
      "date": "2026-10-21",
@@ -762,7 +762,7 @@
      "debit": 23.9,
      "exit": 23.0,
      "why": "back in range",
-     "pnl": -348
+     "pnl": -349
     },
     {
      "date": "2026-11-05",
@@ -912,7 +912,7 @@
      "debit": 24.4,
      "exit": 23.1,
      "why": "back in range",
-     "pnl": -376
+     "pnl": -377
     },
     {
      "date": "2026-12-02",
@@ -923,63 +923,43 @@
      "exit": 23.8,
      "why": "time",
      "pnl": -248
+    },
+    {
+     "date": "2026-12-03",
+     "side": "PUT",
+     "entry": "09:35",
+     "K": 25700,
+     "debit": 22.5,
+     "exit": 27.3,
+     "why": "time",
+     "pnl": 14
+    },
+    {
+     "date": "2026-12-04",
+     "side": "PUT",
+     "entry": "10:00",
+     "K": 25500,
+     "debit": 22.8,
+     "exit": 15.0,
+     "why": "back in range",
+     "pnl": -801
     }
    ]
   },
   "1h_2y_filters": {
    "summary": {
-    "trades": 321,
+    "trades": 325,
     "win": 20,
-    "avg": -258,
-    "total": -82688,
+    "avg": -261,
+    "total": -84826,
     "worst": -865,
     "best": 775,
-    "max_dd": -83451,
-    "t": -13.28
+    "max_dd": -84899,
+    "t": -13.76
    },
    "verdict": "RED",
-   "days": 723,
+   "days": 726,
    "trades": [
-    {
-     "date": "2026-06-05",
-     "side": "PUT",
-     "entry": "12:15",
-     "K": 23350,
-     "debit": 23.7,
-     "exit": 22.0,
-     "why": "time",
-     "pnl": -404
-    },
-    {
-     "date": "2026-06-10",
-     "side": "CALL",
-     "entry": "11:15",
-     "K": 23400,
-     "debit": 24.7,
-     "exit": 21.3,
-     "why": "back in range",
-     "pnl": -514
-    },
-    {
-     "date": "2026-06-11",
-     "side": "CALL",
-     "entry": "11:15",
-     "K": 23300,
-     "debit": 23.9,
-     "exit": 17.9,
-     "why": "back in range",
-     "pnl": -685
-    },
-    {
-     "date": "2026-06-17",
-     "side": "CALL",
-     "entry": "10:15",
-     "K": 24100,
-     "debit": 24.1,
-     "exit": 22.6,
-     "why": "back in range",
-     "pnl": -392
-    },
     {
      "date": "2026-06-19",
      "side": "PUT",
@@ -1041,14 +1021,34 @@
      "pnl": -169
     },
     {
-     "date": "2026-07-17",
+     "date": "2026-07-13",
      "side": "CALL",
      "entry": "11:15",
-     "K": 24300,
-     "debit": 22.8,
-     "exit": 26.1,
+     "K": 24200,
+     "debit": 22.0,
+     "exit": 23.5,
      "why": "time",
-     "pnl": -81
+     "pnl": -195
+    },
+    {
+     "date": "2026-07-15",
+     "side": "PUT",
+     "entry": "12:15",
+     "K": 24050,
+     "debit": 22.6,
+     "exit": 21.1,
+     "why": "back in range",
+     "pnl": -391
+    },
+    {
+     "date": "2026-07-17",
+     "side": "CALL",
+     "entry": "10:15",
+     "K": 24250,
+     "debit": 24.5,
+     "exit": 29.6,
+     "why": "time",
+     "pnl": 32
     },
     {
      "date": "2026-07-22",
@@ -1146,9 +1146,9 @@
      "entry": "12:15",
      "K": 24250,
      "debit": 24.4,
-     "exit": 22.0,
+     "exit": 22.1,
      "why": "back in range",
-     "pnl": -452
+     "pnl": -446
     },
     {
      "date": "2026-08-24",
@@ -1248,7 +1248,7 @@
      "debit": 24.2,
      "exit": 23.7,
      "why": "time",
-     "pnl": -328
+     "pnl": -327
     },
     {
      "date": "2026-09-24",
@@ -1266,9 +1266,9 @@
      "entry": "10:15",
      "K": 22800,
      "debit": 20.2,
-     "exit": 23.0,
+     "exit": 23.1,
      "why": "time",
-     "pnl": -114
+     "pnl": -107
     },
     {
      "date": "2026-10-01",
@@ -1276,19 +1276,19 @@
      "entry": "12:15",
      "K": 22350,
      "debit": 21.3,
-     "exit": 17.0,
+     "exit": 17.1,
      "why": "time",
-     "pnl": -575
+     "pnl": -572
     },
     {
      "date": "2026-10-05",
      "side": "PUT",
      "entry": "10:15",
      "K": 22500,
-     "debit": 23.4,
+     "debit": 23.5,
      "exit": 18.3,
      "why": "back in range",
-     "pnl": -629
+     "pnl": -631
     },
     {
      "date": "2026-10-07",
@@ -1315,10 +1315,10 @@
      "side": "CALL",
      "entry": "12:15",
      "K": 22500,
-     "debit": 24.4,
+     "debit": 24.3,
      "exit": 26.3,
      "why": "time",
-     "pnl": -172
+     "pnl": -170
     },
     {
      "date": "2026-10-12",
@@ -1365,10 +1365,10 @@
      "side": "PUT",
      "entry": "11:15",
      "K": 22950,
-     "debit": 22.8,
+     "debit": 22.7,
      "exit": 29.4,
      "why": "time",
-     "pnl": 136
+     "pnl": 142
     },
     {
      "date": "2026-10-21",
@@ -1385,10 +1385,10 @@
      "side": "PUT",
      "entry": "10:15",
      "K": 22500,
-     "debit": 24.0,
+     "debit": 24.1,
      "exit": 19.7,
      "why": "back in range",
-     "pnl": -579
+     "pnl": -580
     },
     {
      "date": "2026-10-28",
@@ -1408,7 +1408,7 @@
      "debit": 24.0,
      "exit": 28.8,
      "why": "time",
-     "pnl": 13
+     "pnl": 16
     },
     {
      "date": "2026-10-30",
@@ -1438,7 +1438,7 @@
      "debit": 25.7,
      "exit": 29.0,
      "why": "time",
-     "pnl": -77
+     "pnl": -76
     },
     {
      "date": "2026-11-06",
@@ -1446,9 +1446,9 @@
      "entry": "12:15",
      "K": 24700,
      "debit": 25.2,
-     "exit": 37.1,
+     "exit": 37.0,
      "why": "time",
-     "pnl": 478
+     "pnl": 472
     },
     {
      "date": "2026-11-18",
@@ -1486,9 +1486,9 @@
      "entry": "11:15",
      "K": 25550,
      "debit": 24.2,
-     "exit": 35.2,
+     "exit": 35.4,
      "why": "time",
-     "pnl": 420
+     "pnl": 432
     },
     {
      "date": "2026-11-25",
@@ -1508,7 +1508,7 @@
      "debit": 25.0,
      "exit": 20.4,
      "why": "back in range",
-     "pnl": -594
+     "pnl": -593
     },
     {
      "date": "2026-11-27",
@@ -1518,7 +1518,7 @@
      "debit": 23.3,
      "exit": 31.0,
      "why": "time",
-     "pnl": 207
+     "pnl": 206
     },
     {
      "date": "2026-11-30",
@@ -1538,63 +1538,63 @@
      "debit": 23.4,
      "exit": 21.7,
      "why": "back in range",
-     "pnl": -404
+     "pnl": -405
+    },
+    {
+     "date": "2026-12-03",
+     "side": "PUT",
+     "entry": "11:15",
+     "K": 25550,
+     "debit": 24.2,
+     "exit": 20.7,
+     "why": "back in range",
+     "pnl": -522
+    },
+    {
+     "date": "2026-12-04",
+     "side": "CALL",
+     "entry": "10:15",
+     "K": 25800,
+     "debit": 23.9,
+     "exit": 21.0,
+     "why": "time",
+     "pnl": -484
     }
    ]
   },
   "1h_2y_nofilter": {
    "summary": {
-    "trades": 385,
+    "trades": 388,
     "win": 21,
-    "avg": -258,
-    "total": -99345,
+    "avg": -261,
+    "total": -101311,
     "worst": -865,
     "best": 775,
-    "max_dd": -100181,
-    "t": -14.81
+    "max_dd": -101384,
+    "t": -15.23
    },
    "verdict": "RED",
-   "days": 723,
+   "days": 726,
    "trades": [
     {
-     "date": "2026-06-29",
+     "date": "2026-07-15",
      "side": "PUT",
-     "entry": "11:15",
-     "K": 24000,
-     "debit": 22.8,
-     "exit": 27.6,
-     "why": "time",
-     "pnl": 16
-    },
-    {
-     "date": "2026-07-01",
-     "side": "CALL",
-     "entry": "10:15",
-     "K": 24000,
-     "debit": 25.8,
-     "exit": 25.1,
-     "why": "time",
-     "pnl": -346
-    },
-    {
-     "date": "2026-07-06",
-     "side": "CALL",
-     "entry": "10:15",
-     "K": 24400,
-     "debit": 25.0,
-     "exit": 26.9,
-     "why": "time",
-     "pnl": -169
+     "entry": "12:15",
+     "K": 24050,
+     "debit": 22.6,
+     "exit": 21.1,
+     "why": "back in range",
+     "pnl": -391
     },
     {
      "date": "2026-07-17",
      "side": "CALL",
-     "entry": "11:15",
-     "K": 24300,
-     "debit": 22.8,
-     "exit": 26.1,
+     "entry": "10:15",
+     "K": 24250,
+     "debit": 24.5,
+     "exit": 29.6,
      "why": "time",
-     "pnl": -81
+     "pnl": 32
     },
     {
      "date": "2026-07-22",
@@ -1712,9 +1712,9 @@
      "entry": "12:15",
      "K": 24250,
      "debit": 24.4,
-     "exit": 22.0,
+     "exit": 22.1,
      "why": "back in range",
-     "pnl": -452
+     "pnl": -446
     },
     {
      "date": "2026-08-24",
@@ -1734,7 +1734,7 @@
      "debit": 23.2,
      "exit": 23.5,
      "why": "time",
-     "pnl": -275
+     "pnl": -274
     },
     {
      "date": "2026-08-27",
@@ -1844,7 +1844,7 @@
      "debit": 24.2,
      "exit": 23.7,
      "why": "time",
-     "pnl": -328
+     "pnl": -327
     },
     {
      "date": "2026-09-24",
@@ -1862,9 +1862,9 @@
      "entry": "10:15",
      "K": 22800,
      "debit": 20.2,
-     "exit": 23.0,
+     "exit": 23.1,
      "why": "time",
-     "pnl": -114
+     "pnl": -107
     },
     {
      "date": "2026-09-30",
@@ -1874,7 +1874,7 @@
      "debit": 23.8,
      "exit": 20.2,
      "why": "back in range",
-     "pnl": -527
+     "pnl": -526
     },
     {
      "date": "2026-10-01",
@@ -1882,19 +1882,19 @@
      "entry": "12:15",
      "K": 22350,
      "debit": 21.3,
-     "exit": 17.0,
+     "exit": 17.1,
      "why": "time",
-     "pnl": -575
+     "pnl": -572
     },
     {
      "date": "2026-10-05",
      "side": "PUT",
      "entry": "10:15",
      "K": 22500,
-     "debit": 23.4,
+     "debit": 23.5,
      "exit": 18.3,
      "why": "back in range",
-     "pnl": -629
+     "pnl": -631
     },
     {
      "date": "2026-10-07",
@@ -1921,10 +1921,10 @@
      "side": "CALL",
      "entry": "12:15",
      "K": 22500,
-     "debit": 24.4,
+     "debit": 24.3,
      "exit": 26.3,
      "why": "time",
-     "pnl": -172
+     "pnl": -170
     },
     {
      "date": "2026-10-12",
@@ -1971,10 +1971,10 @@
      "side": "PUT",
      "entry": "11:15",
      "K": 22950,
-     "debit": 22.8,
+     "debit": 22.7,
      "exit": 29.4,
      "why": "time",
-     "pnl": 136
+     "pnl": 142
     },
     {
      "date": "2026-10-21",
@@ -1994,17 +1994,17 @@
      "debit": 25.8,
      "exit": 18.3,
      "why": "back in range",
-     "pnl": -784
+     "pnl": -783
     },
     {
      "date": "2026-10-23",
      "side": "PUT",
      "entry": "10:15",
      "K": 22500,
-     "debit": 24.0,
+     "debit": 24.1,
      "exit": 19.7,
      "why": "back in range",
-     "pnl": -579
+     "pnl": -580
     },
     {
      "date": "2026-10-28",
@@ -2024,7 +2024,7 @@
      "debit": 24.0,
      "exit": 28.8,
      "why": "time",
-     "pnl": 13
+     "pnl": 16
     },
     {
      "date": "2026-10-30",
@@ -2054,7 +2054,7 @@
      "debit": 25.7,
      "exit": 29.0,
      "why": "time",
-     "pnl": -77
+     "pnl": -76
     },
     {
      "date": "2026-11-06",
@@ -2062,9 +2062,9 @@
      "entry": "12:15",
      "K": 24700,
      "debit": 25.2,
-     "exit": 37.1,
+     "exit": 37.0,
      "why": "time",
-     "pnl": 478
+     "pnl": 472
     },
     {
      "date": "2026-11-18",
@@ -2102,9 +2102,9 @@
      "entry": "11:15",
      "K": 25550,
      "debit": 24.2,
-     "exit": 35.2,
+     "exit": 35.4,
      "why": "time",
-     "pnl": 420
+     "pnl": 432
     },
     {
      "date": "2026-11-25",
@@ -2124,7 +2124,7 @@
      "debit": 25.0,
      "exit": 20.4,
      "why": "back in range",
-     "pnl": -594
+     "pnl": -593
     },
     {
      "date": "2026-11-27",
@@ -2134,7 +2134,7 @@
      "debit": 23.3,
      "exit": 31.0,
      "why": "time",
-     "pnl": 207
+     "pnl": 206
     },
     {
      "date": "2026-11-30",
@@ -2154,7 +2154,27 @@
      "debit": 23.4,
      "exit": 21.7,
      "why": "back in range",
-     "pnl": -404
+     "pnl": -405
+    },
+    {
+     "date": "2026-12-03",
+     "side": "PUT",
+     "entry": "11:15",
+     "K": 25550,
+     "debit": 24.2,
+     "exit": 20.7,
+     "why": "back in range",
+     "pnl": -522
+    },
+    {
+     "date": "2026-12-04",
+     "side": "CALL",
+     "entry": "10:15",
+     "K": 25800,
+     "debit": 23.9,
+     "exit": 21.0,
+     "why": "time",
+     "pnl": -484
     }
    ]
   }
