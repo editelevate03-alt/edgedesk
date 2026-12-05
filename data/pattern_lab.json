@@ -1,7 +1,7 @@
 {
- "generated": "03 Dec 2026 16:25 IST",
+ "generated": "05 Dec 2026 18:50 IST",
  "stocks": 94,
- "split": "2023-11-11",
+ "split": "2023-11-12",
  "cost_pct": 0.4,
  "stop_pct": 8.0,
  "nifty_cagr": 11.4,
@@ -14,14 +14,14 @@
     "trades": 664,
     "win": 48,
     "avg": 0.08,
-    "edge": 0.21,
+    "edge": 0.28,
     "t": 0.35
    },
    "test": {
     "trades": 236,
     "win": 55,
     "avg": 0.45,
-    "edge": 0.64,
+    "edge": 0.65,
     "t": 1.4
    },
    "per_year_trades": 90,
@@ -42,7 +42,7 @@
     "trades": 348,
     "win": 48,
     "avg": 0.4,
-    "edge": 0.52,
+    "edge": 0.59,
     "t": 1.09
    },
    "test": {
@@ -67,23 +67,23 @@
    "desc": "Uptrend stock (50 > 200 avg) pulls back to touch its 20-day avg and closes above it - hold 10 days",
    "hold": 10,
    "train": {
-    "trades": 2965,
+    "trades": 2960,
     "win": 50,
     "avg": 0.2,
-    "edge": -0.1,
-    "t": 1.82
+    "edge": -0.04,
+    "t": 1.79
    },
    "test": {
-    "trades": 1411,
-    "win": 51,
+    "trades": 1413,
+    "win": 50,
     "avg": 0.17,
     "edge": 0.03,
     "t": 1.05
    },
-   "per_year_trades": 438,
+   "per_year_trades": 437,
    "verdict": "YELLOW",
    "best_stocks": [
-    "TRENT (+2.6%, 59 trades)",
+    "TRENT (+2.6%, 58 trades)",
     "HAL (+2.5%, 33 trades)",
     "JINDALSTEL (+2.2%, 47 trades)",
     "POLYCAB (+1.9%, 33 trades)",
@@ -98,7 +98,7 @@
     "trades": 408,
     "win": 35,
     "avg": 15.96,
-    "edge": 7.37,
+    "edge": 7.45,
     "t": 5.47
    },
    "test": {
@@ -123,11 +123,11 @@
    "desc": "RSI(14) below 30 (any trend) - sell when RSI(14) > 50",
    "hold": 20,
    "train": {
-    "trades": 1651,
-    "win": 48,
-    "avg": -0.06,
-    "edge": -0.47,
-    "t": -0.26
+    "trades": 1740,
+    "win": 47,
+    "avg": -0.18,
+    "edge": -0.53,
+    "t": -0.79
    },
    "test": {
     "trades": 593,
@@ -136,14 +136,14 @@
     "edge": 0.69,
     "t": 3.17
    },
-   "per_year_trades": 224,
+   "per_year_trades": 233,
    "verdict": "RED",
    "best_stocks": [
     "VBL (+4.7%, 21 trades)",
-    "SHRIRAMFIN (+3.8%, 27 trades)",
-    "POWERGRID (+3.8%, 15 trades)",
-    "TORNTPHARM (+3.0%, 10 trades)",
-    "NAUKRI (+2.4%, 17 trades)"
+    "POWERGRID (+3.6%, 16 trades)",
+    "SHRIRAMFIN (+2.9%, 30 trades)",
+    "INDIGO (+2.5%, 27 trades)",
+    "NAUKRI (+2.1%, 16 trades)"
    ]
   },
   {
@@ -154,7 +154,7 @@
     "trades": 7966,
     "win": 50,
     "avg": 0.12,
-    "edge": 0.41,
+    "edge": 0.44,
     "t": 2.82
    },
    "test": {
@@ -182,11 +182,11 @@
     "trades": 4356,
     "win": 59,
     "avg": -0.22,
-    "edge": -0.0,
+    "edge": 0.04,
     "t": -3.87
    },
    "test": {
-    "trades": 2091,
+    "trades": 2092,
     "win": 59,
     "avg": -0.12,
     "edge": 0.11,
@@ -207,23 +207,23 @@
    "desc": "Closes in the bottom 15% of its day range, uptrend - sell when it closes in the top 30%",
    "hold": 5,
    "train": {
-    "trades": 8130,
+    "trades": 8129,
     "win": 52,
     "avg": -0.41,
-    "edge": -0.11,
-    "t": -11.69
+    "edge": -0.08,
+    "t": -11.61
    },
    "test": {
-    "trades": 4210,
+    "trades": 4220,
     "win": 54,
     "avg": -0.3,
     "edge": 0.08,
-    "t": -7.06
+    "t": -7.08
    },
-   "per_year_trades": 1234,
+   "per_year_trades": 1235,
    "verdict": "RED",
    "best_stocks": [
-    "WIPRO (+0.2%, 115 trades)",
+    "WIPRO (+0.2%, 116 trades)",
     "ICICIBANK (+0.1%, 149 trades)",
     "COFORGE (+0.1%, 165 trades)",
     "GRASIM (+0.1%, 115 trades)",
@@ -238,15 +238,15 @@
     "trades": 1144,
     "win": 45,
     "avg": 0.07,
-    "edge": 0.36,
+    "edge": 0.39,
     "t": 0.58
    },
    "test": {
-    "trades": 749,
+    "trades": 750,
     "win": 45,
     "avg": -0.35,
     "edge": 0.05,
-    "t": -3.0
+    "t": -3.02
    },
    "per_year_trades": 189,
    "verdict": "RED",
@@ -291,27 +291,27 @@
    "desc": "Narrowest range of 7 days, in an uptrend, then closes above that day's high - hold 5 days",
    "hold": 5,
    "train": {
-    "trades": 4097,
+    "trades": 4109,
     "win": 45,
     "avg": -0.25,
-    "edge": -0.15,
-    "t": -3.62
+    "edge": -0.07,
+    "t": -3.57
    },
    "test": {
     "trades": 1910,
     "win": 46,
-    "avg": -0.24,
+    "avg": -0.25,
     "edge": -0.03,
-    "t": -2.89
+    "t": -2.96
    },
-   "per_year_trades": 601,
+   "per_year_trades": 602,
    "verdict": "RED",
    "best_stocks": [
     "ADANIPOWER (+2.3%, 64 trades)",
     "ADANIENT (+1.2%, 58 trades)",
     "TRENT (+1.0%, 61 trades)",
-    "PERSISTENT (+0.7%, 71 trades)",
-    "TATAPOWER (+0.7%, 52 trades)"
+    "TATAPOWER (+0.8%, 53 trades)",
+    "PERSISTENT (+0.7%, 71 trades)"
    ]
   },
   {
@@ -319,11 +319,11 @@
    "desc": "3 down days in a row in an uptrend - sell after 5 days",
    "hold": 5,
    "train": {
-    "trades": 4994,
+    "trades": 4991,
     "win": 46,
     "avg": -0.22,
-    "edge": -0.12,
-    "t": -3.56
+    "edge": -0.03,
+    "t": -3.54
    },
    "test": {
     "trades": 2366,
@@ -347,27 +347,27 @@
    "desc": "Inside day, then close above its high, uptrend - hold 5 days",
    "hold": 5,
    "train": {
-    "trades": 3818,
+    "trades": 3807,
     "win": 45,
-    "avg": -0.26,
-    "edge": -0.16,
-    "t": -3.6
+    "avg": -0.23,
+    "edge": -0.05,
+    "t": -3.15
    },
    "test": {
-    "trades": 1721,
+    "trades": 1718,
     "win": 45,
-    "avg": -0.31,
-    "edge": -0.1,
-    "t": -3.41
+    "avg": -0.33,
+    "edge": -0.11,
+    "t": -3.62
    },
-   "per_year_trades": 554,
+   "per_year_trades": 552,
    "verdict": "RED",
    "best_stocks": [
     "ADANIGREEN (+2.6%, 47 trades)",
     "ADANIPOWER (+2.3%, 60 trades)",
-    "ADANIENT (+1.1%, 62 trades)",
-    "TRENT (+1.0%, 63 trades)",
-    "IDFCFIRSTB (+0.7%, 35 trades)"
+    "ADANIENT (+1.3%, 62 trades)",
+    "TRENT (+1.2%, 60 trades)",
+    "APOLLOHOSP (+0.8%, 65 trades)"
    ]
   },
   {
@@ -378,7 +378,7 @@
     "trades": 1341,
     "win": 60,
     "avg": 0.05,
-    "edge": -0.2,
+    "edge": -0.15,
     "t": 0.33
    },
    "test": {
@@ -404,23 +404,23 @@
    "hold": 20,
    "train": {
     "trades": 1196,
-    "win": 49,
-    "avg": 0.92,
-    "edge": -0.07,
-    "t": 3.33
+    "win": 50,
+    "avg": 0.93,
+    "edge": -0.0,
+    "t": 3.38
    },
    "test": {
-    "trades": 607,
+    "trades": 610,
     "win": 49,
-    "avg": 0.29,
-    "edge": -0.32,
-    "t": 0.85
+    "avg": 0.27,
+    "edge": -0.34,
+    "t": 0.81
    },
-   "per_year_trades": 180,
+   "per_year_trades": 181,
    "verdict": "RED",
    "best_stocks": [
     "ADANIGREEN (+14.7%, 16 trades)",
-    "PERSISTENT (+4.3%, 25 trades)",
+    "PERSISTENT (+4.9%, 25 trades)",
     "ADANIPOWER (+3.9%, 18 trades)",
     "INFY (+3.8%, 17 trades)",
     "BPCL (+3.7%, 13 trades)"
