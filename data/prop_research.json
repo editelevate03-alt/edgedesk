@@ -1,0 +1,491 @@
+{
+ "generated": "08 Dec 2026 15:45 IST",
+ "rules": {
+  "phase1": 0.08,
+  "phase2": 0.05,
+  "daily": 0.05,
+  "max_loss": 0.1
+ },
+ "rows": [
+  {
+   "market": "USDJPY",
+   "strat": "london_bo",
+   "trades": 418,
+   "win": 50,
+   "avg_r": 0.024,
+   "train_r": 0.017,
+   "test_r": 0.042,
+   "test_t": 0.61,
+   "years": 2.8,
+   "ch05": {
+    "attempts": 22,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 22,
+    "pass_pct": 55,
+    "fail_pct": 0,
+    "slow_pct": 45
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "EURUSD",
+   "strat": "london_bo",
+   "trades": 543,
+   "win": 48,
+   "avg_r": 0.022,
+   "train_r": 0.015,
+   "test_r": 0.04,
+   "test_t": 0.54,
+   "years": 2.8,
+   "ch05": {
+    "attempts": 22,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 22,
+    "pass_pct": 27,
+    "fail_pct": 23,
+    "slow_pct": 50
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "USDJPY",
+   "strat": "donchian20",
+   "trades": 49,
+   "win": 41,
+   "avg_r": 0.243,
+   "train_r": 0.321,
+   "test_r": 0.066,
+   "test_t": 0.17,
+   "years": 9.7,
+   "ch05": {
+    "attempts": 102,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 102,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "GOLD",
+   "strat": "donchian20",
+   "trades": 80,
+   "win": 26,
+   "avg_r": 0.113,
+   "train_r": 0.13,
+   "test_r": 0.072,
+   "test_t": 0.19,
+   "years": 9.7,
+   "ch05": {
+    "attempts": 102,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 102,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "SP500",
+   "strat": "trend_pull",
+   "trades": 118,
+   "win": 66,
+   "avg_r": 0.081,
+   "train_r": 0.034,
+   "test_r": 0.186,
+   "test_t": 1.77,
+   "years": 9.2,
+   "ch05": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "NASDAQ",
+   "strat": "donchian20",
+   "trades": 76,
+   "win": 36,
+   "avg_r": 0.188,
+   "train_r": 0.239,
+   "test_r": 0.072,
+   "test_t": 0.25,
+   "years": 9.8,
+   "ch05": {
+    "attempts": 101,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 101,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "NASDAQ",
+   "strat": "trend_pull",
+   "trades": 108,
+   "win": 64,
+   "avg_r": 0.075,
+   "train_r": 0.068,
+   "test_r": 0.09,
+   "test_t": 0.88,
+   "years": 9.2,
+   "ch05": {
+    "attempts": 99,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 99,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "YELLOW"
+  },
+  {
+   "market": "SP500",
+   "strat": "london_bo",
+   "trades": 401,
+   "win": 45,
+   "avg_r": 0.002,
+   "train_r": -0.032,
+   "test_r": 0.083,
+   "test_t": 0.86,
+   "years": 2.4,
+   "ch05": {
+    "attempts": 17,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 17,
+    "pass_pct": 29,
+    "fail_pct": 59,
+    "slow_pct": 12
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "GOLD",
+   "strat": "london_bo",
+   "trades": 326,
+   "win": 50,
+   "avg_r": 0.02,
+   "train_r": -0.027,
+   "test_r": 0.129,
+   "test_t": 1.7,
+   "years": 2.4,
+   "ch05": {
+    "attempts": 17,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 17,
+    "pass_pct": 12,
+    "fail_pct": 65,
+    "slow_pct": 24
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "NASDAQ",
+   "strat": "london_bo",
+   "trades": 393,
+   "win": 43,
+   "avg_r": -0.035,
+   "train_r": -0.072,
+   "test_r": 0.05,
+   "test_t": 0.53,
+   "years": 2.4,
+   "ch05": {
+    "attempts": 17,
+    "pass_pct": 0,
+    "fail_pct": 24,
+    "slow_pct": 76
+   },
+   "ch10": {
+    "attempts": 17,
+    "pass_pct": 6,
+    "fail_pct": 94,
+    "slow_pct": 0
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "EURUSD",
+   "strat": "donchian20",
+   "trades": 60,
+   "win": 30,
+   "avg_r": -0.144,
+   "train_r": 0.03,
+   "test_r": -0.549,
+   "test_t": -4.45,
+   "years": 9.6,
+   "ch05": {
+    "attempts": 103,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 103,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "EURUSD",
+   "strat": "trend_pull",
+   "trades": 117,
+   "win": 63,
+   "avg_r": 0.003,
+   "train_r": -0.026,
+   "test_r": 0.068,
+   "test_t": 0.92,
+   "years": 9.1,
+   "ch05": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "GBPUSD",
+   "strat": "donchian20",
+   "trades": 62,
+   "win": 35,
+   "avg_r": -0.134,
+   "train_r": -0.093,
+   "test_r": -0.227,
+   "test_t": -0.88,
+   "years": 9.8,
+   "ch05": {
+    "attempts": 106,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 106,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "GBPUSD",
+   "strat": "trend_pull",
+   "trades": 113,
+   "win": 58,
+   "avg_r": -0.012,
+   "train_r": 0.001,
+   "test_r": -0.043,
+   "test_t": -0.58,
+   "years": 9.1,
+   "ch05": {
+    "attempts": 97,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 97,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "GBPUSD",
+   "strat": "london_bo",
+   "trades": 593,
+   "win": 46,
+   "avg_r": -0.019,
+   "train_r": -0.043,
+   "test_r": 0.037,
+   "test_t": 0.52,
+   "years": 2.8,
+   "ch05": {
+    "attempts": 22,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 22,
+    "pass_pct": 0,
+    "fail_pct": 59,
+    "slow_pct": 41
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "USDJPY",
+   "strat": "trend_pull",
+   "trades": 107,
+   "win": 63,
+   "avg_r": 0.0,
+   "train_r": -0.014,
+   "test_r": 0.031,
+   "test_t": 0.43,
+   "years": 9.1,
+   "ch05": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 98,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "GOLD",
+   "strat": "trend_pull",
+   "trades": 88,
+   "win": 66,
+   "avg_r": -0.006,
+   "train_r": -0.057,
+   "test_r": 0.108,
+   "test_t": 1.07,
+   "years": 8.9,
+   "ch05": {
+    "attempts": 94,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 94,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "SP500",
+   "strat": "donchian20",
+   "trades": 81,
+   "win": 33,
+   "avg_r": 0.036,
+   "train_r": 0.063,
+   "test_r": -0.026,
+   "test_t": -0.11,
+   "years": 9.7,
+   "ch05": {
+    "attempts": 105,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 105,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "DAX",
+   "strat": "donchian20",
+   "trades": 107,
+   "win": 26,
+   "avg_r": -0.278,
+   "train_r": -0.357,
+   "test_r": -0.101,
+   "test_t": -0.44,
+   "years": 9.9,
+   "ch05": {
+    "attempts": 107,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 107,
+    "pass_pct": 0,
+    "fail_pct": 1,
+    "slow_pct": 99
+   },
+   "verdict": "RED"
+  },
+  {
+   "market": "DAX",
+   "strat": "trend_pull",
+   "trades": 110,
+   "win": 69,
+   "avg_r": 0.024,
+   "train_r": -0.003,
+   "test_r": 0.088,
+   "test_t": 0.7,
+   "years": 9.0,
+   "ch05": {
+    "attempts": 96,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "ch10": {
+    "attempts": 96,
+    "pass_pct": 0,
+    "fail_pct": 0,
+    "slow_pct": 100
+   },
+   "verdict": "RED"
+  }
+ ]
+}
