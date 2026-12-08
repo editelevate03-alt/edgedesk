@@ -27,6 +27,8 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INTRADAY_CAPITAL: "5000"       # owner raised from 2,000 to 5,000 (risk 2% = Rs 100/trade)
+          GAPFADE_MONTH_FLOOR: "4000"    # stop for the month if the account falls 20%
         run: python gapfade_bot.py
       - name: Save the gap-fade record
         if: always()
