@@ -2,6 +2,8 @@ name: EdgeDesk stock analyser
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "20 12 * * 1-5"   # backup 17:50 IST; skips if already ran today
 
 permissions:
   contents: write
@@ -26,7 +28,11 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCAN_BUDGET: "5000"
-        run: python stock_scanner.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f data/scanner.json ] && grep -q "\"generated\": \"$(TZ=Asia/Kolkata date '+%d %b %Y') 1[5-9]\|\"generated\": \"$(TZ=Asia/Kolkata date '+%d %b %Y') 2" data/scanner.json; then
+            echo "Already analysed after today's close - skipping backup run"; exit 0
+          fi
+          python stock_scanner.py
       - name: Save results
         run: |
           git config user.name "edgedesk-bot"
