@@ -11,6 +11,12 @@ jobs:
   send:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
       - name: Send
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -18,9 +24,9 @@ jobs:
           TEXT: ${{ inputs.text }}
         run: |
           python3 - <<'PY'
-          import os, json, urllib.request
-          url = "https://api.telegram.org/bot%s/sendMessage" % os.environ["TELEGRAM_TOKEN"]
-          body = json.dumps({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": os.environ["TEXT"]}).encode()
-          req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
-          print(json.load(urllib.request.urlopen(req))["ok"])
+          import os, json, html, bot
+          os.environ["EDGEDESK_CHAT"] = bot.find_chat_id(json.loads((bot.DATA / "state.json").read_text()))
+          ok, why = bot.telegram(html.escape(os.environ["TEXT"], quote=False))
+          print("telegram:", ok, why)
+          raise SystemExit(0 if ok else 1)
           PY
