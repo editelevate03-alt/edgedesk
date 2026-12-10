@@ -1,0 +1,26 @@
+name: Send a Telegram message
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Message to send to Telegram"
+        required: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEXT: ${{ inputs.text }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request
+          url = "https://api.telegram.org/bot%s/sendMessage" % os.environ["TELEGRAM_TOKEN"]
+          body = json.dumps({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": os.environ["TEXT"]}).encode()
+          req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
+          print(json.load(urllib.request.urlopen(req))["ok"])
+          PY
