@@ -28,6 +28,35 @@
     "why": "\u21a9\ufe0f NIFTY closed back inside the morning range (breakout failed)",
     "est_pnl": -406
    }
+  },
+  "2026-12-11": {
+   "hello": 1,
+   "range": {
+    "hi": 25680.349609375,
+    "lo": 25551.55078125
+   },
+   "entry": {
+    "time": "2026-12-11 12:25:00+05:30",
+    "cp": 1,
+    "side": "CALL",
+    "S": 25776.44921875,
+    "K": 25800,
+    "expiry": "2026-12-15 15:30:00+05:30",
+    "debit": 23.1,
+    "stop_v": 15.0,
+    "target_v": 40.0,
+    "hi": 25680.349609375,
+    "lo": 25551.55078125,
+    "long": "NIFTY 15 DEC 25800 CE",
+    "short": "NIFTY 15 DEC 25850 CE"
+   },
+   "exit": {
+    "time": "2026-12-11 14:45:00+05:30",
+    "S": 25906.5,
+    "value": 30.3,
+    "why": "\u23f0 2:45 PM time exit",
+    "est_pnl": 174
+   }
   }
  },
  "trades": [
@@ -39,6 +68,15 @@
    "exit": 23.6,
    "why": "\u21a9\ufe0f NIFTY closed back inside the morning range (breakout failed)",
    "est_pnl": -406
+  },
+  {
+   "date": "2026-12-11",
+   "side": "CALL",
+   "K": 25800,
+   "debit": 23.1,
+   "exit": 30.3,
+   "why": "\u23f0 2:45 PM time exit",
+   "est_pnl": 174
   }
  ]
 }
