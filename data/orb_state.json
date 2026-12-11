@@ -19,6 +19,16 @@
    "news_agrees": true,
    "global_score": -12,
    "global_agrees": null
+  },
+  {
+   "date": "2026-12-11",
+   "cp": 1,
+   "reason": "3:15 PM time exit",
+   "est_pnl": 623.0,
+   "news_mood": 0,
+   "news_agrees": null,
+   "global_score": -61,
+   "global_agrees": false
   }
  ],
  "days": {
@@ -130,6 +140,37 @@
     "iv": 15.595000267028809,
     "exp": "2026-12-29T15:30:00+05:30"
    }
+  },
+  "2026-12-11": {
+   "hello": true,
+   "news_mood": 0,
+   "news_events": [
+    "Inflation data",
+    "RBI policy",
+    "US Fed",
+    "War / geopolitics"
+   ],
+   "global_score": -61,
+   "range_hi": 63938.3984375,
+   "range_lo": 63456.44921875,
+   "entry": {
+    "time": "2026-12-11T12:30:00+05:30",
+    "cp": 1,
+    "S": 64070.6015625,
+    "stop_idx": 63456.44921875,
+    "tgt_idx": 65034.5,
+    "K": 67600,
+    "prem": 61.875699482205164,
+    "iv": 14.977499961853027,
+    "exp": "2026-12-29T15:30:00+05:30"
+   },
+   "exit": {
+    "reason": "3:15 PM time exit",
+    "index": 64425.19921875,
+    "est_pnl": 623.0,
+    "time": "2026-12-11T14:46:36.611498+05:30"
+   },
+   "summary": true
   }
  }
 }
