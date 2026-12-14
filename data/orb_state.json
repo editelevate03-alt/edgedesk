@@ -29,6 +29,16 @@
    "news_agrees": null,
    "global_score": -61,
    "global_agrees": false
+  },
+  {
+   "date": "2026-12-14",
+   "cp": -1,
+   "reason": "3:15 PM time exit",
+   "est_pnl": -23.0,
+   "news_mood": 75,
+   "news_agrees": false,
+   "global_score": 15,
+   "global_agrees": null
   }
  ],
  "days": {
@@ -169,6 +179,39 @@
     "index": 64425.19921875,
     "est_pnl": 623.0,
     "time": "2026-12-11T14:46:36.611498+05:30"
+   },
+   "summary": true
+  },
+  "2026-12-14": {
+   "hello": true,
+   "news_mood": 75,
+   "news_events": [
+    "Company results",
+    "GDP data",
+    "Inflation data",
+    "RBI policy",
+    "US Fed",
+    "War / geopolitics"
+   ],
+   "global_score": 15,
+   "range_hi": 64669.6484375,
+   "range_lo": 64297.44921875,
+   "entry": {
+    "time": "2026-12-14T10:15:00+05:30",
+    "cp": -1,
+    "S": 64283.6015625,
+    "stop_idx": 64669.6484375,
+    "tgt_idx": 63539.203125,
+    "K": 61500,
+    "prem": 62.921999575122754,
+    "iv": 14.850000381469727,
+    "exp": "2026-12-29T15:30:00+05:30"
+   },
+   "exit": {
+    "reason": "3:15 PM time exit",
+    "index": 64159.5,
+    "est_pnl": -23.0,
+    "time": "2026-12-14T14:45:35.260757+05:30"
    },
    "summary": true
   }
