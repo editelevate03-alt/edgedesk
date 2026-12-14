@@ -2,8 +2,8 @@
  "app": "EdgeDesk Live",
  "version": "1.0.0",
  "mode": "live",
- "generated_at": "2026-12-14T09:31:47.895052+00:00",
- "generated_at_ist": "14 Dec 2026, 15:01 IST",
+ "generated_at": "2026-12-14T10:48:14.721001+00:00",
+ "generated_at_ist": "14 Dec 2026, 16:18 IST",
  "refresh_minutes": 15,
  "disclaimer": "Paper-trading research tool. Not investment advice. Signals are not guaranteed and can lose money. Past/backtest results do not predict the future.",
  "settings": {
@@ -23,8 +23,8 @@
   "markets_total": 12,
   "new_signals": 0,
   "open_trades": 0,
-  "upcoming": 10,
-  "blocked": 4,
+  "upcoming": 7,
+  "blocked": 5,
   "tradeable_strategies": [],
   "today_closed_r": 0.0,
   "trading_halted": false
@@ -38,20 +38,20 @@
    "group": "india_index",
    "ccy": "INR",
    "dp": 2,
-   "price": 25848.25,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 25885.85,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 25921.8,
-   "change_pct": -0.28,
+   "change_pct": -0.14,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Up",
-   "rsi14": 62.5,
-   "atr": 338.32,
-   "ema20": 25513.95,
-   "ema50": 24747.82,
-   "ema200": 24273.3,
+   "rsi14": 62.6,
+   "atr": 331.88,
+   "ema20": 25553.72,
+   "ema50": 24794.24,
+   "ema200": 24289.8,
    "candles": [
     {
      "time": "2026-06-08",
@@ -961,24 +961,20 @@
      "open": 25989.15,
      "high": 26046.4,
      "low": 25798.35,
-     "close": 25847.05
+     "close": 25931.5
     }
    ],
    "patterns": [
     {
-     "name": "Bullish engulfing",
-     "bias": 1
-    },
-    {
-     "name": "Strong bull candle",
+     "name": "Hammer",
      "bias": 1
     }
    ],
    "flow": {
-    "available": true,
-    "vol_ratio": 0.82,
-    "obv_slope": 1.0,
-    "note": "Volume 0.8x 20-day average, OBV rising"
+    "available": false,
+    "vol_ratio": null,
+    "obv_slope": 0,
+    "note": "No volume data (normal for forex)"
    }
   },
   {
@@ -989,20 +985,20 @@
    "group": "india_index",
    "ccy": "INR",
    "dp": 2,
-   "price": 64159.15,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 64241.6,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 64552.9,
-   "change_pct": -0.61,
+   "change_pct": -0.48,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Up",
-   "rsi14": 65.1,
-   "atr": 1023.99,
-   "ema20": 62899.66,
-   "ema50": 60368.05,
-   "ema200": 57737.12,
+   "rsi14": 63.8,
+   "atr": 1006.74,
+   "ema20": 63041.75,
+   "ema50": 60525.84,
+   "ema200": 57803.33,
    "candles": [
     {
      "time": "2026-06-08",
@@ -1912,24 +1908,15 @@
      "open": 64640.45,
      "high": 64682.6,
      "low": 63900.05,
-     "close": 64159.15
+     "close": 64391.65
     }
    ],
-   "patterns": [
-    {
-     "name": "Bullish engulfing",
-     "bias": 1
-    },
-    {
-     "name": "Strong bull candle",
-     "bias": 1
-    }
-   ],
+   "patterns": [],
    "flow": {
-    "available": true,
-    "vol_ratio": 0.76,
-    "obv_slope": 1.0,
-    "note": "Volume 0.8x 20-day average, OBV rising"
+    "available": false,
+    "vol_ratio": null,
+    "obv_slope": 0,
+    "note": "No volume data (normal for forex)"
    }
   },
   {
@@ -1940,20 +1927,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 1280.9,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 1281.9,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 1284.7,
-   "change_pct": -0.3,
+   "change_pct": -0.22,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Down",
-   "rsi14": 39.9,
-   "atr": 29.34,
-   "ema20": 1327.34,
-   "ema50": 1303.05,
-   "ema200": 1318.42,
+   "rsi14": 39.7,
+   "atr": 28.48,
+   "ema20": 1323.18,
+   "ema50": 1302.29,
+   "ema200": 1318.07,
    "candles": [
     {
      "time": "2026-06-08",
@@ -2863,15 +2850,15 @@
      "open": 1285.5,
      "high": 1294.1,
      "low": 1276.8,
-     "close": 1280.9
+     "close": 1283.7
     }
    ],
    "patterns": [],
    "flow": {
     "available": true,
-    "vol_ratio": 0.8,
+    "vol_ratio": 0.52,
     "obv_slope": -1.0,
-    "note": "Volume 0.8x 20-day average, OBV falling"
+    "note": "Volume 0.5x 20-day average, OBV falling"
    }
   },
   {
@@ -2882,20 +2869,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 872.75,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 873.9,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 867.65,
-   "change_pct": 0.59,
+   "change_pct": 0.72,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Up",
-   "rsi14": 65.1,
-   "atr": 18.54,
-   "ema20": 841.18,
-   "ema50": 796.91,
-   "ema200": 794.54,
+   "rsi14": 66.9,
+   "atr": 18.28,
+   "ema20": 844.4,
+   "ema50": 799.97,
+   "ema200": 795.34,
    "candles": [
     {
      "time": "2026-06-08",
@@ -3805,24 +3792,20 @@
      "open": 874.55,
      "high": 879.9,
      "low": 865.05,
-     "close": 872.75
+     "close": 875.0
     }
    ],
    "patterns": [
     {
-     "name": "Bullish engulfing",
-     "bias": 1
-    },
-    {
-     "name": "Strong bull candle",
-     "bias": 1
+     "name": "Doji (indecision)",
+     "bias": 0
     }
    ],
    "flow": {
     "available": true,
-    "vol_ratio": 0.76,
+    "vol_ratio": 0.43,
     "obv_slope": 1.0,
-    "note": "Volume 0.8x 20-day average, OBV rising"
+    "note": "Volume 0.4x 20-day average, OBV rising"
    }
   },
   {
@@ -3833,20 +3816,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 1672.2,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 1676.1,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 1674.0,
-   "change_pct": -0.11,
+   "change_pct": 0.13,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Up",
-   "rsi14": 64.8,
-   "atr": 34.67,
-   "ema20": 1621.15,
-   "ema50": 1537.61,
-   "ema200": 1423.41,
+   "rsi14": 65.4,
+   "atr": 33.57,
+   "ema20": 1626.6,
+   "ema50": 1543.13,
+   "ema200": 1425.94,
    "candles": [
     {
      "time": "2026-06-08",
@@ -4756,20 +4739,20 @@
      "open": 1679.0,
      "high": 1682.9,
      "low": 1663.6,
-     "close": 1672.2
+     "close": 1678.4
     }
    ],
    "patterns": [
     {
-     "name": "Bullish engulfing",
-     "bias": 1
+     "name": "Doji (indecision)",
+     "bias": 0
     }
    ],
    "flow": {
     "available": true,
-    "vol_ratio": 0.56,
-    "obv_slope": 1.0,
-    "note": "Volume 0.6x 20-day average, OBV rising"
+    "vol_ratio": 0.53,
+    "obv_slope": -1.0,
+    "note": "Volume 0.5x 20-day average, OBV falling"
    }
   },
   {
@@ -4780,20 +4763,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 1123.9,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 1125.2,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 1141.0,
-   "change_pct": -1.5,
+   "change_pct": -1.38,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Up",
-   "rsi14": 62.2,
-   "atr": 23.53,
-   "ema20": 1113.98,
-   "ema50": 1069.47,
-   "ema200": 1024.26,
+   "rsi14": 57.4,
+   "atr": 23.68,
+   "ema20": 1115.23,
+   "ema50": 1071.73,
+   "ema200": 1025.28,
    "candles": [
     {
      "time": "2026-06-08",
@@ -5703,20 +5686,15 @@
      "open": 1135.0,
      "high": 1137.7,
      "low": 1115.4,
-     "close": 1123.9
+     "close": 1127.1
     }
    ],
-   "patterns": [
-    {
-     "name": "Strong bull candle",
-     "bias": 1
-    }
-   ],
+   "patterns": [],
    "flow": {
     "available": true,
-    "vol_ratio": 0.48,
+    "vol_ratio": 0.93,
     "obv_slope": -1.0,
-    "note": "Volume 0.5x 20-day average, OBV falling"
+    "note": "Volume 0.9x 20-day average, OBV falling"
    }
   },
   {
@@ -5727,20 +5705,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 1184.4,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 1185.0,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 1204.0,
-   "change_pct": -1.63,
+   "change_pct": -1.58,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Mixed",
-   "rsi14": 56.7,
-   "atr": 36.14,
-   "ema20": 1177.97,
-   "ema50": 1145.58,
-   "ema200": 1195.54,
+   "rsi14": 53.8,
+   "atr": 35.44,
+   "ema20": 1179.04,
+   "ema50": 1147.29,
+   "ema200": 1195.48,
    "candles": [
     {
      "time": "2026-06-08",
@@ -6650,15 +6628,15 @@
      "open": 1195.8,
      "high": 1205.7,
      "low": 1179.4,
-     "close": 1184.4
+     "close": 1189.2
     }
    ],
    "patterns": [],
    "flow": {
     "available": true,
-    "vol_ratio": 1.52,
-    "obv_slope": 1.0,
-    "note": "Volume 1.5x 20-day average, OBV rising"
+    "vol_ratio": 1.17,
+    "obv_slope": -1.0,
+    "note": "Volume 1.2x 20-day average, OBV falling"
    }
   },
   {
@@ -6669,20 +6647,20 @@
    "group": "india_stock",
    "ccy": "INR",
    "dp": 2,
-   "price": 2617.2,
-   "price_time": "2026-12-14T15:00:00+05:30",
+   "price": 2608.0,
+   "price_time": "2026-12-14T15:15:00+05:30",
    "prev_close": 2646.6,
-   "change_pct": -1.11,
+   "change_pct": -1.46,
    "last_bar": "2026-12-14",
-   "last_completed_bar": "2026-12-11",
-   "today_forming": true,
+   "last_completed_bar": "2026-12-14",
+   "today_forming": false,
    "stale_days": 0,
    "trend": "Mixed",
-   "rsi14": 60.7,
-   "atr": 77.6,
-   "ema20": 2563.13,
-   "ema50": 2462.46,
-   "ema200": 2479.67,
+   "rsi14": 57.2,
+   "atr": 75.24,
+   "ema20": 2568.02,
+   "ema50": 2468.42,
+   "ema200": 2481.01,
    "candles": [
     {
      "time": "2026-06-08",
@@ -7591,23 +7569,14 @@
      "time": "2026-12-14",
      "open": 2628.0,
      "high": 2645.4,
-     "low": 2610.2,
-     "close": 2617.2
+     "low": 2602.1,
+     "close": 2614.5
     }
    ],
-   "patterns": [
-    {
-     "name": "Shooting star",
-     "bias": -1
-    },
-    {
-     "name": "Inside bar",
-     "bias": 0
-    }
-   ],
+   "patterns": [],
    "flow": {
     "available": true,
-    "vol_ratio": 0.71,
+    "vol_ratio": 0.67,
     "obv_slope": 1.0,
     "note": "Volume 0.7x 20-day average, OBV rising"
    }
@@ -7620,10 +7589,10 @@
    "group": "fx",
    "ccy": "USD",
    "dp": 5,
-   "price": 1.07654,
-   "price_time": "2026-12-14T09:30:00+00:00",
+   "price": 1.07643,
+   "price_time": "2026-12-14T10:45:00+00:00",
    "prev_close": 1.07619,
-   "change_pct": 0.03,
+   "change_pct": 0.02,
    "last_bar": "2026-12-14",
    "last_completed_bar": "2026-12-11",
    "today_forming": true,
@@ -8542,8 +8511,8 @@
      "time": "2026-12-14",
      "open": 1.0791,
      "high": 1.07991,
-     "low": 1.07654,
-     "close": 1.07654
+     "low": 1.07562,
+     "close": 1.07643
     }
    ],
    "patterns": [
@@ -8571,10 +8540,10 @@
    "group": "fx",
    "ccy": "USD",
    "dp": 5,
-   "price": 1.28826,
-   "price_time": "2026-12-14T09:30:00+00:00",
+   "price": 1.28924,
+   "price_time": "2026-12-14T10:45:00+00:00",
    "prev_close": 1.29077,
-   "change_pct": -0.19,
+   "change_pct": -0.12,
    "last_bar": "2026-12-14",
    "last_completed_bar": "2026-12-11",
    "today_forming": true,
@@ -9494,7 +9463,7 @@
      "open": 1.29179,
      "high": 1.29351,
      "low": 1.2879,
-     "close": 1.28826
+     "close": 1.28924
     }
    ],
    "patterns": [
@@ -9518,10 +9487,10 @@
    "group": "fx",
    "ccy": "USD",
    "dp": 3,
-   "price": 161.856,
-   "price_time": "2026-12-14T09:30:00+00:00",
+   "price": 161.937,
+   "price_time": "2026-12-14T10:45:00+00:00",
    "prev_close": 161.56,
-   "change_pct": 0.18,
+   "change_pct": 0.23,
    "last_bar": "2026-12-14",
    "last_completed_bar": "2026-12-11",
    "today_forming": true,
@@ -10439,9 +10408,9 @@
     {
      "time": "2026-12-14",
      "open": 161.325,
-     "high": 161.886,
+     "high": 161.95,
      "low": 161.314,
-     "close": 161.856
+     "close": 161.937
     }
    ],
    "patterns": [
@@ -10469,10 +10438,10 @@
    "group": "metal",
    "ccy": "USD",
    "dp": 2,
-   "price": 3714.2,
-   "price_time": "2026-12-14T04:15:00-05:00",
+   "price": 3699.3,
+   "price_time": "2026-12-14T05:30:00-05:00",
    "prev_close": 3743.7,
-   "change_pct": -0.79,
+   "change_pct": -1.19,
    "last_bar": "2026-12-14",
    "last_completed_bar": "2026-12-11",
    "today_forming": true,
@@ -11391,8 +11360,8 @@
      "time": "2026-12-14",
      "open": 3756.3,
      "high": 3770.5,
-     "low": 3708.6,
-     "close": 3714.2
+     "low": 3696.5,
+     "close": 3699.3
     }
    ],
    "patterns": [],
@@ -11412,73 +11381,88 @@
    "name": "EUR/USD",
    "strategy_name": "20-day breakout",
    "direction": "SHORT",
-   "score": 69,
+   "score": 68,
    "blocks": [
     "Strategy is WATCH for this market in the backtest (not proven after costs)"
    ],
    "bar_date": "2026-12-11",
-   "entry": 1.07654,
-   "stop": 1.09116,
-   "target": 1.04731
+   "entry": 1.07643,
+   "stop": 1.09104,
+   "target": 1.04719
   },
   {
    "market": "EURUSD",
    "name": "EUR/USD",
    "strategy_name": "MACD trend cross",
    "direction": "SHORT",
-   "score": 59,
+   "score": 58,
    "blocks": [
     "Strategy is REJECTED for this market in the backtest (not proven after costs)",
-    "Score 59 is below 60"
+    "Score 58 is below 60"
    ],
    "bar_date": "2026-12-11",
-   "entry": 1.07654,
-   "stop": 1.09116,
-   "target": 1.04731
+   "entry": 1.07643,
+   "stop": 1.09104,
+   "target": 1.04719
   },
   {
    "market": "GBPUSD",
    "name": "GBP/USD",
    "strategy_name": "20-day breakout",
    "direction": "SHORT",
-   "score": 50,
+   "score": 51,
    "blocks": [
     "Strategy is REJECTED for this market in the backtest (not proven after costs)",
-    "Score 50 is below 60"
+    "Score 51 is below 60"
    ],
    "bar_date": "2026-12-11",
-   "entry": 1.28826,
-   "stop": 1.30456,
-   "target": 1.25566
+   "entry": 1.28924,
+   "stop": 1.30554,
+   "target": 1.25664
   },
   {
    "market": "GBPUSD",
    "name": "GBP/USD",
    "strategy_name": "MACD trend cross",
    "direction": "SHORT",
-   "score": 50,
+   "score": 51,
    "blocks": [
     "Strategy is REJECTED for this market in the backtest (not proven after costs)",
-    "Score 50 is below 60"
+    "Score 51 is below 60"
    ],
    "bar_date": "2026-12-11",
-   "entry": 1.28826,
-   "stop": 1.30456,
-   "target": 1.25566
+   "entry": 1.28924,
+   "stop": 1.30554,
+   "target": 1.25664
+  },
+  {
+   "market": "TCS",
+   "name": "TCS",
+   "strategy_name": "Inside-bar breakout",
+   "direction": "SHORT",
+   "score": 47,
+   "blocks": [
+    "Strategy is WATCH for this market in the backtest (not proven after costs)",
+    "Score 47 is below 60"
+   ],
+   "bar_date": "2026-12-14",
+   "entry": 2608.0,
+   "stop": 2720.85,
+   "target": 2382.29
   }
  ],
  "upcoming": [
   {
-   "market": "BANKNIFTY",
-   "name": "BANK NIFTY",
-   "strategy": "trend_pullback",
-   "strategy_name": "Trend pullback",
+   "market": "HDFCBANK",
+   "name": "HDFC Bank",
+   "strategy": "donchian",
+   "strategy_name": "20-day breakout",
    "direction": "LONG",
-   "trigger": 62899.66,
-   "when": "price dips to EMA20 and closes back above it",
+   "trigger": 879.9,
+   "when": "a daily close above the 20-day high",
    "verdict": "WATCH",
-   "price": 64159.15,
-   "atr": 1023.9864619966191
+   "price": 873.9,
+   "atr": 18.276304014219082
   },
   {
    "market": "SBIN",
@@ -11486,23 +11470,23 @@
    "strategy": "trend_pullback",
    "strategy_name": "Trend pullback",
    "direction": "LONG",
-   "trigger": 1113.98,
+   "trigger": 1115.23,
    "when": "price dips to EMA20 and closes back above it",
    "verdict": "WATCH",
-   "price": 1123.9,
-   "atr": 23.5271684717752
+   "price": 1125.2,
+   "atr": 23.675226122786796
   },
   {
    "market": "TCS",
    "name": "TCS",
-   "strategy": "inside_bar",
-   "strategy_name": "Inside-bar breakout",
-   "direction": "SHORT",
-   "trigger": 2634.9,
-   "when": "a daily close below this inside bar's low",
+   "strategy": "rsi_reversion",
+   "strategy_name": "RSI(2) dip buy",
+   "direction": "LONG",
+   "trigger": 2614.5,
+   "when": "RSI(2) drops below 5 (one more down day)",
    "verdict": "WATCH",
-   "price": 2617.2,
-   "atr": 77.60084558448865
+   "price": 2608.0,
+   "atr": 75.23649947131089
   },
   {
    "market": "USDJPY",
@@ -11513,7 +11497,7 @@
    "trigger": 161.704,
    "when": "a daily close above this inside bar's high",
    "verdict": "WATCH",
-   "price": 161.856,
+   "price": 161.937,
    "atr": 0.8714392676418016
   },
   {
@@ -11525,20 +11509,8 @@
    "trigger": 3770.9,
    "when": "price rallies to EMA20 and closes back below it",
    "verdict": "WATCH",
-   "price": 3714.2,
+   "price": 3699.3,
    "atr": 114.83710845962293
-  },
-  {
-   "market": "HDFCBANK",
-   "name": "HDFC Bank",
-   "strategy": "trend_pullback",
-   "strategy_name": "Trend pullback",
-   "direction": "LONG",
-   "trigger": 841.18,
-   "when": "price dips to EMA20 and closes back above it",
-   "verdict": "REJECTED",
-   "price": 872.75,
-   "atr": 18.53986304445949
   },
   {
    "market": "ICICIBANK",
@@ -11549,32 +11521,8 @@
    "trigger": 1685.1,
    "when": "a daily close above the 20-day high",
    "verdict": "REJECTED",
-   "price": 1672.2,
-   "atr": 34.67141728929754
-  },
-  {
-   "market": "NIFTY",
-   "name": "NIFTY 50",
-   "strategy": "trend_pullback",
-   "strategy_name": "Trend pullback",
-   "direction": "LONG",
-   "trigger": 25513.95,
-   "when": "price dips to EMA20 and closes back above it",
-   "verdict": "REJECTED",
-   "price": 25848.25,
-   "atr": 338.3246984968904
-  },
-  {
-   "market": "RELIANCE",
-   "name": "Reliance",
-   "strategy": "donchian",
-   "strategy_name": "20-day breakout",
-   "direction": "SHORT",
-   "trigger": 1269.0,
-   "when": "a daily close below the 20-day low",
-   "verdict": "REJECTED",
-   "price": 1280.9,
-   "atr": 29.34103815500613
+   "price": 1676.1,
+   "atr": 33.57346239921379
   },
   {
    "market": "USDJPY",
@@ -11585,7 +11533,7 @@
    "trigger": 161.716,
    "when": "a daily close above the 20-day high",
    "verdict": "REJECTED",
-   "price": 161.856,
+   "price": 161.937,
    "atr": 0.8714392676418016
   }
  ],
@@ -12595,8 +12543,8 @@
    "name": "Chief",
    "job": "Runs all bots, combines scores, applies the rules, writes the website data",
    "status": "ok",
-   "note": "Finished in 11.2s",
-   "ms": 11174
+   "note": "Finished in 12.9s",
+   "ms": 12920
   },
   {
    "key": "data",
@@ -12604,7 +12552,7 @@
    "job": "Downloads daily + 15-minute prices (Yahoo Finance, free)",
    "status": "ok",
    "note": "12/12 markets loaded via yfinance",
-   "ms": 9428
+   "ms": 10664
   },
   {
    "key": "chart",
@@ -12612,14 +12560,14 @@
    "job": "Calculates EMA, RSI, ATR, Bollinger, MACD, 20-day high/low",
    "status": "ok",
    "note": "Indicators for 12 markets (finished daily candles only)",
-   "ms": 103
+   "ms": 128
   },
   {
    "key": "candle",
    "name": "Candle bot",
    "job": "Finds candlestick patterns on the last finished candle",
    "status": "ok",
-   "note": "15 patterns found",
+   "note": "8 patterns found",
    "ms": 0
   },
   {
@@ -12627,8 +12575,8 @@
    "name": "Flow bot",
    "job": "Checks volume and on-balance volume (money flow)",
    "status": "ok",
-   "note": "Volume available for 9 markets",
-   "ms": 2
+   "note": "Volume available for 7 markets",
+   "ms": 1
   },
   {
    "key": "network",
@@ -12642,9 +12590,9 @@
    "key": "news",
    "name": "News bot",
    "job": "Reads free RSS headlines and tags them by market",
-   "status": "warn",
-   "note": "60 headlines from last 48h (2 feed(s) failed)",
-   "ms": 1564
+   "status": "ok",
+   "note": "60 headlines from last 48h (0 feed(s) failed)",
+   "ms": 2033
   },
   {
    "key": "backtest",
@@ -12652,7 +12600,7 @@
    "job": "Tests all 6 strategies on ~5 years of daily data, after costs",
    "status": "ok",
    "note": "0/6 strategies TRADEABLE after costs",
-   "ms": 68
+   "ms": 82
   },
   {
    "key": "forward",
@@ -12667,15 +12615,15 @@
    "name": "Strategy bot",
    "job": "Checks the 6 strategies on the latest finished candle",
    "status": "ok",
-   "note": "4 raw setups triggered on the last candle",
-   "ms": 0
+   "note": "5 raw setups triggered on the last candle",
+   "ms": 1
   },
   {
    "key": "risk",
    "name": "Risk & mistake guard",
    "job": "1% sizing, stop on every trade, daily loss limit, blocks common mistakes",
    "status": "ok",
-   "note": "0 new signal(s), 4 blocked; today's closed P&L +0.00R",
+   "note": "0 new signal(s), 5 blocked; today's closed P&L +0.00R",
    "ms": 0
   },
   {
@@ -12689,6 +12637,427 @@
  ],
  "news": [
   {
+   "title": "Gold price today slips 0.8% as key central banks decisions loom - Invezz",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGRVM1lBRFd3NEFDMm5KRU45YURRcW92UEszbllMV0VDMzh5VkppNjJBLXFRYWRkZ0JjeGNJdDEtMXp2T09xZ0c5NUxWdDMzajl4SHZRNWljekVhcXFFeXRjT3ZGeXhDUElWNTJnQklJeHA0LWROZFN3cGdfTHp4WXRQRlE2OEtEN2ZNNGdKZlhGWTF0eHlSMW5DUTRSRXJvSXJqcWlWZ3JlZGs?oc=5",
+   "published": "2026-12-14T10:40:26+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Ringgit slips slightly vs US dollar but gains against most other currencies - Free Malaysia Today",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZjhqYXRGQVQ3UXNDTzM5V0RYdlRiTFZXYjY3NUhzUFQ1WDBTVGQyMnVHRVpLc2ZpUy0zLXhZa1FzSHpfUmxKQjkweVZ3U0tqMWxPcDQ5RWJjN0VsTnhyTUtRMThnZzJGQWVTMi13VHdVc0lCVDJlMjBwVHFRejk5VkxUbmVMVGF6ZHZHUHRtd20taDQxSXJJYnFxOUhza09YeU5zV3Itd25IbmVUa1RzTHdkdkZzbTlGM2xmQlctTldVazRiZFhUV0t5elFaZE9FdUJpNC1VaV8ySWs?oc=5",
+   "published": "2026-12-14T10:38:00+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List - Livemint",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZkRlNU5yR2EzQ0NkcGhyd3dYdWU1TFBsaGVFODNHYllpa1d1TFZISzM2aVR2OXlXM1lhQ2tfcHdlYVdaVEhndi05c2hPb2Y0YmxkTjNWeU1id2hSZ2d6X0ZvMzh2YlNodnVVNzQzOE82YmNzZlRCRjFNb3YwLTFHUGhjekJEd1F6QXdpa0xfREV5YU5RSklRdGNwY3A0UnZ6bkYwdTlIZlpiZEdHeDJCNXhoQVhBS09QeVRGdWNpNUdaYV9kN3JaUG5XcHFhNkpUUlhGcWxPMktyMEhVR0FNVEtyQjhwRlNzOUlmTWluRUJwU0dQc21OXzI1blBIalQ1VXBfb1N3cHpxWGFMWHfSAZMCQVVfeXFMTjFYeC11anZLN0dTREwxaVhaNUVvR3RoQm5STG5aUUpEaUtOLWxBaDU1Tk44c1NJWjRwM3pGSWk1bnNrRmJmMEtzZVhpX2k1c2FyZ0VQRWprMjFOanRnN1RaZjkxdzBGQmRoemkweDdvSUtVMlpSdXpfU2tCRHRGemNieDk3U3RDZ0RGVzNxWE1XTmFiSDl6RVd5OVNGdHZQanJqaFc5SlhaaGNSVmN4eTVRNXpZRUM3YWtzLVctb3I2QU1VN0Y0dVdoR2JWZjZ4TDZ0ZTFsWEx1eUU2Tm5kLXlJc0E2Z2JfQjJWajZXaTdrRmQxRkQ4WktySUc2V3RGODk5NDlZSXA0NWRkVDIzcmdHZWs?oc=5",
+   "published": "2026-12-14T10:37:46+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "SBIN"
+   ]
+  },
+  {
+   "title": "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOZ3RwNlBNYnBDdjl4NXE0NEhLT3JYLXNyZXF5b21nRGdvTW12MV9ITW50U09Cd3VrZlVSWDZSRW9nRWpBLTd5X0otMVBjY0VGa2FhbTBYOWZkU3ZWZTVDMjBENVpGTUJTLXRFLTJMRDV2blVJNm5HVVZQQXdhQUJmak12QUV1Vm9uem5VemFRRVRvT0ZLR25MOUV5VDVRYTRJUW1mU3VVRlJiekVrcnlkNlRaSEgwX25pUjFnSEJ4a1U4X3JQVDdJYWlzc0N3OERSNnJMcFB1Ukdxb3FrTjljb2VZM1JLUEMxZlYtNTdlRndRelBHSy1HZnNWdUZueE1SblJVNDlZYktUYU9TbVZ0MzQzNVhnYmhTT2hzSG13VFFpSzdqTVpuWTE2QXlNUFZiOEF1ZWltZmdtWXFCVVJZ?oc=5",
+   "published": "2026-12-14T10:36:23+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "TCS"
+   ]
+  },
+  {
+   "title": "India stocks lower at close of trade; Nifty 50 down 0.14% - Investing.com",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDc4eWotT21QVzhSV2dYc1haODZJUWQ5QzF4cGt2aWFLM1RISzIxaGE3X0o5ZlJMLWpOYzlDQUFMLWJCOE9faVJySVg4Mi1ENXctZy1LWVp5TFJJWmx1UWxYNmdTNVNIbklFOXo1cWd0WEpEbkE0SVlONUpMMlhHTS1zUmRLS3VZTDNoWlhMVTV6OGtVN1FQbS1NLUpBVnQ1WDJVUTlLLTg4dG9ReTJ2Vg?oc=5",
+   "published": "2026-12-14T10:36:13+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "India shares lower at close of trade; Nifty 50 down 0.14% - Investing.com India",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVkJhLWxWRzRFejVpeE1oOXRJYWRvbzNIak1XaFZvbF9XQ21uR2NDUnpHT0dZOTcwQUlydE5nNXNnS1BfRVZEVGgyZHV4Y3dMWGdWT3UtODBXV3YtMFpvbTdtVGd5T3lzRDNTdzhvbVBQLXpEZG9XblZVRVBNc2JOTFlMcHgyaThlQWJQQl9fVTQwdUhTUTZpZk04ZjdlVEdCZ09ONnd6aGUwa2lKTkpN?oc=5",
+   "published": "2026-12-14T10:31:59+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Taking Stock: Nifty ends at 25,930, Sensex closes flat; PSU Bank index down 2.5%, pharma, realty shine - Moneycontrol.com",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQXNBM1A3Z1ZEV3RaWHRSQlREeW12UGFlR1A1cmtGVHZFY01tQmVEUzdBdy1nazc5NHZZRXhaNXh3blYxSHdPTVlJNDYtUi1sc2dvdDlRSkYwQ1BDRzBycmY5eGRLSFVXdjRvWG5Danl5Y2ZvV29aTkE4Wk8tUHQwSTNmSUl3NW8xZXY2UEpscWNhcTJHMDBEdENaTkc0bU51aGVGQl9idmRLeWtSVDhHc2VlNms3dFJOYWpyN0F4LTNrT21uZnVHUWRkMU0zWU11elc4NlZwa1hocnFxTEdGX1dETDd1VWtUSERLTDJNbE1KVU5sMTdN0gH3AUFVX3lxTE5Bc0EzUDdnVkRXdFpYdFJCVER5bXZQYWVHUDVya0ZUdkVjTW1CZURTN0F3LWdrNzk0dllFeFo1eHduVjFId09NWUk0Ni1SLWxzZ290OVFKRjBDUENHMHJyZjl4ZEtIVVd2NG9YbkNqeXljZm9Xb1pOQThaTy1QdDBJM2ZJSXc1bzFldjZQSmxxY2FxMkcwMER0Q1pORzRtTnVoZUZCX2J2ZEt5a1JUOEdzZWU2azd0Uk5hanI3QXgtM2tPbW5mdUdRZGQxTTNZTXV6Vzg2VnBrWGhycXFMR0ZfV0RMN3VVa1RIREtMMk1sTUpVTmwxN00?oc=5",
+   "published": "2026-12-14T10:31:37+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
+   ]
+  },
+  {
+   "title": "Sensex ends flat, Nifty edges higher as IT, FMCG stocks weigh on sentiment - India Today",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdFRPUGVWVU11Zkh4WGlnQ1JzU09qWVBnWVZ0YjFrcEV4VXlNTmJoS2pCWU1VRWNJUGJ6dFJWcHVGa3QxU0RQcUhRMkd2VkRJNFlXdkstQUZtQklVWGNIWTY1azlwQTEtVHp0a0p5N0RTcmwxSE1SV3JMV1dSZ0J0TjhITmo0Rlg1QXJrNDJVXzh0WkpFbEkwRE53bTgxQnd2UzdXVkhYaVJIT1pJVXF0UjBWQTdoSWR0eE8xMk9iNGZXZnNXN0Y1VE5zUDBtV3hjSFE3X1RRTdIB3AFBVV95cUxPVi1FaHZoaWgzMVBGX2lYNnFUWnFzaXMtNmR4dVo3Uy1LOUlsLTI4TEI4Qjg4X215WDNBQnRaSmswV1lTODByQjhBX21TSS12czFKZ3BBNDZ5OG16Y1hxb29IdmRLWExYZVAwYWVZV3dMX0VKZTNTcXBKaWRuSnZzcGo0TExCdVBNUlNITjJzM3hmdUo0U3ZOcXVNblhpUXNLUmF1MjZvZm9sdVo1N3dpazAweWNXWDZ0REd0QU5PNzZiOS0tTWs1ZzNfOGIzVUZwQ2RNVlJsYTJzdG5E?oc=5",
+   "published": "2026-12-14T10:31:10+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Closing Bell: Nifty 50 Ends Above 25,900, Sensex Flat; PSU Banks Fall 2.58% - Dalal Street Investment Journal",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcS03czhLMnhVdndUSVVtb3hKZlNtSWE1WUxobUNIWmY3bzFFOXlEMDh6ZjdOTVpnWldCR2NBVVI4aUxkaW8tWnVVUHdhOVBtYnZQbEJXaF9nVHQ5TWU2bTlEQ0xDM2tMby1nX2pya3NiTTFyVUZ3cTRYaDhNc0t1QzVuaTU3THp0M1g0ZHdVN09MS2JDbnBzeWQ1aEdZMHdNaVV6WnZvSWFGcVNkTmtWTTNIQjZqMWQzVVE?oc=5",
+   "published": "2026-12-14T10:30:31+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
+   ]
+  },
+  {
+   "title": "Sensex, Nifty close nearly flat as investors book profits after recent rally - ChiniMandi",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnFpYkNNSFBUNVZselNoSFVKZDJPa29YM0Y0ckJPdk1ENmZzSEJxcWdadWxSc1VRTkF6Q19yWEZLd1dDd1pSVTVsMGZzWWEtQlJxZGM4b19MYU5JdnRpUUxUcEZ2Y2oyU0pLekxNTExEczFWLVFfVFRRU0RiUzJJT0hHYkxKcFZLQ2U0LXJQN2tSMHFPTmF0TnFjVVpRa3ZRaTkwVGFn?oc=5",
+   "published": "2026-12-14T10:29:44+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Nifty Holds 25,931 as Sensex Flattens; Construction Leads, Textiles Lag - scanx.trade",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQODl5SjlmYktUT01PYTJ4ejlnWEFWY2t6Mm1vcnlhSUQ3WXF3MXYxWnZRMEZibV9USzBWRnNPbkVnWndYTkpzVmtsVmlnMEpfT2hlVzF6UzF2TWVvY2ctUlFUMWpNQ2F3TFpGYjhEaFpZclZMRW9qQ0YwZldvNVNJZTBiMDM0M1FtVWxuZUppdmpJVzBLekhZSXRlR0JaaGlMU1lwR3FzZ211Rmx6b3ZPZHJlYU5MOXlxUDhmb2NWOEVKSUpzcjk1TEFMZDRtMkdiTjFpdlR3NklOeXI1Y25RZG1mc191SUYyVE0yeHBRNXNzbHlpNzJLcUJnYnQ1VFE0?oc=5",
+   "published": "2026-12-14T10:28:05+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Sensex, Nifty end flat: PSU banks slide 3%, Sun Pharma gains 4%; auto ancillaries rally - CNBC TV18 - LinkedIn",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3VyelNhanVWSUlIcHNiSlI0TmJxV1BzMzBKdi1GcUZZbjlnM2l1M251bE1ZNnFpZGowdEVpR20yd045R2tCbnd6aXl3c2lIR001ZS1ydjhlcFRzbUk0UmhoZk54c19oc2xEVllQbUxzV2g2WDNyZmp1TXk0MW16aVFOUVM4VXM0cDNWRWlmbmJjVEdXS2g1OWlSNGpZY0UyZFpEN2RrVjdpNjhVMkVLaHpTNUo?oc=5",
+   "published": "2026-12-14T10:24:33+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
+   ]
+  },
+  {
+   "title": "#Sensex, #Nifty end flat: PSU banks slide 3%, Sun Pharma gains 4%; auto ancillaries rally - CNBC TV18",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE9HcFd6djhXa0p0VTFzWG9OUm12M2dfR3pralVCZndIRXZXMXRnbC1KN2dpNWU3eUFTNjJ3c0Nob1FERkh2Yl9VOVVHcl9IelA1TjNvSldMR1VUYzFlU1ByOFJXZWVldWgwcEpUM1BZc2xBLURtNjV3UEZqZzltVldWc2k0WDRvN2xvRFlNMGJILWpQUDV5RFVzMjZRb0dvZDl3ZG14VFM0RjE2UnR0UlhuR2Z6bTZLQ3RtYTYzekdxZDTSAcMBQVVfeXFMTkhPR3BXenY4V2tKdFUxc1hvTlJtdjNnX0d6a2pVQmZ3SEV2VzF0Z2wtSjdnaTVlN3lBUzYyd3NDaG9RREZIdmJfVTlVR3JfSHpQNU4zb0pXTEdVVGMxZVNQcjhSV2VlZXVoMHBKVDNQWXNsQS1EbTY1d1BGamc5bVZXVnNpNFg0bzdsb0RZTTBiSC1qUFA1eURVczI2UW9Hb2Q5d2RteFRTNEYxNlJ0dFJYbkdmem02S0N0bWE2M3pHcWQ0?oc=5",
+   "published": "2026-12-14T10:21:36+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
+   ]
+  },
+  {
+   "title": "US Dollar, Euro and Chinese Yuan Rise on BCSE on December 14 - REFORM.news",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWtFTGFqek9MX2gtTldpQ0JTbUZUcWRXMnBPMXhMb1BoZlJFWmRvTkM1NW1va3UwV1llMmxfZWNwZXZkdjAtZ3dDMHR3S3o0TFd6VlZDZGxzNmlZZ182RjhLekkxT2l3eEcySUdYV3U3RlFHcF8yc3c1VEFCSmpKaVYta1RBandiaWVF0gGQAUFVX3lxTFBhbW5HNXVkcmNEWkR0WnUyWXcwNjFpRlU0N1NKdVh1U1c3azk4d1l5M2xTT25yQW9SRjZydEFLc0Z1VnJiRHRkWW5jTEZvTkFPamUzaE9mLWxVb0pQejhBOXdYbHQ2dVFlbi1Nc0Q4WkQ1ZzNQWXhPallZcEkwRnk4cVpacXJiWnF0R2Fzc3hRMA?oc=5",
+   "published": "2026-12-14T10:19:02+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
+   "published": "2026-12-14T10:18:06+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Market Wrap, Dec 14: SENSEX ends flat at 84,602.55; NIFTY50 settles at 25,931.50; PSBs, IT, FMCG drag - Upstox",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTFaMWVYVnVlM3BSdW4taE9QTjdGX0pzSVZhWVFxZXAtSV9GY0VLNUxXZXdqN3hsbWVKVXBMSm1TdE5vc3dLZGJyOG1SdW5EdVV3VTg0MWJPMGZVSlBkYnZEeEQzNEV5M0dNWGxRbV9OYko2RlhmeUs4RG9TRm1XNk9LSUxsWlF3VGNJUWdvTnpqTVBBNkhPVGMwS0hxLWYyc2dDUldfaGhpSUdEa3VYSWp6VHU3Q0JWZkx5N2hsaTIyZU9WNjRZRmdFTy1DM0FCV2JqVmdtY0FodVY4My1sakFR?oc=5",
+   "published": "2026-12-14T10:16:15+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "CME\u2019s FX Spot & EUR/USD Futures Reach Record Volumes - Markets Media",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUFJNU5qNUxQajBMREhQSmNPOXJlQUJ4SU9YRTRfVGx4T2dsZlpMZW51bm83Q3FoS01jS0s0cWxTclhfaGwxMzNpZmNnczcyOU5ndEVsQWJhdGlWdG5Nb0lGOVNvZF9BYzlGMDd2VEp4OS1TQzJRUjk1ZHdJMlo0U29Pb1l4dw?oc=5",
+   "published": "2026-12-14T10:16:00+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: Will a Stronger US Dollar Keep Sellers in Control? - Investing.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOenB5MFlkUVFJZUFuREhndWpfYXpfSkh6REFBZGJsYTBVMWd4NTNMMk8tc3lNSGVYRDNzX1lfZmhjR3N0emNiVjZwNEZ4NjZ3UUhOWXI4bUhXV2Q1bjZBUDZiQ3NKZlhUNTZDSDFsUWZoa09QZkJDTGJVYkpxUXRQUWI0SzVxU3A4dHNvZG00bmNNNUlnejN6YjZaYUhCQ254bFhGaVJ2WHh2ajVaUVhKa0ZoSEs?oc=5",
+   "published": "2026-12-14T10:11:21+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold Price Forecast: Credit Stress Adds Risk as Fed Hike Fears Persist - FXEmpire",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUI1Qml3VmdfcnZuN2U2TTc4X0c0ckNNQzdxemFVZ19qMm5jc1FJb3IzTUl5d3VWdFlCUFFBR3RqdUJ2SlBwUDlVbnNMeWpFRmNUY3hRNVUzZGgzVDF2M0hZN3RBaTc1REJLbThkczBTTmc0TEkyQU9lTjg0Y1dWY2VSVXBKLUNpUjdPWjBHaGMwd3RRSFdKbkZFai1mbVUtaHgyWWJoaUVKZUh3UkpwcExBWHc3MzNlZjFMQg?oc=5",
+   "published": "2026-12-14T10:07:01+00:00",
+   "sentiment": -1,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Nifty, Sensex eye 11th year of gains, first such run since Nikkei in 1980s; what's next? - Business Today",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcFozb1RHZVVveTBadXZzU2tUOGF5VUI4a3Y2am9oQXUwQW0yLVREUTZBbkVXMy1UNTg1djVBdllHbGpwYjhsNHZnWjZSRjVSSGRGbDRQLV91cHV6NG9mTHZhamJTaHgwR0tGQTdac3A1d0dHekp5UnJGbUJ5XzdhajNfNVhCWFplZFljeGt6YWhlRzdvdVlpUE5CVXNMZU1PWHljT2lsQ2JtWXNyOG9iODNMWHBtRjFDNDBFRVowOTZzUWptYlE2VVNURkRJRUxtLTRRU0wxcmt5QdIB3wFBVV95cUxPbFhuOXp4Z28zWktaXzdGN0hKdmVGbDN3MDBpSUZWRGhPS3ViYy0xVmh0b3hSNEgyRlNrb2JPNnVHOTRyX0Q2bGh6Rm9VR1lJY0xNeE9lekRjWE5ucEJkNHhfaTMwME1zdWswbmZMWnZYczNuS2RqY01xZXRsVFVZc0FxRlhqYjJUN2RqaGRPZ0hzUDdKdWZnWHRIS051dVNSa3hVNkJJaEhkZzFRZnYweDZNUDBXZE9kS2UzVmViTkJ4WHluM1A0dVlwNDdoUl9kTmJLY0N2VGlHUnBfTkZn?oc=5",
+   "published": "2026-12-14T10:04:36+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Gold Extends Losses as Dollar Nears 21-Month High and Further Monetary Tightening Remains in Focus - Yahoo Finance UK",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1JLVzFlUS1kcjJPM2FIWTRYRjd4emk5XzJ4b25oX0U3S3RYSkxkT0tmNERlc2hYVTZSLVlYem9TamQ3Z0tMbG02SzhNQkwxanl0ZG5OOEdORTFweGFyb2xpVnRYcXpRWDRnOTlsZlZ2dlNKbXFua3E4UkNNR2NFbnpHS1FQX1Vo?oc=5",
+   "published": "2026-12-14T10:03:10+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold and Oil Markets Brace for a Central Bank-Heavy Week as US Dollar Strength Takes Centre Stage - Kalkine",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQlZpNjByMHVHazJsNll6Wm1aZm1MbUM3dkJTNmFQekt6LUxlTlBxaDVTR2FCb1poWnVCSk9Wcl9pbThSSk51N1dyaktqcHdlSXNaMG5oT1UxMl9lSFBzdlpLWnVIUFV3T0tURkVibDZ4ZUQxTF90ZUlYbVQxNTN6NkthTFB4d2NadzNFeC1QbVJKejhtcGZldHdzaExrREJaRkFuYXRqdDdKR3JxSU9yeUhrQVFhdngySmttdHZFbG5jNWRQaURRMHJfODYxZkJGNm04?oc=5",
+   "published": "2026-12-14T10:02:00+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand - Yahoo Finance",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmhRY0VraENQOEttWmdnMzcyT21UZS13MGRMalg3YzR2MWEzcjNCdUNLNURvSWEw?oc=5",
+   "published": "2026-12-14T10:01:33+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "GBP/USD, Oil Forecast: Two trades to watch - FOREX.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWJHX3FtVFRSenB5bWs2YTg3ZXQ0VkNiTmpucnFOQlpCeXJBc3NWbWFuZURZajBhRENrYVQwMWlXX2NiRVZyQlNsZS13TEVGLXFBdkNUUjJ0THZ0dWxfTkVPSWlMWlM4U2dZa2tka3FsemU2ZjNOYkdsaFNuTElIVDNud1gwZkhxeHAxdEY0Nzd4ajliVFZ0ZmF30gGmAUFVX3lxTE9WUWpEWEllTEs5RV9qenZIdjkxb0h4N2MyYXRDY3ZyS2VnS3JoUE1PRHlGSmRoN1ZfUU5lMXpYTmdCeUU1VlZmNVZjOVUxSU9MalVnU3lJZ1FyblJOZDIzQXlBaHI5ek50TEQ1cE52LVZ3RDZMYnBGbWd6eUNsa3VyOWhUVVBIS2pEN3BURlR5OUs5UUQ4blFyS2RuMHFKVnJRVjNOc2c?oc=5",
+   "published": "2026-12-14T09:49:52+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "GBPUSD"
+   ]
+  },
+  {
+   "title": "106.50: US Dollar DXY could edge towards this level \u2013 ING - www.tmgm.com",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajVMN1h3LW5nZkVyLU1PRHR1REVWbEZLX3hnYURhN1lTQWlrTWZPMVp5a09WMTFEZFE4Z0xXNUVrN1g2MVlscW43SWlJQzRlNmhfZW1talN2UVNZbUt2WnZOUmJlRTZuSmJ4al9JU0Y3dTJJUGRNWHI1R2xNOGV3a29neUluT05CSG51TjFBd09vM2VBdG15UEd5N2dWdng5TmpaNGlWYjF4aEQ3Sm0w?oc=5",
+   "published": "2026-12-14T09:48:24+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "21-karat gold price falls 50 pounds per gram in Syria - \u0633\u0627\u0646\u0627",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ycGxyQ1Z3TnNCUzJEVkN4MEMyZFJJMGtFb0VfQXVxYm5zcHNDNDdxbVZuNzhsQlkzSXpCeENLb2F2bVRwSk9FcEFsNUQ?oc=5",
+   "published": "2026-12-14T09:47:57+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "GBPUSD",
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "EUR/USD Weekly Forecast: Fed Hike Hangover Meets ECB Week as 1.0755 Comes Into Focus - FXEmpire",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHBVT0piTGxwTE52Z3BqbjFMYlNMTzFCZncxSkxWN01pcEZNa2hxV1RDb19MLW50RmJQcHFCZ1dFWEJQakZ3c0tYN3Z5VDhyT3AtZUh2QXB1emtqWlZ1UlphNG5pMmZkalR6bTF4Z1pUanpuWUt2NmphMlFTV1pqRUhRM1ZCY1FPREo4ODFlMG0xdWtUT0RybXRMYk0tS1llR2xZR0FxYm5lX3hzb3gyTUs0emJ3anc3cFA1U21MMGNuak1Mck9TRUZVRHZPWjg?oc=5",
+   "published": "2026-12-14T09:45:59+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "108% YTD returns! Speciality retail stock under \u20b950 jumps 20% despite Sensex, Nifty sell-off; hits 52-week high - Livemint",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQk9pVDVfZVFDWlZCRDVNMFZWYVZaOWlMay1DVzdDYnBvaFllY1dyMHhKaW1MQmowOE5XampVWUxpZl9BTzB0MDZPYWNhaHpGRWZJY1kzYVhVZGg3N2picmhHLUlKQXl2VDJjempCMVEyRDBrbmh6MVFia09HalQ1a2xDcjBSb3NtMDRkV0NyaGdJM0xzTGVMN1JpSUZsRWJJS2JaM0dkUXhGVzNuemt2MHZiSWdKNERwZEpwYWtzM1hMUlN0MVd3VDRpMER2blNLMGhFLW4tb1lKSC1BMHdqTlNJSEtwZlVRRi02VGVvYzdETTJFV1JkVmxONGp3aGNKTENkR3l3WEFOd9IBjwJBVV95cUxQVkd5bW9LcnFOLThUaml2Z3pvZ3NjVUlLRUxveU1GNkhEQmI1UzdtZ3p0Z1VPNlJjcFhFbGFGaEEyRDBKczdMVi1zblMweE5POWtySmR5aER6cHBzUzB4a3FaMTA1S3lzNHN3eENVckJic1B1bXo2QjlVUmY1bGh4TGdEQkxvQmlBMWVjZWtuOWptdmVhbkd4amVjZV9Hc3FhOUt6Q09sTEhVQ3o0Y3NXY2g1S1hYa1g4Y0pDdFo3WnBDZHJNaU5saVFMbHgtSVNfeEx0VWZwNkZBUkhvM2cxZThfMV9KSkdFUlRfZXpVV19wWGx0ODA4WU9UbVRWTGowRE9fQTJPQ3RBWDdvZEpV?oc=5",
+   "published": "2026-12-14T09:45:17+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Snowbirds must find other payment methods as U.S. Federal Reserve stops processing Canadian cheques - The Globe and Mail",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkFzQ0stcm1tdGxOZllXek9BWUZIaW9FcTVuNGVscVpKQ0gtWHJheUNHNlZBSGd6d2NiQUdad0hNb3dERUJLejJfTWl5anB4YUFVMTFuQmEwSG50YTRsNFEzS2xwVEliMlM5U2ZSV2tHUFVjS3VzSlpTdjZSclVDRmhWa0djOHJsRjE2V20xeUdjVUFfTVJrZWoxMFFjQ3N4MUloQXlzYUZjeXJqaURieV9kalhkUG52SHQxaDl4ckZiYkZlYkRTU3FkV2NQTHByMXhUdXd4VTZnbmZHU2M2bg?oc=5",
+   "published": "2026-12-14T09:45:00+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "USD/JPY Forecast: BoJ Rate Hikes and Japan's Fiscal Policy - www.equiti.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHFwT2dYaGZlZDh1QmpxanZ4WjUzN2lzTEhpVVUxWGphOGE2ajFKSVBfbkRlcUxRcmN4VFo4NkU5UmdqSndjdzVpOXlSUzRDWThhSzVmUDhSbERGdlFJT1VCU1h6V3BvTm9UdmFuaHczS3BPZFhSOGdMcW1BdnBtcjBjemI0X0ZzYnJhUlA4U25JWHA4NzJ4eFZNMGFWajdLd29IWmZ3?oc=5",
+   "published": "2026-12-14T09:41:28+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "USDJPY"
+   ]
+  },
+  {
+   "title": "Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
+   "published": "2026-12-14T09:35:00+00:00",
+   "sentiment": -1,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "US Dollar: DXY could grind towards 106.50 \u2013 ING - FXStreet",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2ZWNUxndm4xQThYeW1hZEI1Nkdjc05CSzlmMlo5QUpPZTB1M2FZS3VJTnVzVXNmSGlnaDlJbXJ0RlJualhXWlNZcWpIMHRhYXNacXFGZVF1b1p5VnY4RllQdmIweGdsa0hnT0cwOG1VZEdHOC14MzdKYUoxanNiWEVtNVc4TlNfTzhkSjZJYw?oc=5",
+   "published": "2026-12-14T09:30:18+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Exchange Rates: US Dollar, Euro And British Pound Today On 13 December 2026 - NileFM",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT190TEVoRGpfbU9YdVJPZWw3V0V1dzJLTGM4Mm9JSUVrVnh2dGFjaktEQXAxbG8zTTdnTVFtNmY1Q005ZlY4Tzh0ZXM4TEdORF9nYWozMHBzbVdzaDUzOHNOQ2NsTXRuU1BWNDlaNmtHN2JLdXo0cmZPQ3VxemJITHlTZlpCdWp0NGkyN3kwRGxyWVowQk9XeVhrSXBSWktfWkM4SDBmQ2p4SDhjMUNVMQ?oc=5",
+   "published": "2026-12-14T09:29:10+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
    "title": "European markets mixed ahead of ECB's policy decision (EUR:USD) - Seeking Alpha",
    "source": "Google News: Forex & gold",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeHJ2bjNVTU9DVVdrNmhqUlZPMTVCeUpwZWdyVl9GMDZJSnlmbFNNNTBjdmZ1ZmpGbk5HUnltWjA5Y3hVQXNwTTFYN1BsTEwtRkFUdms4QTg4cUZTVVU2RjFvQnZWNmNrWTl6aDBwLXFnYTRLV2pvMUE1cFJ3S3cxaUFTSllLeldzR2VHa1puQUtfakZn?oc=5",
@@ -12700,9 +13069,50 @@
    ]
   },
   {
-   "title": "Bank Nifty falls 0.7% to trade near 64k; PSU banks lead losses: What lies ahead? - Moneycontrol.com",
+   "title": "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here - Livemint",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQallNRk1MTTZwQmRBMnJneWp6YkFkck9KTmdySDA5TXlDcXlQZVc3Yk9TY3RuTWs1eHR2cHlZQzhPazhNVFNjbkpqLW9XTmVTS3VaazY1LVhZMVFsT0IyODdOMzViTERQN05mbzlkVGtrMDUwVDdSTjdlb3ZuaDNfbUM2eEg1NmgtbDVOdW5MRTdnVjlkam9UbFNzZ3RMQUdJWFdOZnZDa3dweXVmbXNrXzFWeUtNRC1qbm5YZW5ET1JKaElzcG80WnMwbTlyZkh3TVEtampsTUlTQXlkblp0VUJuNUZuNzhGTVN2a0o1VVp3NGNXUXM5NE5RZ2t4Z1RkS0pNM3hMRjZGMGFLNE5Z0gGUAkFVX3lxTE1KM3VuN0g2QnBwcmxjd2xPeXJSdVppeWNYdXFNdGVCNnpFWXIwWGJaVDUzczMzZ29jRTFHQTBGdHhKc3RsampFSWZZMW1LRF9Db1BIVkhkbFhnMldEalVlWmN2QzIyTFA2MVMzNEZ5ejM5RUdXTl9DYjBYQ3l3d2otdVgzSU1Zek5GR2hkZFhVWkJJM2dsSGZsdUw1VE9nTHd0N090ZFpKRmxEUERsWXJNOG43OUVVNmxTaE15M2p6Q0Q2cXdTbWc2TE01Z2RROFRxNmtHdjBlMDdtRkhSdkxDeGZsRWJ2WHMxZVRYTzIyQ2hSZ1hVX29RZ0dPZ2JDdnkzekhUcDVYZjAxUEF5T3Z3SXVQZg?oc=5",
+   "published": "2026-12-14T09:19:55+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "ICICIBANK"
+   ]
+  },
+  {
+   "title": "US dollar pulls back from 21-month high - TorFX News",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmxIOEk1WHowcC04WGtUU1VDeUVMLVExbnQ1TzlZZHJBa1ZteFhvZERhdVRuN0ZJZUJ4TzZ6YjNjVEVBaUZodGdMZ3pyQXRzVHNTeVhPNy1WWnNnbDZlLXBNZzl3MDFxckZaZDJjeUs2OGJLOEwyWXpsSlBweF90SjJmeE05QQ?oc=5",
+   "published": "2026-12-14T09:19:05+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "DBS analyst cuts target prices for three retail stocks on stronger US dollar, weak consumer sentiment - \u8054\u5408\u65e9\u62a5",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNTB3eVA5Wkg2bG16NURxSnZfNkNYV08wUGdmd0lvR1c0bU1rd3VkYWFCa0V5YjlaUTZ6WWMyTF9mZThjVl96Ty0zUHhWVjVBbFFHWGtTbU5rNGxHeDVjMXZRODlXM041Z2djMVhJR05SMDN0UUtrVDFyX2EwamwtWThmcDEyMTd0VS1jLUtFc1l6dGM2d1R2RXBBWlg0SWRZTW5kQzhwLXhHU09DWjdlT0I5dEZuRzlmTzNHT3FTcks0X015VVlDSURDLTRkV3ppU2FLa0Njbw?oc=5",
+   "published": "2026-12-14T09:15:26+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Bank Nifty falls 0.7% to trade near 64k; PSU banks lead losses: What lies ahead? - TradingView",
    "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlVtdzNzSFZwT1lOYktVY1V3eWZqMFhTcmptQnF6WDI4dnNkVVFwVFd5M2dncFV6RnJmZGkxbGtfeTR6MmItOGNTbnhKR0pMX3kweHRmOUN6WFozVnZZd0h0cU9nTFI1V0N4UW91QjQ2X3Y5eF9pWEZDS0hnbGxidWhFMVRaODVmcVdEU3RsbGFIMUx1enBJWUQ3bDhEd1lpYmxKMjBzME1ab0JGbDhvLTZZNEdFbFZxeW9jbFNjdzZfMGtCdjFyWmpIaEtpSkM0ZUI3OVVnS3TSAd4BQVVfeXFMUDF3aXM1eHZoVFkwYmd3Y0R2b0dZZXNVQjN1RG82cndRRlNZV0dsLTlNUG9UQWx2cGRiemlXNlllUllteDlHUnIySjV5cFEtdzRxLXpIOWxvMWpSMXMtWjVucXV5VHI1Mi1RejRSUDdnOUd0Mm1xWXdIeHdCYVhJclZBN2VDUDBZdUpuTFFRRFNLak1BS3BWd1Ayb2R3bG9ZRlZpeUdUYVlNZ2U3MnhDTlFHbWxYSkxhWDItY1RNSVU5eVgxbi1nOGdWNnl4anBZcWJZQ3lqVGlOYkNKQ1Bn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGRrS09HVzBha0tjQ193RldJMEhrSDh1QXlsbjhiWE5WUEctVTFQUVJUckRLd0RBbUk2Z3B5SndNNkw4Z2lnUHZ4UUI3ZlliUG1uNjBfVGhlcGFaRERvU0JaT19sMmFrbmMxbmtYQkYyQ2V0UFpVd3dqa0Uxa2JRM0N6TjdtS2JZV01hdDBEOTNNdVBfVzZXYnpvTF9qaTRJOWlYZURPbmJBT3h1bWVuU1R1ZmJYUTExbUR6eWhuaTBXVkZJMV82M21DcFBSdHNNQ0lFQUJR?oc=5",
    "published": "2026-12-14T09:15:07+00:00",
    "sentiment": -1,
    "high_impact": false,
@@ -12723,53 +13133,11 @@
    ]
   },
   {
-   "title": "21-Karat Gold Price Stands at JD76.1 in Local Market - \u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0627\u0646\u0628\u0627\u0621 \u0627\u0644\u0627\u0631\u062f\u0646\u064a\u0629",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekMxVFdtN2RYZXpsR285cTZHWU5rQ1MxOENUN0pYa1pNQkpGakdoM1lqN3J4WFRhYm5nZ2dtSjJtWjd3WWlvX3hRU2tVWFY5TG03Yk9WdU8tOWRmZThVXzNUQUtlTURpOU1aejNPMVJlRG9RWlAyNG1SemxQcno3am1ubXBHRVk?oc=5",
-   "published": "2026-12-14T09:07:05+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "GBP/USD Forex Signal 14/12: 1.2900 Support in Danger - Daily Forex",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWV5MEItLVAxSjRLWFhGRV9HSjZUeGt2c0JkY2tveEZYRzVRYzJNQ0Y5Z2poVW5nVXRJc2M1NDdVQWRSekswY19DclB3V3VkbGpLWm5zdU1tS1VYMTBpeEFmSWdCOEM5ZEFaVnpLQ3hVdXRkaWtocXVzSnRwRHMtOVViR0JYa2dXQzNlRDVaNDhwUlh0eEw2bmtRclFYQQ?oc=5",
-   "published": "2026-12-14T09:06:57+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "GBPUSD"
-   ]
-  },
-  {
-   "title": "Gold Price Outlook: Could Another Pullback Come Before the Next Rally? - Investing.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1dMQnlOVFZZVDNzSFlNa0pzQlBDM1hTSFQzc0NjaS1IUTMyY2h2bVd4TnY4SE5HSklMeVVJamw1aWRVeVdOX2M3a3VPay1keXpUSS1lc3RlVVlJOHN0aDNRektselNMcnEyNUhRSWNHdHVuWXluQ3QzRDQ0Q1ljdGlwZ2sxWENRRHhEREtYYTgzVGE2RXNNZl9YTUNSTk9uanVhdzIzYjNwNlotc0NDY1p2MA?oc=5",
-   "published": "2026-12-14T09:06:30+00:00",
+   "title": "The Philippine peso closed at P64.18 against the US dollar on Monday, December 14, 2026. - Facebook",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeW5CcTk5ZEdkSWJkR0tWTzhHYzdLRWtXMDNVY2wwY3owV3dBYndnZXVkNGRjeFJfeEU3ZzNwQTBJZWVqdEVhSV82TE55Vk05bHAtY3hSSWJGMlVDRWdpdVJRbzVieU1vVW5TWE1Kd3ItckhkVzNuYVBkX3R5SERtSzJEc0t5MmdwSXYxUzNVazI0SHdJaWdZSXpZaGNjc29WWnNtS0ZqN1VZOE1fSzVEb0ZxQUdQVEc3elJsVHE4RFJWNWNXTmtzRGozQTBXMVJEdEFkRWdkQnprNGM?oc=5",
+   "published": "2026-12-14T09:08:58+00:00",
    "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Studds shares surge 16% as govt proposes two helmets with every two-wheeler - Business Standard",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZjdHLXRXdXNDa3pEMEZnTHpHekFIYXpxOEUyMFJ3X0dHMTlvTWVuR293bDdkd1VoajFuR0RGMHlGQ3QzVVNsWWwtSmZIWWo0QWFOTG5vSm5UcXdMcHF0cnFna3EtVWJ0ZVFJZUZnMmR2QUtSYmV1OXJCQXZ0WWhzbXFqN2t0cjZNX2g0cFN0WnFYa1VtellSaG9Va2FBd2F6RTZGeUpjQlVnblZRS3pKQ0pFaE13WHZpaF9WMWZ3a3JieVNuSnE0RzBoNm5Kemk3bXRqR2JONl_SAd4BQVVfeXFMT1RCR3BsaXR0aHpfMktzSWVqN0RMdkhVcWc3cFpEWUhGdGhuSF8ycXRjcTdteGVJVnJEMTdtSlJVNm1IMFZOREJOWlpUaDZVSXFTTDdWZ2ZRbWd2SmpubTFQWVdiR1R6LUliNG8zZ1VUMmIwU05JZFMxQlo2bDVhVDdiSlVxbHpMNlFxSVdWclVRZS1ONDNFbFA0Q1YxWWs5OTdObGc2a0I2R3pwOE55U2x1QUxQTDJQVkRKTjZ5SXYzVlBCVjlPdFNtWTJMTlFKWktKUjdrRm45RklTazJn?oc=5",
-   "published": "2026-12-14T09:01:37+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Euro to Dollar Week Ahead Forecast: Potential Further Losses to 1.06 - CurrencyNews.co.uk",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWdKNlZ0RTNad1pwQ19NQ3RMbTktdHJmcUwxV2p2Q3ZDenA1UGZBR1FkQnNkRFFTNXR5Zi01UmtleHpaanBGV1ZNMkY2V0l0aWlINXhrc0U3ZHlzNjhzSWFDSXFDSVVBNUNRVFZJUF9SMjZvWi12Zm1EM1dKSmdfWC1hQVB3S2kyWXhtTVdMU3N4VjJoN2dvdFFzMEs5MHFOVjFuLXdlblh5RnFwWFI1UTljOFhtb01raXo3SmtrTER1dWRxRlE?oc=5",
-   "published": "2026-12-14T09:01:02+00:00",
-   "sentiment": -1,
    "high_impact": false,
    "markets": [
     "EURUSD",
@@ -12778,362 +13146,6 @@
     "XAUUSD"
    ],
    "usd_news": true
-  },
-  {
-   "title": "EUR/USD Forex Signal \u2013 14/12: Selling Momentum Builds - Daily Forex",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjktRVZWM3RmbDhJQThyY2FlTmlCZzZNSDItLU1ySV90TXlFT2dUWUtCamNrVkhoZnRxQ0J2MHZUNmlqVldNQTgxcm9ITlgtMU9mTnMtQ0JnclNrYTY3RW1ZU0dad2duT3Y5UGV3Wk1Hc0NnRm4xcF9YM1gwb2tHRHZhMUhZclVqeW8xWGxwX2pMUnhsN1JwUmhkRk5RZw?oc=5",
-   "published": "2026-12-14T09:00:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "EURUSD"
-   ]
-  },
-  {
-   "title": "Sensex rebounds 250 pts from low, Nifty tops 25,850: Reasons for recovery - FlipItMoney",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVJzdTBGY0hlVHZDSm1rbjB4NFVFdHk1dWNkMkcyVTBYaG56Qjd6NjN2VE1RS2tMSF9IbU9vckl0b21NTE92QUo2V1hNaTFRd0xqZlVFWFRyN3pCbDNuLU52MVI3cEswam5mUXZYdzBxN1ZjZk4welk0aVNNUjYzZWdnUEhfY3ZMRXhOcVRoNkNMeDNlRlNnSEU4Zkh5Zw?oc=5",
-   "published": "2026-12-14T08:57:13+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Sensex Falls 274 Points, Nifty 50 Below 25,900; Swiggy and Ola Electric Decline Over 6 Per Cent - Dalal Street Investment Journal",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3ZaTGI2RUNqWTVvUmRpbm9DSmk0TGhLSExkTi1KWlJxSVhsTVBmVWtFZjBpSmF1TmhUWVNiek5JcHJ6SC1oWTJSa3MtN1NYTFprRXBFR0RWcWtROTc3anR5bTJERVgzeU5LZk0tLUMxaThmMUItcWRteWVOdmNSS29aVnZLaUM5RnpvU3J2a0VkOGhsRTMtN045TmlfSjlZRmRwZDdWbHlBelNIRXBndkpCZk5kWnkyWGxqNzRCS0xkS0dKZkhMVHRzczd1cnZ5NlZ4M0hJdnM?oc=5",
-   "published": "2026-12-14T08:55:11+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Chart GBP/USD Update: Prices remain under pressure - Continuum Economics",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXdXMFhiMlNNZjJQX0F1YzR2MVpWTFh6WnBud3R4LVdmaHhwTGYzQi1wMzh1dU8zMGdxbkdxSnN0UTFKaTBMTmhVa1ZDNjAyM1JkZTkwczREOWRYY0hjX184R1ZmaFRGaVRFUDdKdk9QdWJ0T2p6cC11b0lod0ZMN0NtTUNHS3NNWWVJeWxOai04djlh?oc=5",
-   "published": "2026-12-14T08:43:21+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "GBPUSD"
-   ]
-  },
-  {
-   "title": "Man arrested in Kathmandu with 60 grams of gold after returning from Qatar - OnlineKhabar English News",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZTBUaDZMdE1jN25kZXJzS252c2Y5U2U1eVVfR3g0cmJCVDFPclhWNWhOU2c0UjRHeUFGNnE5Zm04M2pSbE1OWTFWWFBCYjRhN1ppakpock1haWNHbVNqNmpBSE0tVFhDOHNGSHhBekVMc2Zvd0lHelFnbVVEZWhVYzZVZEljSFdSMjhSNmlwSFJNbFlsbDdqN1gwdjBvMzVFcmdhVXhPUHNna0RyQ0tlV0Vn?oc=5",
-   "published": "2026-12-14T08:42:23+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Sensex falls 292 points in midday trade as banking, IT stocks weigh - TradingView",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVC1iV2FyVmN5M2ZMeDltR3RBRTRVQ1p3WXRXRVNLNmgwT2JsYzFlY3AwakdqOWZFQ2dSa1BpS2lXVTVDRDF0Q1FTVzFBOS1nWTZ3bHoxQldsOVN1dFJ6anRkZkRVVXFuMnR2UlA0TURDSHlLdzNId2JVWjlMci1ZNW40NWFMY0N6OXRVYVBuM3FzR3o3Z1dBOGhsekNQUWw4UzFTbl9lTk5odmVQVm9lMXhNTFF4ZEZHYUpLZEpqSnY?oc=5",
-   "published": "2026-12-14T08:41:13+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Gold Price Today: MCX Gold Falls Nearly 1% to Rs 1.26 Lakh per 10 Grams - Deccan Chronicle",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWpnUHc1VWRScHRmd2tPQ3FZTFVMZXlscGdNZ3F4RWo0SGZpOEpIQ1MzVG1GWjhZR0VDX0xONDdBRkF1eE04Y3ZySGJ3aGprWV9jekNWMEVLVENQelloV0tVdXUycEpyb2VJWG0xSi1sNzlGMDJ4bGx0U2FwZEE1dUxMU1l0bnhnTzlrTnNmUjMtY3pRbHdsMDQ3TjktN0wtYWhvc1NDZUlaQdIBrwFBVV95cUxQNlVBNmVWbXZ3VUE2d0djNElob1ZJZ3J5UXVRcnJxekF2bGZTR1NtSWFHOTU0WWZac0MzT0YwU0pKRFptWDNlMVNJbkpWNE1PQmhfUnJraHl2eVVFRUVmSWd4WjVIY3lKWHZyU2Q1dDdReXhKX0daNy1Vcm45VWJ3MVFPbzJ6QmlETGFvMlVHd1BIZDZlbXNrckc3S2xNTnJFT2REejJ1Y0pMVU41NmRz?oc=5",
-   "published": "2026-12-14T08:40:39+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "EUR/USD forecast: The ECB meeting and US Dollar demand set the tone for the week - FXStreet",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFlFbDRPY0tZam0zNzJoNGRNTVkwQUctWWxjOENLRHg1cEMxS1FDdnZpalJBek5yam9mcVlUSERudGt2QXVfSXFPLTB5YlFSWFdJZEdxNk1wZmlSdklydEM3VndJQWlfeW5wQTd3cnZqaWVGVFJnNWpkZXpId2ZMbUJkeFdqU21YcVpQdlZFcG5SWW9XWmFLa3lHQzdBT0lJTWJ0cDBGNVZ6WngxX2dZdXpQLVdCWFJEVjFpWHVOOF9jeFdD?oc=5",
-   "published": "2026-12-14T08:38:02+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": [
-    "EURUSD",
-    "GBPUSD",
-    "USDJPY",
-    "XAUUSD"
-   ],
-   "usd_news": true
-  },
-  {
-   "title": "Angel One, BSE: Capital market stks rise up to 7% on LTCG tax removal buzz - Business Standard",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM1Q3YnNNMWxMS3lNc3dWSks3dktzOE1YTmhDVnhQb0J1elI3SldIMVh1VmNKdW9MS3QyY3JZSGhLQTNkQUQ3eDFDbHBCSUlXY2R4R2NJeDU2dnI2SzVfZ1BwUHF5OEVhZ2FKckNJMS1KaU8wYU9FYms0cUd3eU00Q2tIeXlTckVUUFVhd0lWQXp4eGlUVmVHOU5RVFllcTNCVWZlaVg2cDEtMkw5NGhha25peEZXbWNVYWk4TjR4SDBtNm0yR21uTDJfcW9NbkN4WFVuVtIB2gFBVV95cUxOODFLaHRjN1RxVHhVcFZHeVZxUUVhVERSZDN2Yy1XMUVSbExQTW5HdkJ4M1BwQXV5ZVdUd1JIR1NxZXBCRWNOQTJtN3FjZkxYVng0ZHU2Ny1WZzY1LVo4ZGhXQ05WeVF4UXVFNnZKaGdvTkVvd0dEUzVyM3VPRHhWU181R01PbmNrWjdySXBueVNrQk5DbS1CWWgzWmVIR3BJM2xQYl9YdmktVURKcURLRnd3NGJaaVR6M1RueFZKZVFyTm9saEpoVnBJZmtYLWFDZWVNQzlkMWFfdw?oc=5",
-   "published": "2026-12-14T08:35:32+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
-   "published": "2026-12-14T08:27:31+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "India bonds tread water as market awaits CPI data",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
-   "published": "2026-12-14T08:26:46+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": []
-  },
-  {
-   "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-   "published": "2026-12-14T08:22:40+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Sensex falls 292 points, Nifty below 25,900 as banking stocks drag - BusinessLine",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmQwd3dEb2RHT3kzdFd2M0h3Q0FzQVRNWk1fVkxDRVU5MHBad0xfYm90c1JIcjZsSFJCXzBTdHhvUWhPV1Qyckd2VnFEbEE4NnBWQ1NhajktY2dhU3NFRVkyUGc3N0Q4TDZGVHotdF9OSFk4bDg4WFpDZU1ZSUJyVE1OU2RCaFpTMWpDTkxSV3lPXzhGWm41VkhqcllMWkx1SVBlekJTQXpEOEMycDl4cE9QSTVTQdIBvAFBVV95cUxOSXBkalJFTm9SQXlGVmswcUk2cE5PNzdBejZVTy1aMkdlbEZ3Y1A3c0phUXBVWlZqMnhhR3IwU2Yxc094c05RanFlZWhRZUNfa1V5ekFEU0VjblBBMFZnTldGMmxtYjVsamdORktHU08xNUs5RTA4cF9oWEJld3g3SWs5ZDA1ak9GUENYcElUUG9OTkx0ZnROb3QxdmhRMEU1MkhsM00zZWVwNHlVZ29IQ2tBcDQ2M25Bclg4Sw?oc=5",
-   "published": "2026-12-14T08:22:03+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks - Upstox",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWRsQzVPUEtmRHVMUWZ4LURGTFNVdGZEODFmR3h2X1ZnTDJvMkZNdGxPSDVtODRhdUYwaWJ1aGxhNnZBRWFsN1FwQjFXREt3Z2RrQ2NEMnRvRkR6S0xWV3o0RGZ5Z2dON2liOWJRMkF0QUJaS3FUcTkyNFMtSWM1bXV5WFo0M0RYTWhacDEzajJXeUduM1N0SV9Gb2d0MkZkWk9RZlNCbFRabkpIR014blhVdjFCNEJXZEFKNER5aGlpZXFOYmZTVHR3SHp0NGNQVjduY0s2cGlnTXpmcHVVUEhGenl3LWRaNFJtMmxpRFY5RWM?oc=5",
-   "published": "2026-12-14T08:20:25+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY",
-    "BANKNIFTY",
-    "SBIN"
-   ]
-  },
-  {
-   "title": "Sensex recovers 250 pts from day's low, Nifty above 25,850: Key reasons behind market paring losses - Moneycontrol.com",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZUxIcTJnT3VtUWUyNHZuMTU3QXhUMVFMenZES3VsYlRVaFBLSGo1QW1takN4TEluYVU3cW1wRFNPNVotdm1WWVVVdENiSmpRU25rRDdCclBNS3psTlAwZUZWZzI2NXpXY0ZqNmEwdllKaFAzQnExMWhSczFIejF4RDBLYjRfSjBtWDlVbXdZWk1ucmdvdjlSQTctY0E5NmlUQ3Y3bzdfa2lqRE54eDU0OElKNTVjTTU2WHhWLVA3Z3Z0amdacWhwUWlzZ29fTFhBa1NqTkRheTZfdHNTVF8taXZMZGdLcHdPRE80MXRQalVPbWlp0gH6AUFVX3lxTFBRMzRpOUJtQjBTNXNGRnA1WHpqN1hPZV85amZIRXV4M2N1NG9mUFpxWkhGWEZybGlpZjNWa2VlR1ZveGUxcExkRlVuQ21LXzJJWWRmY1pvWXlVbGY4RUctckRMVERrSUh3aDB5OE55TTJIbmdaSUlvVFRMbVlTNGZSUS1YaUZRU0lOYTQ0aTZ6YXdiSnlIbE43N2YwNzNXUlh6RWhsbUpCQ2FRM1NTQ0ZEWkd5cmdOZEx5TFN5aFpCdC1TUjhoLXhEdl9XVHF6M29tZmd1cFhQblMxZm5Uam1XM0FSZlhGZjRBaDh3ZUVNdWhFby0wYWtFdkE?oc=5",
-   "published": "2026-12-14T08:18:31+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Over 28% Return In 14 Days: This Helmet Maker's Shares Zoom 17%, Near 52-Week High; Here's Why - NDTV Profit",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNd2lyc2YxRWRxOW5TQTM2VmtQVENqVmNuYXVRVkM4Y3QtWENzZzVKTEdZXzVNY09uNXdQMTAybTE4eFFHaDR2Qm80eUR2QVNLSkhIUmxJSF9hZUVlelE4WDRiUHJtWVV5eklWY1JxZGc5RTA4T0tfVEFEU3V4MVBDREs0NHFvWUxWVUdIZnU3bTZ5YlFZbFNldHNObzZZeXZ2MWdtMGtpdk1IdFgzdEhvdUxaNUNXWTRNb040TzJXQjhiZEdvREZXdGplZ0pfMUwyVUFpNS1XdkczVGVHLUE5aE5GTnQzdlkwZVcyREgtUFRPYUlHSkNZbDgzZFdiRF9DaHgzeFkwenFyRGlZX0t2LVRmc2tEUEI0QWdJ0gGjAkFVX3lxTE1IT3VuSnB6dU9UdnUyQVRrRFc5TlFoSlQ5WHIweTY3WTZhanc0UmlSOE5pZUpSNHM1c2Z5UXF2b21vSzFHZmFtb3JrZ0M1LVhQQkw2bjlic3pnem9GTVp4RFpyeFA2SEFrWlRfcTBRd3ZUOWU2ZndQbl9lbFBzclVrOW5aNnJEVnNSeEhXeHJjRnZ2NnNQaVZOQ2xtRDc4MjNEMFVTQlBxckdVNVlQMFpHZnlhSmpBbjdCdkZaLVlxdl9hcDk4eVA3Y0ZueEVKaDhHTlUwWU5PWEY0cW1CNXp2azVQUmxGU2NjLTY4SFJlUHU1NE4tYmJteTlNbElSQnVLTFJiRE9LZHVIYjVlU19jdTR1VWF1ekdmTmlCQW1vOXhLYw?oc=5",
-   "published": "2026-12-14T08:14:08+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News - NDTV Profit",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-   "published": "2026-12-14T08:11:33+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "USD/JPY Steady Near 161.50 Ahead of BoJ Policy Signal - TradingPedia",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeV96MEhFV3RXM2Rselo3UC11VnNhN0VtMDdmS09pVjZEOVp6a3V2dTN0aHFpc19nNkhVZ09yZkItT1FmdkFIR1l0bGo5TWNvSmNaLWVBUXowYjY5VlVKLWVsSTkxSnhUSkNseEhIdmZ6SHVaTmlhMTkzbG1KT3p4TDZnVVpEQ0Y2bnlySXJLcmJfQTdPT0VCc1F3?oc=5",
-   "published": "2026-12-14T08:06:17+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": [
-    "USDJPY"
-   ]
-  },
-  {
-   "title": "ECB and Bank of Japan Hikes Expected This Week as EUR/USD Holds Below 1.08 - PrimeXBT",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmZlSm9DeExMMUxJSGxRb08wZENkNmJnNGVzQnJIeUNXQ2VGVldLUWxoQzVCTVc3dVMzODZNd3ZlUFgxS1RaSDlIZFVyMFJTbHpEQ0o3TXpHQmhfVHVZZEVOVUM0cEVsQndacWR1TEljRHNWVkFkdW5jeTd6MVdKUURNNXVoSmhzTzdaUzVZa2w2a2hxRW8xdERwOWM0ZG9Qc3RV?oc=5",
-   "published": "2026-12-14T08:02:01+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": [
-    "EURUSD",
-    "USDJPY"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Bokaro (14 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UYUMtaFRnclFOTF9ENU90SHNDQTd2SjlLeURwZGxOOXJQMnYwekNZT21mTVZVLTBwbTh2ZXlSV1Q2R2J1V0pfZHpJZElQelNmSVFKeWRBcW1Ia1RhMFJZT3ptaG9ob2taSVBESkRIbw?oc=5",
-   "published": "2026-12-14T07:54:30+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16 - Business Standard",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSDR3dWM5REQ1amlGUlhBWGpXQm92VjBrQU1DWGpZeUdmMTZhenJWMlRXeVRxbFE0MEVIQXE4MlhaX0t6YWNPdGMxY0VWRmxoa1JLR0IzNXVGc1gxY05nZWwwWXl6QUhRU1pVQmhuejg4cWxNNzVnbmFDSnEtYWdqdEItejFnZ3AtaU5DVnluMFFEQ3Y3UTlWQS0ydTdaSVF3UUVWVmVNMXFTdXhnWTdyVC02RzNhTzhMRkhzeVZxT0FlejNTQVZTdjZLclpWc0hJa3fSAdcBQVVfeXFMTUlReGR3d1NMOGFOTzdoekZuQklvWFNJUkJoRVVRazE0eGpOSFEyMUFSQjQwbnVfX2Fsak5aOURGLURFVFp2Y0w0UWVpcmViZ1NqWTZCVTRGUUVkdUJ3bkxyQjE3WGJIczV2Z1V2UXhrZUJiVXJUUFk1akZ0SlMtbm16dnpHdEdxZ2RfdWY0clEzcUtJU1NEbFo0RnU4Nzg2MjMwMUlkQnRDamU2OWlHLUlsMXFCc19HQlJidlBmeVNkSnU0VnRJeWFZNFZNTUJ1NnFmY3JpOGc?oc=5",
-   "published": "2026-12-14T07:54:00+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Gold Price Prediction: Rs 1.60 Lakh by Dec 2026? Experts Say - Univest",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQnZhalBxSmptcmlna1EwRUJBMFI3aXl5UUVHS0dYSU9MYmZwQ0w3X19LeHNIeXVYUm15a3pwVERsYndiNlE5UW1tMDZUNkpDNUxpNGRGYW1GWXV2WE9vTnBpazhmZkx2ckphXzdtV0U4eTJubXNTckJLcEZkaHV6VXdvcW5BQWRVc29LMjJFT1lWUGFadk43YjF1dkdUZnNFWmc5TGNyS3FHTnpMVE9pRG01dHVkVkNNMFNxajluYkFqU1k?oc=5",
-   "published": "2026-12-14T07:53:11+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Nifty at 30,000 in 2027? Geojit\u2019s Vijayakumar bets on cheaper oil, earnings growth - Moneycontrol.com",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObTZnTGNqVmNybnJyVERkU2E1dUtIY0IzUmFiRVRQOV9tOVFCdEdjWmp4QV9nTVNzRXNBb2dLTHJaNF9XdmNaZmlxd3ZCcWxPdThsUUV4YTdtVlZ5a1lvbnNOejdWNlNIWE9IRlZidzVsNmlnZVN6TkR3SEJmU09QbUQwdnlPNGZZZ3RiX1k2dkdpZFNwc2l5M0c4TlJ2X0lXRmxMZVoxWFVDNVRLS1R0RVR3OXdXQ1U1cEhEa1JmcVZRZXVxN3VxVEgxV0lyZGFwWHIxbU5pOXpuS20wZHfSAeMBQVVfeXFMT1B4TTR0aGpyMmd6NlBGc1V6Z1BVS3Z6OG5KMkZSb2lEVWtCSEJXcUtoREt0OXViMmo4cXN6anRfb2dyeGdsWnFsVE9TVzd5dzRMWVlzOTNfUlBJZ1g0Wlh5Q19FWmxNRHZ4RUtFU0lMTFJkcW9xZXRxUnRyV3BMWWhiZlc4Z1VQeFYzQjRsQXpDTzMxRDgtU29zS3JqUzdUNUVJYU5Wdk1TNlZkNWh4LUVMVV8tT1pqMkNQRlVOQUdwUU92Z1VNdXgxZ1AyWVJnMDVCOWV3bW1URGZlUUhLUWVTNzA?oc=5",
-   "published": "2026-12-14T07:43:04+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Stocks to buy: What's the outlook for Nifty for December 14-December 18 week? Top stock recommendations - The Times of India",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNM2lteXZTREhUTE12cnhVX2o4SDhjUTZsOXJMTlBlYVFWV0Vxbk45UE1MMzhGM2FmeUFoRjl4cVp1T3pmZ1F3NkI5dV9Cb0l6Qmt4Ynp5UElNVUhwUlZnYWZzWjZ2V2gyVXdlR0xDZFNROTRtUzJDTDNRSFZheGJzZlFrQ3Ywa0VKV2llYUtab1RSeUIxNm5ybUctcDFzLXljWkxwV0pOSDRxbEk2NHhfOWZYV1A0ejlmVHpnYU45dE5RSmRTcEQzNlhNSnZDdU43Y05LRmlfcEtrQ1EtOFJZcTdDMFFpcVk1eHV6cUFNT2RLRTlpZzlHZUIyeHpsVlNDdXcwaG1KTlZRMjdmblNSNC14cDhWYXVoVXY2eUFRTjRzMFZmMkNsU2duZVVkWWI5anRQRF9IR21zcG5FbEk40gHEAkFVX3lxTE0talRnVG5pYmNrVjJ3MWt2RUlLdnFKVnMteTg3NmQ4Wkl1eVJET1ZMQnhOX0VSUkNzVmgtQWF6TUhoN3FKTXM5bm9TTUN6OWR5YVo5UVF1Wm5sU2VFSzV6YXctVUh2b3JIY01vQlNsLVdjVFBNX09rdGVxNWYta1RGQmpQSkNuQVNFR1VrQXZkR2hFNGFPekcteEthbXl5dzlzUE5OTmh3MkFkMVhrQkt1U20ySUlkQVlCb1k4MkJGWFRRUU1lem9ueXZHSkdxUmtpUU02bXpmalg1V045LVlSSUxETHlvTnNMWGhFNDk2Q3paemg0Tk1La2NtWHFQUmpiMnlWdzBZNUQ0TGxfS0s2Z0w3Z1BFQkFhMDlDRDlyVVRjUmNEcXY2eXBQYmtWNDBDUlRpaHhYNTF3OGRhY1VTSmtTTg?oc=5",
-   "published": "2026-12-14T07:41:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Weekly Forex Forecast: USD/JPY Strength, CAD/USD Strength and Key Dollar Setups - Investing.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWV6YWRrZHpHeXZXZ0I4OUU4Z2hzOEszRHl3QXdCM0RoN1Z2Sks3YkM1OHBlN2dTN1ZkRmdRLTBQRUMtYURXbEZuMlB2aE1LVEFFeFZrT2J3OS1ZdVZnTGxRaEpjb0lBeFZOMzEtUDFjVE8zOTJlTTNMT01MVzd4RU8ycU82bEZ5b3ZiSHB2bEVPVTBEZDdUYU1IRjdUajNOaWhtS2NjNkw2Z3hDeDRtRVFNT2hINDdkOEFYMg?oc=5",
-   "published": "2026-12-14T07:37:12+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "EURUSD",
-    "GBPUSD",
-    "USDJPY",
-    "XAUUSD"
-   ],
-   "usd_news": true
-  },
-  {
-   "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms",
-   "published": "2026-12-14T07:34:38+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "NIFTY 15 Dec 26 Options Research Recommendation - HDFC Sky",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXFXdnFQdE1JeEpkSmk1Y1ByZ1IzTXgzc1dndW5admlka2Z6ekxzQVZjYXotdFEzVDQ0S0hxMHZPUkxQOVJCMllhZFZYa0RSR0lSaldTVWRqbG5QcjBBbjRZcVJBYmVuek53NndRcW1zdVFoV2k4RGVfdlk2dzRDQWRYRFExNTBmMVRoX1BFZjh6Tml1V1I5U0xkMks?oc=5",
-   "published": "2026-12-14T07:28:33+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY",
-    "HDFCBANK"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD Stalls Below $3,740 as Oil Slump Meets Fed Dots - FXLeaders",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHpFWXI2VV9KQm5nd205dElPZ1BfbllNckN6OWFLakxxTnIxd0IyaXhROFRRMlVNWWVndW1KWUt6UHFrZVJ4cDBuRDE5M3lyVWc4MVpXajhWSEc1UUs4VVUwdTZFY0V2SGEzc2VMbDFILTdfTDB4emx0emU2RlBoeFdwQU9aak8wLTFWeE5VbENsZ3ZMRUhVQkg3QTVLbnBQMG05X29FM080MTlwczBBU0RUNkhPekE?oc=5",
-   "published": "2026-12-14T07:27:54+00:00",
-   "sentiment": -1,
-   "high_impact": true,
-   "markets": [
-    "EURUSD",
-    "GBPUSD",
-    "USDJPY",
-    "XAUUSD"
-   ],
-   "usd_news": true
-  },
-  {
-   "title": "Gold Rate Today in Hyderabad, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EOGVFUHN2dE5VSnUtelpmSXJvdFhoQ2FzMk1aTnN6bEE2T21mWEgtcHdjQU43bHd4dWNwY0lnd01qZ0V2OGpOeGdHVkduQ2hrcGpsVVl0cU81M0JQNmJmYUQxTXBiMmtqVmxiNG1DakZQY3c?oc=5",
-   "published": "2026-12-14T07:18:20+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Sensex Volatile, Nifty Near 25,850; Paradeep Phosphates Rallies 10%, Swiggy Tumbles 6% - NDTV Profit",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
-   "published": "2026-12-14T07:16:43+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "The USD/JPY exchange rate strengthens against the trend, with multiple signals intertwined as the market awaits a directional breakout. - \u5bcc\u9014\u725b\u725b",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGhEbXF6SUlSY0ttWkdYbTFKSmdKMzQyV19MZ0U4Vk9leU1XWWVVSE03TXdlNU9uZEZoOFhzdEFJMjJ5OFMtYzFFWWpzQ19zUmlVdFg1Yk5JSEFobEFVMGtYZmhQUEFsTDNjZWQxbTFCaUZnY0ZsV2dDN3FWcHl0eE90Qndoam9ld0FGNkxDUzc4UF9oS3VtWmx2MlJFa2JZUUIzWmFR?oc=5",
-   "published": "2026-12-14T07:14:13+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "USDJPY"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Bathinda (14 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVHFOVjdyc0Zud1daWmViaUhIb1MyTXBNNWdQVlFCZHY0dThPWmUteDhMZG1JbFplSF90VG8tbzFOeHZDUXNBVVZGd1FUaGpDSGFFeUhsejJTQnV4Z1puMEQzRnd0UHBrZEdfYjB5TGlSdw?oc=5",
-   "published": "2026-12-14T07:07:35+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
   }
  ],
  "errors": []
