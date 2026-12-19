@@ -2,8 +2,8 @@
  "app": "EdgeDesk Live",
  "version": "1.0.0",
  "mode": "live",
- "generated_at": "2026-12-19T18:42:33.929735+00:00",
- "generated_at_ist": "20 Dec 2026, 00:12 IST",
+ "generated_at": "2026-12-19T21:44:07.275464+00:00",
+ "generated_at_ist": "20 Dec 2026, 03:14 IST",
  "refresh_minutes": 15,
  "disclaimer": "Paper-trading research tool. Not investment advice. Signals are not guaranteed and can lose money. Past/backtest results do not predict the future.",
  "settings": {
@@ -11393,6 +11393,21 @@
  "new_signals": [],
  "blocked": [
   {
+   "market": "BANKNIFTY",
+   "name": "BANK NIFTY",
+   "strategy_name": "Trend pullback",
+   "direction": "LONG",
+   "score": 64,
+   "blocks": [
+    "Strategy is REJECTED for this market in the backtest (not proven after costs)",
+    "1% risk is smaller than the minimum trade size for this account"
+   ],
+   "bar_date": "2026-12-18",
+   "entry": 63985.15,
+   "stop": 62521.95,
+   "target": 66911.54
+  },
+  {
    "market": "SBIN",
    "name": "SBI",
    "strategy_name": "Trend pullback",
@@ -11405,21 +11420,6 @@
    "entry": 1107.4,
    "stop": 1069.42,
    "target": 1183.36
-  },
-  {
-   "market": "BANKNIFTY",
-   "name": "BANK NIFTY",
-   "strategy_name": "Trend pullback",
-   "direction": "LONG",
-   "score": 63,
-   "blocks": [
-    "Strategy is REJECTED for this market in the backtest (not proven after costs)",
-    "1% risk is smaller than the minimum trade size for this account"
-   ],
-   "bar_date": "2026-12-18",
-   "entry": 63985.15,
-   "stop": 62521.95,
-   "target": 66911.54
   },
   {
    "market": "NIFTY",
@@ -12517,8 +12517,8 @@
    "name": "Chief",
    "job": "Runs all bots, combines scores, applies the rules, writes the website data",
    "status": "ok",
-   "note": "Finished in 12.4s",
-   "ms": 12434
+   "note": "Finished in 12.2s",
+   "ms": 12231
   },
   {
    "key": "data",
@@ -12526,7 +12526,7 @@
    "job": "Downloads daily + 15-minute prices (Yahoo Finance, free)",
    "status": "ok",
    "note": "12/12 markets loaded via yfinance",
-   "ms": 10335
+   "ms": 10042
   },
   {
    "key": "chart",
@@ -12534,7 +12534,7 @@
    "job": "Calculates EMA, RSI, ATR, Bollinger, MACD, 20-day high/low",
    "status": "ok",
    "note": "Indicators for 12 markets (finished daily candles only)",
-   "ms": 125
+   "ms": 108
   },
   {
    "key": "candle",
@@ -12566,7 +12566,7 @@
    "job": "Reads free RSS headlines and tags them by market",
    "status": "ok",
    "note": "60 headlines from last 48h (0 feed(s) failed)",
-   "ms": 1880
+   "ms": 1998
   },
   {
    "key": "backtest",
@@ -12574,7 +12574,7 @@
    "job": "Tests all 6 strategies on ~5 years of daily data, after costs",
    "status": "ok",
    "note": "0/6 strategies TRADEABLE after costs",
-   "ms": 81
+   "ms": 72
   },
   {
    "key": "forward",
@@ -12611,10 +12611,43 @@
  ],
  "news": [
   {
-   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook - The Washington Post",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
-   "published": "2026-12-19T18:40:41+00:00",
+   "title": "Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows - Crypto Briefing",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZMDdiekN6dlJyenJxOGdfVXk0cjdqem04dEdYRlpFZDRTaXpCLVhJcElMNG9EbUZJVHJTY3VsUlpkUk40N0x2UFhqVkxENFhXams4UURiaE5iSjJjbG9PTnZmWFpUTmdoT0lNUjQyTmJLc2d2Z1E?oc=5",
+   "published": "2026-12-19T21:29:51+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "(SBI) Market Performance Analysis (SBI:CA) - Stock Traders Daily",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajJ0cFlfb1ZoaExBUVVkRkE0eHFHa3NTMFVERmNIYlEtdk5HTmJXZ1c2WFNfT0gyeUduNnRwakNXUzFWQWJJeXBHRC0xSEJYTDRXTmdLYXlWZzNXQkFhY09mVC0yU2lzaHdRTENETkVpN3EtRXZfTnNKREMxSjFpVmcwRURIMjFaU1JKcmVOU3V2Z0E?oc=5",
+   "published": "2026-12-19T21:21:58+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "SBIN"
+   ]
+  },
+  {
+   "title": "Mouat with a nifty shot for two - The Grand Slam of Curling",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHhVY1pSV0xlaTNFUkU1UVFNSUEwUHdzdF83UGV6b0hxWS1ZLWZBQ0RtRGU1bzczY205VUllNUo1UHkxMURJSGZCLWhBOTJROE5pbkMzcXRJV0poX1o1eklqaktLQ21ETVdPbjIwcXRub2dYZkxOdFlhTlZBU2hUbjJR?oc=5",
+   "published": "2026-12-19T21:14:25+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY"
+   ]
+  },
+  {
+   "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG1qYVJUbkR0bWVMNmp5STEySHFaLUJTcFpJTzN1WkVMQVN6S2YwMXFoY2h0SVVTN0NEd3BMWElkaHU0dk9Iek5GZTdzcnBiNlZlNHVlTDR6MVdNdEFDOGxtMmlnaDF3U2YzWm1saGJzZFp5cVVuVklxVnpOdnU3LXFmclB4XzdlZExKcnBoenI3M0Jkem5RRHkwOTkxelRWU0Z1M0s0TWh6a0JEd2xKR3V3?oc=5",
+   "published": "2026-12-19T20:54:08+00:00",
    "sentiment": 0,
    "high_impact": true,
    "markets": [
@@ -12626,32 +12659,21 @@
    "usd_news": true
   },
   {
-   "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
-   "published": "2026-12-19T17:23:16+00:00",
+   "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+   "published": "2026-12-19T19:42:53+00:00",
    "sentiment": -1,
    "high_impact": false,
    "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1JoRVJUa2hCbHk3c2RhYTlOSzRhb1VacjJxd3h2dnU4VEJaWGI3MHZHY3Q1N2U1MEZncmI4dUg1NkZMZS1CQXZZQTdBSnNodEx6RGd0aVVCUzNZd2NBeVE2cGY5Mmo5aDRPVGVUWS1LMnNncUpPSDJJUHVrWDdaTGhhWG1EX3JudTIyMGRFTWZWVmNsT0o4Ti1YeDlYWmszd3VxZ3lRclRjejl2Q3U0SXdtSG9JS2VGNmNhT1d3?oc=5",
-   "published": "2026-12-19T17:08:00+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
+    "NIFTY"
    ]
   },
   {
    "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
    "source": "Google News: Forex & gold",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5",
-   "published": "2026-12-19T17:04:59+00:00",
+   "published": "2026-12-19T18:00:00+00:00",
    "sentiment": -1,
    "high_impact": false,
    "markets": [
@@ -12659,11 +12681,33 @@
    ]
   },
   {
+   "title": "Reliance shuts China arm as it joins $7.5-billion Venezuela oil project - prameyanews.com",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZy1kcEwwMHhKWFY3ZndKOVRiZGd1UGtfaU11TldLLU9rclJzWXZpYkowSnk2OHA0S1ZHMjZVM2hPNUkzWHFQSGRWSGRwUV9JR0h0U1A0Nm9wQ1JPUW91U2xtNm83NVZQTkc0OWVmQ01RTU1EWUVXbE4wcm0xMkc5V2dFX185MTEzVTlxb2xvdExGLWRkYVlEaG5UVldjZw?oc=5",
+   "published": "2026-12-19T17:31:01+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "RELIANCE"
+   ]
+  },
+  {
    "title": "Gold Rate Today in Bangalore (19 Dec 2026) - Kotak Neo",
    "source": "Google News: Forex & gold",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
-   "published": "2026-12-19T16:52:55+00:00",
+   "published": "2026-12-19T17:29:25+00:00",
    "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
+   "published": "2026-12-19T17:23:16+00:00",
+   "sentiment": -1,
    "high_impact": false,
    "markets": [
     "XAUUSD"
@@ -12681,13 +12725,15 @@
    ]
   },
   {
-   "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-   "published": "2026-12-19T16:08:09+00:00",
-   "sentiment": 1,
-   "high_impact": true,
-   "markets": []
+   "title": "SBI Funds Mgt Share Price, SBI Funds Mgt Stock Price, SBI Funds Management Ltd. Stock Price, Share Price, Live BSE/NSE, SBI Funds Management Ltd. Bids Offers. Buy/Sell SBI Funds Management Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News - Moneycontrol.com",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaU9BTWdTMGhEYjRHM2VjZzlHX1FYNEl4WUtqUE9id0dkUzVYbTZJclhhNTllSE44NkJrUS1MeDlZdXNiUXJzVmdRWWFjNzBHWGlja0FMOENKLUF1TU5EODNfcUJSNzJZUnV4dW8wX2FpY1F6djNjSklWUVV4TWNpSmg0MUZ2MU13WU4yVVluTEF6VXo4bzN3S2dWQQ?oc=5",
+   "published": "2026-12-19T16:38:48+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "SBIN"
+   ]
   },
   {
    "title": "Gold prices today, December 20, 2026, fell below the $3,700 support level as Wall Street saw a massive sell-off, putting gold's resilience to a new test. - Vietnam.vn",
@@ -12910,25 +12956,14 @@
    ]
   },
   {
-   "title": "SBI FUNDS MANAGEMENT LTD Share Price - Upstox",
+   "title": "ICICI Bank Ltd. Falls 2.36%: Key Events and Market Dynamics This Week - MarketsMojo",
    "source": "Google News: Indian stocks",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
-   "published": "2026-12-19T11:34:28+00:00",
-   "sentiment": 0,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHJqb3hEYkJGMG9fQzVpVDJUV2dfYjVFQXd5dzBnTVlpYW1makkzaWp1WGpMSU9Qc2R0SThFbEpGeDFpUlV2XzlHRkNHTnljUXN4WnVDNUlWRTdBMjRTODJfS3J1MFVPMEFBVnlJV05BY1pIcHhNUU5pa2dhSkhqNnJCYmM1VUxSa2dmS2k0YWhZZG03VTFBR3dqOEY0WTdKbERyR1kza3dEaTMyWEV1Y2IxMDZCM1dMYllMNVYtRXc?oc=5",
+   "published": "2026-12-19T11:37:04+00:00",
+   "sentiment": -1,
    "high_impact": false,
    "markets": [
-    "SBIN"
-   ]
-  },
-  {
-   "title": "Reliance shuts China arm as it joins $7.5-billion Venezuela oil project - prameyanews.com",
-   "source": "Google News: Indian stocks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZy1kcEwwMHhKWFY3ZndKOVRiZGd1UGtfaU11TldLLU9rclJzWXZpYkowSnk2OHA0S1ZHMjZVM2hPNUkzWHFQSGRWSGRwUV9JR0h0U1A0Nm9wQ1JPUW91U2xtNm83NVZQTkc0OWVmQ01RTU1EWUVXbE4wcm0xMkc5V2dFX185MTEzVTlxb2xvdExGLWRkYVlEaG5UVldjZw?oc=5",
-   "published": "2026-12-19T11:31:50+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "RELIANCE"
+    "ICICIBANK"
    ]
   },
   {
@@ -12995,23 +13030,26 @@
    "usd_news": true
   },
   {
-   "title": "The Week in Breakingviews: In defence of inertia - Breakingviews",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2cxajBQYXJLTS1oNXA3bF9ibEt6SjdQR3JkQUplMVFINm5mS2cydGJYbUgtRkg3VzZuTUtEQi1yQkRBUmR1WnY0STBTRzNJYjR6d2xrWDdoZ3NrQ0NnWjd0aDNKa2tLdlFCMHF6RGlfcVVEdWpRbVNLNllHZzlpUnR3UWpSTFp1cGdlQ1kxVHFuWF82a1VEeEVwSkc3ZnhMOXc?oc=5",
-   "published": "2026-12-19T11:01:20+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "SBI Funds Mgt Share Price, SBI Funds Mgt Stock Price, SBI Funds Management Ltd. Stock Price, Share Price, Live BSE/NSE, SBI Funds Management Ltd. Bids Offers. Buy/Sell SBI Funds Management Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News - Moneycontrol.com",
+   "title": "SBI Mutual Fund raises Sansera Engineering stake to 6.87% - scanx.trade",
    "source": "Google News: Indian stocks",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaU9BTWdTMGhEYjRHM2VjZzlHX1FYNEl4WUtqUE9id0dkUzVYbTZJclhhNTllSE44NkJrUS1MeDlZdXNiUXJzVmdRWWFjNzBHWGlja0FMOENKLUF1TU5EODNfcUJSNzJZUnV4dW8wX2FpY1F6djNjSklWUVV4TWNpSmg0MUZ2MU13WU4yVVluTEF6VXo4bzN3S2dWQQ?oc=5",
-   "published": "2026-12-19T10:45:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSnR0NXlHbnpfdWF5VVJyZE9QOW1VelNSaGJiVjBvNlo0TGIxSWhaQUZ2WmctSXhSRlRZd3gzaU1QRVZYbHp3b2FJZVFzTzd6RUkxRkhaczhIeFE3X1RWWUU4U3B2YmJtdXhUQTBFUTZKS0VtN0JNUWFSeFNyV1k3cFNQbGFZZGZQTmZoa2o5UVFHNU8xdUlISTVNNmFUSzNodGdJM0FudEE5V2Y4VzBBNWx6VjBuUXdGSVVicHRiYTg1WENqRWkyY1huN2o?oc=5",
+   "published": "2026-12-19T10:52:44+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": [
     "SBIN"
+   ]
+  },
+  {
+   "title": "Bank Nifty Prediction for Monday: 64,000 Test, 21 Dec 2026 - Univest",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hWC1tTzlvMThMT3d4S3l5dDhTS2VWTzJRSElxODRZeklGUGxDcGtPZkphR0J6eGVDaktlaU5pcENhUmRGWXVNQXJBSlB5Z2otQldoaFBYWWhxQW1KTC1Tb2sxWHRKbUFBNFUtX044RGtiUQ?oc=5",
+   "published": "2026-12-19T10:44:27+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
    ]
   },
   {
@@ -13049,39 +13087,6 @@
    "high_impact": false,
    "markets": [
     "ICICIBANK"
-   ]
-  },
-  {
-   "title": "Nifty and Nifty Bank Prediction for the week 21 Dec\u201926 to 25 Dec\u201926 by BL GURU - BusinessLine",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVZ3S18zZ3RHVXBoeWRsNWw3Y05JZTczTzg5VnNIYlZnek11U1NVWGdwb0RNLUpCSVU3Nlk4OFNPU19iQXhJVk94LXhVOF9BRDlsbGJTd01lYk1pOVJkTXB4TTBGT1otZ1kzWHl3UlZJWnpzSkZId0tQLWhOVmhid2h1RGREekoxSWNKcUFiTEkybFFkUWs5VS1tc3FiNnFNTG0wTXF2bC1DZDBCclE2RWRKSTlyelI4UWg4aHlHam5rRElzMHB5QWJBRzBlTEhoNm14clZadU5OYmxJYndRYTJVQ2Q?oc=5",
-   "published": "2026-12-19T10:00:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue - The Economic Times",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkctTVRCLXhrZ0Vvb0IzSGNUUXVyWkRFMldDVFVnWDdjUER2RVA2U19DdnNjNE5IemxYN01DLXhTUjBmbURuZXVKTUh1aDBWSk42QzdPQ3JaaW42WnF0RkNYOVY0ZjFBY0JMb3pHekZlN1l6Q2hJOVJuWkkxYWllTmRNSDhDdUZsQjZfVk1lejh1eUkwT2JNOU04YXlSYnhIOFJNWkJSa3h0VUQ1VnNGejJOUktGdDR4Tkp0NXRWdmhrcXhJSnhXTDNscFRTM2FQVGdXYzRvNNIB3AFBVV95cUxQUmVoTUtNazExVVhDajJRNkVPWE5TS1NMNnV5aE1SR0ZhWDJCVEtUTndYOHFVdkJXZ0Nyc25JTV94aGhKOUI1c1B1ekJWMS00akt5NzJLM3pfeHhDOFVpWl92VUlCVHhpZzNiM1dfRXRiWXlfX19sY1Q0VGFzWWJzOGVkZ0tWQXVnbzloelAxX0NaVF9hamFZQkZqYTc2LXR3WDc1QmRzYmViQ2FtVl95U0YzdkJ6TUxYd0hkTVRLcGtCOGdQX0ZhdGc3TlhkeVdXQWd4TWlES05CQ1Vk?oc=5",
-   "published": "2026-12-19T09:47:47+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
-   "published": "2026-12-19T09:47:47+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
    ]
   }
  ],
