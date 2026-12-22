@@ -1,4 +1,4 @@
-# EdgeDesk strategy search (walk-forward) - 2026-12-21 07:56 UTC
+# EdgeDesk strategy search (walk-forward) - 2026-12-22 07:58 UTC
 
 756 combinations tested on NIFTY & BANK NIFTY ATM options (1 lot, after Zerodha charges). TRAIN = first 70% of data, TEST = last 30% (unseen). 🟢 = passed both + luck test. Option prices are estimates. Not investment advice.
 
