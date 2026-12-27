@@ -2,8 +2,8 @@
  "app": "EdgeDesk Live",
  "version": "1.0.0",
  "mode": "live",
- "generated_at": "2026-12-27T07:50:30.778632+00:00",
- "generated_at_ist": "27 Dec 2026, 13:20 IST",
+ "generated_at": "2026-12-27T14:51:32.110009+00:00",
+ "generated_at_ist": "27 Dec 2026, 20:21 IST",
  "refresh_minutes": 15,
  "disclaimer": "Paper-trading research tool. Not investment advice. Signals are not guaranteed and can lose money. Past/backtest results do not predict the future.",
  "settings": {
@@ -38,7 +38,7 @@
    "group": "india_index",
    "ccy": "INR",
    "dp": 2,
-   "price": 25263.65,
+   "price": 25263.35,
    "price_time": "2026-12-24T15:15:00+05:30",
    "prev_close": 25526.0,
    "change_pct": -1.03,
@@ -11462,15 +11462,15 @@
    "name": "NIFTY 50",
    "strategy_name": "Bollinger squeeze",
    "direction": "SHORT",
-   "score": 28,
+   "score": 25,
    "blocks": [
     "Strategy is REJECTED for this market in the backtest (not proven after costs)",
-    "Score 28 is below 60"
+    "Score 25 is below 60"
    ],
    "bar_date": "2026-12-24",
-   "entry": 25263.65,
-   "stop": 25713.98,
-   "target": 24362.99
+   "entry": 25263.35,
+   "stop": 25713.68,
+   "target": 24362.69
   }
  ],
  "upcoming": [
@@ -11531,7 +11531,7 @@
    "trigger": 25280.4,
    "when": "RSI(2) drops below 5 (one more down day)",
    "verdict": "WATCH",
-   "price": 25263.65,
+   "price": 25263.35,
    "atr": 300.218562213577
   },
   {
@@ -12601,8 +12601,8 @@
    "name": "Chief",
    "job": "Runs all bots, combines scores, applies the rules, writes the website data",
    "status": "ok",
-   "note": "Finished in 12.3s",
-   "ms": 12335
+   "note": "Finished in 12.8s",
+   "ms": 12754
   },
   {
    "key": "data",
@@ -12610,7 +12610,7 @@
    "job": "Downloads daily + 15-minute prices (Yahoo Finance, free)",
    "status": "ok",
    "note": "12/12 markets loaded via yfinance",
-   "ms": 10429
+   "ms": 10709
   },
   {
    "key": "chart",
@@ -12618,7 +12618,7 @@
    "job": "Calculates EMA, RSI, ATR, Bollinger, MACD, 20-day high/low",
    "status": "ok",
    "note": "Indicators for 12 markets (finished daily candles only)",
-   "ms": 88
+   "ms": 126
   },
   {
    "key": "candle",
@@ -12634,7 +12634,7 @@
    "job": "Checks volume and on-balance volume (money flow)",
    "status": "ok",
    "note": "Volume available for 9 markets",
-   "ms": 1
+   "ms": 2
   },
   {
    "key": "network",
@@ -12650,7 +12650,7 @@
    "job": "Reads free RSS headlines and tags them by market",
    "status": "ok",
    "note": "60 headlines from last 48h (0 feed(s) failed)",
-   "ms": 1748
+   "ms": 1825
   },
   {
    "key": "backtest",
@@ -12658,7 +12658,7 @@
    "job": "Tests all 6 strategies on ~5 years of daily data, after costs",
    "status": "ok",
    "note": "0/6 strategies TRADEABLE after costs",
-   "ms": 60
+   "ms": 82
   },
   {
    "key": "forward",
@@ -12674,7 +12674,7 @@
    "job": "Checks the 6 strategies on the latest finished candle",
    "status": "ok",
    "note": "6 raw setups triggered on the last candle",
-   "ms": 0
+   "ms": 1
   },
   {
    "key": "risk",
@@ -12695,21 +12695,10 @@
  ],
  "news": [
   {
-   "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026? - Livemint",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObjZzaVd2UEhYYTFNUjQxeU0wbXJqYXp5Y0c5Wmd0Y1M2M2VhZ1hTdW5JRE4zZVFrOUN3aTJvSXlWaXBtOTJTeG1oOXlpY1pXN2hHZHpwaXAyY3FSS3JEeHlZVjY2S2gyNzNvbmJhQWJqaU5tUUhCMFliTi1zTlpOSi1LeFpGR2tYUjVWamdFelN2RXNyZDYySkxDNlQ5NlVYN04ySjFlYlhyd1lTQ3h6YTdzV0lPZTBBdjJCengteGkwNE56aUlEOWNJWnBqaDViWGNERS1pbUNsYy1lQlJIcWwtSTVNRWUxTGpaRXphUW1BSUFFTDZ4X3hzNXdqdHRs0gGGAkFVX3lxTE0zVFJIUF9WXzVORHJKODlvRzNKZ0MzQ2huQkJqOWw3alAzMVl0dWxtM1NBNVYxY25ZdXpUNHhZZ2NRQmphWFdPTXBtTXJYRmhLMmZsdUh1cjFKUU9ManduazBPQWVTM1FDRWVDWUpjV2xSNkFSbHBON09VbGdPV21YVVJiUkJEZ2ZPNW44SVpWcDJvRHdoT2dnajBNdjlLbDZnWWxPRVJBWFVlOFVISENuamhPZ0EwaTNyd2NvWGl2RkttaVFKbHBRLWFrVG5wLS1DYzI4bmlNRzktOXh2TkU5RmIwX21FODBlejVwZjB2WGtlV3k5aDRqTzEycVp5SlFPWGh6M0E?oc=5",
-   "published": "2026-12-27T07:38:41+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "A number of banks have outlined their latest scenarios for gold prices in 2027. - Vietnam.vn",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmNLLWlRcnVleXBJWWF3eHRVbFlDWGZZbkVRQnh0MWlfeWJSRk1WNktLRlJra3RBUU92NlBIN2Z1ZjA3UzViR2JZUU1TVUdaTG5pZzkwSmF2Nm5pcUtHY0hjYWRCWU5SZnBUZXNmSmpoaHhYQkNSTjdLdkNHTG9ULWFYdlhMWmRHSlVKWUE4bUlWQQ?oc=5",
-   "published": "2026-12-27T07:37:46+00:00",
+   "title": "Gold price prediction: Bullion experts project rates for New Year, 2027 - The Economic Times",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcdIB2gFBVV95cUxPOENidWVLX3RyWk9tLUFXZnNQdGl3LW93X3llOWd5aURUZThGOVRVWEl4WkhlQlJJOVl3VFVveXF3UTBaNnhueXpVNk55SzJ6UldDS09jZWhBbFp2VTN1WWljWm1temlQSlBPbG5KWXl0LXdpOXl4WmhveEJuM3lCc2I1bGlXbW9lMnd1ZU5rNlZ4WlVQaVYtbDJFSlpWQk14bGhleHl2MDVTVnRndUlRNkU1MkFxU0thUGpCNVdEXzVLQ016T3o2SkFnWFloMmVpMi16REN1U2JKQQ?oc=5",
+   "published": "2026-12-27T14:30:37+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": [
@@ -12717,30 +12706,82 @@
    ]
   },
   {
-   "title": "BSE revises price bands of 38 stocks from December 28: Check which shares face new circuit limits - IBTimes India",
+   "title": "Shafaq News..US dollar holds steady in Baghdad, rises in Erbil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFlSaE5QZDd4aURyNDNMX1NPUjVuMEhiZ0xGZDdDcG1kSDhJUWdscWhCWTYxTGZCNG42S3FHbWg4cUZuN01HQktZRUVpa1VOZS0tRHZBMXRXTlQzSUlCdWFzcUM3YWNqNlVTaWtST3VQTjA3a1ZCeGxRTVJMOE56TGNtVl9xVTQ?oc=5",
+   "published": "2026-12-27T14:13:09+00:00",
+   "sentiment": 1,
+   "high_impact": true,
+   "markets": [
+    "BANKNIFTY",
+    "EURUSD",
+    "GBPUSD",
+    "NIFTY",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Trade Setup for December 28: Top 15 things to know before the opening bell - Moneycontrol.com",
    "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS3JCRHlaMHo1WVJkRXJEQlgtOHJFaHlsZ0NYYkxVanhFd2x0ODdSV0NzM2szaG1iOS16dHZSNXNGazNvQ3ZBcjloa2lBZkxabUdBYy1sZ1VvalBaTmd4ZFZRZVZFQlJtQnQ0emJ5ZDR6RGJ4MTRqN2hfa3ZjUTJoSGViT2ZBRF9oLVdfR09wTFlSSXhraVpCWmsxanpmOUFvSHpZdE5MSEVCSXlCRW9YaGtPdzZsTXlXeHhSNFF3?oc=5",
-   "published": "2026-12-27T07:28:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdE9KRXZzSjZtQVBFYTVpTnR6Qk5yTTVleHZJbmgwampvYk9OYmhOZjV5WWZCcGY5b2VocXYwNndDSmpZZUM1QlR1aU41cUZvU2l6N3hDNl9jd1hWWVI0NDFScHBIVlhmakZ4MDRObXNTUklnOWpsa0FZS2pNc292ekZRQXN3V3kxdXlYdWRmQWFRNWtIUm0tM2tfbmJ2ZWh1cGJjbnZCVGl4MzBCWlRqbllzdHJWMnVvaGhHWENBOUNnTThEMEJUYkFsSmNfNHpJWkZQVdIB2gFBVV95cUxPWmdNcHVMbDJOWUJrdUtQSTdvM3JuTzM3WDhHQmlCZ3J0WWJPcUhOVTk2MDZhcjVmcjdRV2tVUGgtVGdmNDJFYnlDeDFudTZFOW1FZWR6RmRWd0pvRFZyd0VMOS01dVlHTkZueVlNNHU3Vl91dnladUlfdVNxcHNGLURNcnNBandLMnBwdDN1Rlh5MExBWVhYZzBhWUJJYWV4UlZPcUdiVXdLYkNWRmluNDZ2d3Z5NG9XR19VdlYtTTl2LXVCc1U0YnFvaHVDUUNRTExOc0tjTXRwZw?oc=5",
+   "published": "2026-12-27T13:55:02+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": []
   },
   {
-   "title": "Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on - The Economic Times",
+   "title": "Gold Rate Today in Agartala (27 Dec 2026) - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5",
+   "published": "2026-12-27T13:31:07+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold prices in the final week of 2026: Holding our breath awaiting signals from the Fed and employment data. - Vietnam.vn",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWIyWUZWeGdTZldtY2VXT21mV3dhVjg4aHgyVy1jR2U1YjVMdkFBakx3UjZ4VS1MSlVkZG9xcHphaDRhZExTQzdENDJmek81aTZJTjNudjJocXhmdFFxcDJscEJuTmdVeWgtS2JPdl9LbW5mS1ZpRE9qV2FFY0lTMUkycWRzVFNXTGREMGJHVXNUalNRZVVfNldnaGRfbkE?oc=5",
+   "published": "2026-12-27T13:29:44+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Nifty may test 24,600 if key support breaks: Experts - bfsi.economictimes.indiatimes.com",
    "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVndKNHNDV1IyRmREZWtZZms0b3lIUDlDVXBFcFJoajdiYjhBWDRYcHplZVpxQ2FaWEhNRElMYWVsMVdxRm1JWjc5QkhoX1l6Nm5NZ0RSRk9xSF9UR3IxSnZZUmwtbHBMM3hhcy1oY1ExZmw4a0Q2cXdEdlc0aDdPLUFnV2xVY01yemNhaUh6UGVQR0M3YWVJcGg1ZDBPY2ZwQXhsc29SZU9iV3M2bVlwel9aVU81WHlvYWpzcS1mbWYyaHV5NUlyamYyY1R0dDI3SjRtQ3N6Wm5GN05VMjdOYzhhMmZqcTFWeUt0QXpvWVdrOW_SAfgBQVVfeXFMT2lBQUp3dk8tMXVCMk1CVlk1M3UtY2RZMll1bGZabGVwYndCbzJWbDlPRzRDTmtpNFg2cmhId2RnSUpldmhpbElJWjN6UjBZU0VodjdZaU1Ed0x3UDYxLWhMdDh2WHVoR1hSUG1DYlAxZF9NdkxWcUxnZXZmNlloYzRWZUc1ZFpCekoycUNtdlhKdEdrajdSMTNpcG03MnloY0xhRHNYTDAtYkt6Q0laenlNNXBZekNhTmREeW5EUGhjV0tHcHlKcFFnOHB5b3BoTmlfOXJ5MGlNSXlQTGhVYlRzcDRJdGFXUC1uOVlfX1RwOUJVUmE0N1A?oc=5",
-   "published": "2026-12-27T07:14:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmFVMEE3VC00ajAyWTdRZllXZUMwVTJIVi1XZUppVzQ2Tnhlc3NFdnBueERMQUo5ZDZ6RGN3cHlEVHBUeERteVpQRlRRdjFsVkw3alh2X1I4NXNIT3hjQU4tcVh1bHFYYS04SV9fMVpXOVFJRWRoMlhGZW00MVZSeEtvcGNUYlRRTHNWRnBwaEJVYVBtbHEzbVB5dG1UMDMwSVBheHFOekNIX3ZuaU5NWtIBtgFBVV95cUxQdTliMklZS19kSi1PNG40X2o3RVJyaXlmTjhtdDZ4QWt5RjdpSmZNTmhQbVJyVHNUR05mNC11LUZsRVJxS3lDUTlKa1ZZMlpoZUplcWFlcTdfTk1NaWpfbUtTdjJQelQ5T1hNVkJTejZQVTIwVGNMYW9IS2hKRkpuMkhPYTdQZ0xBRTdlaDFKWFEwZ1JyWnJyNTVkdUNicHhieUxnZEh3bi1HYnVHVXRGamdUTm1Ldw?oc=5",
+   "published": "2026-12-27T13:27:22+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": [
     "NIFTY"
    ]
+  },
+  {
+   "title": "Japan's SMBC plans to buy India's Yes Bank, Nikkei reports - bfsi.economictimes.indiatimes.com",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSDNXbkJNbW9GTXkyRi1fSlNsZF9YTDZmWmYwWmgyR1Bza3dWNUpZelBvRTZPN3E5SVY3eHNSdTRpMTdzcTEzLWNBa1hlU244eURFXzUzNGZyMUthR1NuclVhQ1oxaUFYYk9uV241V1MxMUZHVXQ4UkxrTVM3bkI0eG9fbS04MkQzMnFyc0hqSWJzNy1jcElxaDZBLWlPcFREMUJWdzZmWkllRWpENUZVT281SnYxWk9CdGk2U0hkMXV1UV9SNWlNWV9rQTM1eDhjN2syTUNRWGI5Y3lYT09fZTZMNy1WSnFCdWxjcXFBVTnSAbwBQVVfeXFMUFhkc2Zrampwb1Qtdm5USk9sbmpDYVJJYnp1dnIxQVpnZlhwalpGUFpZbEg5NmZMVVR6WlFDcUVTbkJweUxHaWUyQTZVV2JFQmFKbXVGMVNvZHFlOXVMXzZ5RXBhMFRsbVRrMnZvWkVqVGU1OWNMTy0yNmdkek5Mb2hBaFZERGJ4QVdVWnFDQXhUOFcwWklBbEkxbFNnaVJlY3Y5dkJ0SjNYeERwVlRmcnIyN1V6NE5zdGRRMlc?oc=5",
+   "published": "2026-12-27T13:10:50+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": []
   },
   {
    "title": "Gold prices fall by Tk 1,575 per bhori in Bangladesh - en.bd-pratidin.com",
    "source": "Google News: Fed & dollar",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CLTJwMUllUkJDYm0ySW1tRVRmR0hXVm9CTmVZbmVRT3VLUkRNVkpiX3dwOXlJbmx2Mm1Wb0JMd2J6V0toN0lzY0VDMS1UY09CLTdtV3VUVTRkQVZIaV9qNA?oc=5",
-   "published": "2026-12-27T06:53:36+00:00",
+   "published": "2026-12-27T12:45:00+00:00",
    "sentiment": -1,
    "high_impact": false,
    "markets": [
@@ -12748,346 +12789,10 @@
    ]
   },
   {
-   "title": "Gold price rises by Tk1,575 per bhori after two consecutive cuts - The Business Standard",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXYybjBYaG5FMXAzaVQ0VHpuZUU3NlowWlh0V2pPUVBHV0pocUZ5YXgwZHd4TVFVX0dCTjd1T1o0dWJrZDc5b1FKSnctMTZZYXlSQ0N4ZG9BR0sxM1ZwdUlhNlllTnlVWmRPSVJRbkhHcmRPeVVDTTdkQWNoWHdyVDRDTjVqYnV0NVduWG8yU1NiWFVDcFNyUko0dnA?oc=5",
-   "published": "2026-12-27T06:50:15+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold prices fall in Bangladesh - Banglanews24",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nTXRkVWFsenRiMXV5WVFIODZfbDI3NDJaQ2thdFBSMEt4M2lzUzM0dm9fRGl0Q3dGZWZjR21tWUJwRDNqWkY4VnQtbk82Wmg2QmVmWWpSbUI5Nkp0dUVPcndJMWtxVU5hSkZr?oc=5",
-   "published": "2026-12-27T06:42:47+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Wall Street Forecasts 24% Gold Price Rebound in 2027 Despite Sharp Annual Decline - Hokanews - Howl.link",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OMEU2YlhxcmwyTm1XcVV3RDVaUGRLS3ZUSng1QWJNVkFwdDBjUUR2ZHdmYURuNHBUOWI0?oc=5",
-   "published": "2026-12-27T06:32:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold prices fall from peak, stores trade actively at the end of the year - Laodong.vn",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnBaRzI1cTZieG5HaVlpMEFiNy03Ynl1TFZRNUJZS2lxMDhINy1NQjhESERmeDBRN2VoWjFnMEN0YmF4QXlmd3U5UU9ZUnhLTEdteklfRVVVOUJnREd2S09kcUFmSnU1QUQ4WkhEYmVFc21zbFlYdEYwSW1ySWxweEpacHY1SUhQbmVrWTZPYS11OUhlb1RqZm5aTlVMMmFhMXo3SkJCQlliUnNXb0czOEFxSQ?oc=5",
-   "published": "2026-12-27T06:11:00+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - www.stonex.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjlzeGlaWE1mNXJUTjk2QUtxYU1QOEY0a1NsQm5fWGFlVTZkUHlyX0ZSMWx5ZWRueUNTcU1UMWVCdlBoTnRXUnExbHRneTlvLUNxLVNULWdKalM5Z3U2SFAyVUVaSE0tcTA0RzdraFNnWk1wT1NqaHkzOUpMR1NHSGNmaTJPQWItbmxfM0oxMFl0OExCc3RIVF94YjczeGREV3h5NDJZMGxpS1NXVUUxZHA1bXVRUQ?oc=5",
-   "published": "2026-12-27T06:02:10+00:00",
-   "sentiment": 0,
-   "high_impact": true,
-   "markets": [
-    "EURUSD"
-   ]
-  },
-  {
-   "title": "Dubai Gold Prices Rebound Ahead Of Festive Season As Bullion Gains - Mena FN",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFY2NjdsbFBXRzNOU3R3Y01ZVEFCck1BT2JrMWxMOWFzNzN6N2U2WV9YZ2NKTHBQUXZoUGp4OG4yTWFDUDU5UndFWVhJYmtab1plTDZ6MDlWcTVCQWVXbC1aOVplczNHcy1VSmpIb0UwaXR3c2E0ckx4YzNFeTRZSHpsVFZEYzFuMWtQQjlNWTN6N3UwWUNCcGdNTDI?oc=5",
-   "published": "2026-12-27T06:00:17+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Jaunpur (27 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5",
-   "published": "2026-12-27T05:58:05+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Lakhimpur Kheri, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZVnNMdjR5ME5Td1VSMWhkaWpTZ2VUVTRyREd0bjR4VkRpTUt0Sng2MUxLRnZpS1NINU94Tm1EeUFydXNWRVpkTHcxalV4cjJlb2gzZ0VFc2pzYW1YeTNYcHFidUFoQmJGb0U5Q3RCX281YmQwNHhoLUI1bw?oc=5",
-   "published": "2026-12-27T05:54:45+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold price declines by Rs1,000 per tola - The Nation (Pakistan )",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EYU5jUVZuWVpTcXBtQXkzZ2lvdk52STk5UklJQUpCdm1CYjVxdWVtaVhJV0FUdmpTdjNTRU5GWmJHTTVwd0U2TDNsWWN4anNYRzkwckpEcEhMR3JVTHhxVU9UY2RMSzlQS21kdUJlU1VpaWIzcXBNTGdB?oc=5",
-   "published": "2026-12-27T05:51:06+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Bongaigaon (27 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTUludGFXRXQ1SUI0NlBqd0E3ZGU4Q3llZ0tBR3pEVkY4eHZ0X09jYlRwRVU3cnNFdVE2a1NJVWVqbGRZVHh6azBIbXpmbElqd2F0ZGVTcXpDcndjOUxuNlYxX0ptZ0NLbWxKek5WWnAwVEJF?oc=5",
-   "published": "2026-12-27T05:49:17+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Pratapgarh, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HeVFxeFBkVGp3ajFWaE9PMmgtYk40SlB5dmRzamV0TEF2d05WVjNzRDNMa0Mxc0ZOcHNQaGNsRnhJNHNVX0laM3g1SnFpUEtaUTBfeHVJVlNxWG1WTjJ1bnZWWUhZNk9acGYwaGU3LVhBLVNF?oc=5",
-   "published": "2026-12-27T05:49:04+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch - Moneycontrol.com",
+   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
    "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb1UxcmpKX0w5VUhsdTRUenQ1ZXNvXzh5anRNZEc1NVYxbHd5LWlSUF9NbDFweWtKWUJQVTAteTFGZktEU2M4N2hLbGFQMjhtRURNWG5XQWhxWVlxQVFvbVdMV3BOOS0ySEw1VUJYTzA0WmpSWl84Y2J2YUJzamFJRWd5T3ZWVU5xdERXTkJnNzZxX3I1SXVMbW84VzhGdUFzSHRubTFDaFV0c1hjUGVqMXYwLXBSQ3JYa3JrYmU0V0gwWmZUTG9kZkpicjV3MDladmhqMWJ1cUVSTmgwQ3N6dzZHS2wwbVZo0gHuAUFVX3lxTE9CSTV6ZzJZMEFBaVpmLXROelhCcDJqYVBsVEptQmZ0MzFoTjMyei1QTGFCRk9YT1hhT1NUNWRZMkhkVFlQNUV4Rmg5Wks1VU1PaDlPdllta0M1LTNBSEVBakd3MXZ1eUNUYkR4bExuOENUN0U2T19PNlE4ZlNtcUhVTTBSckdQaDRDMjRyZnpWNE9NMWQ1ajJIc0pGbmFqNW56ZDNXdFVkM2xpVEVwX0ttd1d1dGdRUUhYNXdWdmpIZWc2SEVTYUxwRGJ3cWQ3ZUZOZGlwQnpCR09FbVFZVTZnSndlb1pJU19ta1RGeWc?oc=5",
-   "published": "2026-12-27T05:46:39+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Cooch Behar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
-   "published": "2026-12-27T05:32:12+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Bathinda (27 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVHFOVjdyc0Zud1daWmViaUhIb1MyTXBNNWdQVlFCZHY0dThPWmUteDhMZG1JbFplSF90VG8tbzFOeHZDUXNBVVZGd1FUaGpDSGFFeUhsejJTQnV4Z1puMEQzRnd0UHBrZEdfYjB5TGlSdw?oc=5",
-   "published": "2026-12-27T05:31:57+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Japanese Yen Short-term Outlook: USD/JPY Hits Four-Month Highs\u2014Breakout Rally Faces BoJ - www.stonex.com",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcGJwMXR0TmVfUzJPU2Y3Q05pR2Q1eUhMRUZwc0U5VnhBcDJkZGM3X3ljVnFJVzV0ZUlkcVlKYy04TV9RM0pHaUMteEh5Q24weFRYckhsZWdXNzRtektmQ0c5STU0TU9CVmFjV1dSTXA0QWxGR1FJMTFvNC15d2JRYjBjRVRpR0d1QkJIMFZNaFU5R2FHVjZONHhCdFFHODcxLTNKWmFDSkctVnNqUEIwMVN3eWVpX2c5YVpteG1sZFhrNlJTTEY1NldYY3FrcWs?oc=5",
-   "published": "2026-12-27T05:31:00+00:00",
-   "sentiment": 1,
-   "high_impact": true,
-   "markets": [
-    "USDJPY"
-   ]
-  },
-  {
-   "title": "Gold prices cut three days after hike - Jagonews24",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95OUwtNjVFdHBhUFRMYUlEb0t6YmJrdzNOQ2JsYlBjekYySXBQRW1STERGVnhyeG9YNDhiNklEOUpIYUFxRzlSWk1Wa0JaUHBtb3l0Zlc4SzlraFlNcmdn?oc=5",
-   "published": "2026-12-27T05:25:32+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Stocks To Watch: Avenue Supermarts, HCL Technologies, Infosys, Reliance Industries, Shree Cement, Tata Motors, Yes Bank - NDTV Profit",
-   "source": "Google News: Indian stocks",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa2FSc1BuejJXdVlDalIwRXlqYmYxVXFwNnBYdW5fNVZJNDVISFI3aXJjYmg3VHBPaTVpTy1FLS1IYTNUMjZxNkJmUUJHMWFPajliMlFDVkJvRDd2ODNZbzFMUGN0WGh1T3pDaXFJdFRsdEpDOXBfYkZ5TERZQmc0ZkNKSUJjZ2R5Zms0ck5pOUNjN0RLalMzcUVrX3c4OU1PbWZ2V1NJSzJFWHRnNUpCTkZxOUd3TWdaUDQ0NEwxTktGcnhma0JQWm9aTTFQWkVPN1dVX0dMdDFzWmZGNDFoNldlOEl6OGRObXZXdnRn?oc=5",
-   "published": "2026-12-27T05:16:29+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "RELIANCE",
-    "INFY"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Bijnor (27 Dec 2026) - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YaUd0NTFLYjE4M1R3NHc5NXRZRmhjcTc5M2l0bVo4blJSMDdVM1I4VkxwOTdhWjJUWUdldjVFdkd0YjB5Y2kzUTJlenV0cVdfWjIxeDlfdnpQWHJUMUpPZWQ3UThJNVRKXzJVQVh6bw?oc=5",
-   "published": "2026-12-27T05:16:19+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold price drops by Tk 1,574 a bhari to Tk 2,00,504 in Bangladesh - New Age BD",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0wzM3IybnNEUTFieE1oZUlsXzZsTFFNUFVreGZHX0RCWWFuaEJMbzZSU0lkR2M5MnN5Rmx1M0ZLTUs4aFFqZTFKS3ktUm1Qbk1mMF9UN0lBdERsWlMyMXo1UkZPVnl5bjk0Y1E4VHZYWU5GVDlmQmdpVTV4VG9wRGtBZjVtXzRCb3k0WTgxam1icnhQbVRKNEVqc3RhbnZZQXFER0xhelozTFU?oc=5",
-   "published": "2026-12-27T05:16:00+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Wall Street forecasts a positive outlook for gold prices in 2027. - Vietnam.vn",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pUjlTa3hQazZOa2t0R2JKYXRYVU52THVkZlRJcVkxRWZmZnpSbm44alBPN3pQSXN6Z1dOejUtRml1cW9URDJXMXVhZmNMVGdxelR0dVZfODJwN0psSWRaNHV3ampqblNSTEd4MlF4MkhFV3I3blN2VHJCSQ?oc=5",
-   "published": "2026-12-27T05:08:32+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Nifty 50 heads for first annual loss since 2015 | Tap to know more | Inshorts - Inshorts",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXZlZXMxdHBVVnZWblRyS00yTDc0R1NOemlQcXlXU2Q4LVBIaHBFbk1FSWE2MjRaVENoVUowU0xQWFo2YUR2aTZVOEZ0d2RGR3Z5eDEwZXdrTEJwak5CV01KRHBwaWE0bjRZbEpBeDF6RXRhbnd0ZmtxX19wYndEQmdfb1ZfZzVfdFg4Qk9sRVdDYmpL0gGaAUFVX3lxTE5WenpBMmp0ODlZYjkyZkZ1QUlLY0N1eUM5RDdBcnZxOGtIZHlWdnZZUFRkQmlOVUZZSTFFNjFXYTRoQ3hxYTRLMUJKYkE2akxTVFhvS2gyVHpnUHhPc250dmlVSHpZQjNOTWw1YVdXRmtrYW5TNFp1bjhHV3Q5UkxBM0lwa3BmalBFTnBBNUZTcHE5QjdmUUF4YWc?oc=5",
-   "published": "2026-12-27T05:06:50+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "NIFTY"
-   ]
-  },
-  {
-   "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5",
-   "published": "2026-12-27T05:01:47+00:00",
-   "sentiment": 1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold and silver rates today, 27 Dec, 2026 stable in Bengaluru and Chennai, check gold prices of 18K, 22K, ... - The Hans India",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalpEbXNvZVZHUkJVWEQybGFOdzQtRHIzWjJmOEs4elVXcjJIb0hKRHhVV0YtSlllblNsZkc2eWtZNVNnM2ZlYS1va3lnYUR5SmxIaTdmX1c5ZnZxVkYtT2hBNkZpU1NobUVSOUMyWnR0cDBEbEV5SXZjcmJaTmlzSTg2QTFSc2hjQ09OblNqQktWZjlrSUhFeFBUaWdyaWpUZUIyYmt0Y1o3RnA0Q0laRnVud0VyeW94NExTYU9zeUpoLXg2NTF3NXQtU3NJMzd1dTBOWjhpZkFfSWs2ZUJXWG5Sc2bSAeoBQVVfeXFMUGs2YVdKT21WVm9nbzJKcHFCTzNsb3RhNWtuMFFoM05NcW5kNjRhWTRqSGNRY1FveDdFMGN1bllKRlhxMmlfMWRKVjRfeVVKMTlQbkhjU0EzT2U1ZHdISE5GMk1LT3p1SThJcUNEVEtGb1NudjZWaHBPVkNwcXFJNXc3NzJQUFBLdmlsWjlYb250TGNTNzdtWTRXQ3hxamR6TWFLN2hwenRiekFPRGxEaG84ZmZsSkU2RkhKOEFyS3RaOUlNczl5QUFmQUMtT3o0NzBvYklmelJySU1FcXJubTdveDJIcV8zRnJn?oc=5",
-   "published": "2026-12-27T04:53:16+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold and silver rates stable today, 27 Dec, 2026 in Delhi, Mumbai, check gold prices of 18K, 22K, 24K - The Hans India",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5VdlZiVmJta1hISEVTSl9QNzg1T01oOFpabTdKQzEwSl9YUGhWeTVXRXk0bXgxdXJ0cy1JRkp1YzJXX0JQR0dTRGdxZjJMRlAyOUEzamVRWmc0NXNQS3IwNFBfX1JnZU1qNHJJWVAtbWVJTHNZX19yY0hHMGVpb1NqTmNLLWxQOUxOLWlmdWJzUGNoWFVxdDhxaWZrVlZ1a2RYeWdPTEJUN3ZITUZfSDNnOEtTMTMtU004QUcwZ1VGdEdPX1MyZE1ibWs2MFgwWklOdW5pcHfSAd4BQVVfeXFMTWh3dnppd3RTMUY2T2d3cEJIcWRNZDN0YlB1QnhCaVRJWUpncWZUQU9rZ01kcDBvYVNMb05Bb092eTk0cmt3bnpWQ0FVeld0RlJYU1RZUlNHeFUwR0hJUnIwVW5NR2E4OVRHb1dPVE9wU1JfT0dXc2xmOTVxNlFPRk5hQmdlc1JRUUNYNDY4bGdOSGtQaG9BTHVxUGhLVExUOVU3QndqRThFOTgya3FFNGpvc3R4TFJQd1RrUi1OQXg5TUZSLVplbGVTNTYyN1FLOUJ0d0JUYWlSNVlSUjBn?oc=5",
-   "published": "2026-12-27T04:49:41+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Boudh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5",
-   "published": "2026-12-27T04:40:47+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Gold Price Today 27th December 2026 24K Gold Above \u20b91.25 Lakh Silver \u20b91.50 Lakh - Sandesh",
-   "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVW85VEJwUVRPZU1YbWFzN0lhLVV0YzNYTWZWdllJZ2FIWHdKQnNJOEkwWUhRUUYybm9IZFNsNXBTY1dETk5HdjdOOTdDY2gwVk0yb2g4d2xwZ3RTQjNnUHBPNzJEWWxIUGtRYW9ISjVaV2w4RUJqdUxxcFZKN2gyMXJZUU85bzhIUmRiVkN5N2Fkd0NhNzNjRzM5eHVqUmprajNvdkx3U1Z1ckdhRnE5eVlaZTU4eVVI?oc=5",
-   "published": "2026-12-27T04:36:17+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss - Livemint",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSzVmNzI5bzhMUzZNRFh1c0pDMjNsUl80YVBrX3RvUHR3OGdnY2duSTdmR0NEdFZUSkZ2a1RDZ0R2eDNGTS05Qnp2VXh2Q0laWVgwQlRja2NYbjd1VldkMEZ3RGNUWmozWWxtbktxdHVjSHNya0FRVEdtSmYwbHpJNy1uYS1PSFJmZUVsM0xpT0ZITGtMbHBVcFdQUy1pT2FEUzZGeGlmSzhXQVNOMVpaeEF4cUJoQUFlMUd6MXZ3NGxjS1hXMkJYRU9FLUdrNXphWUh2TXVvMWJvTnJzaFE2S1dUendpTjhTNXhsWE1oVk1ITTlJUlcwN1BwMU50cHhQSGpJbzByeFlHVUM20gGSAkFVX3lxTE02V2h4NnVacDcwdHhzQ3gzb05MN1doM2hfNTdjVHpVcGRRU2VSOWtLVEw4OHJLdXpmOXBlVDJwbUs3dW55Ql8wQmUyQXByN0pmckRLOU0zLUNVeGFMTUJqcUtwQTh2Y3JGOW16QmRuakNZN2NUVU53alRnOUZKLWozZ3ZtcHBlSnRFRnVnWDNEYWtqYWZFZUZTN1NtYWRaYUFTQmJHZVAzdjZrcWtzM3B6MmROSzJoOEttS2Y2OHh4cXNESkItQzJkTURKa3VtRnR4aWJpVllxekxBUUJ1OHFET3IyS1ZWX3YzYWVjRU9XcEowSy02V2E4bDlaRjZQcTVWRnJxZnNVNHh4c0F2QjEwS0E?oc=5",
-   "published": "2026-12-27T04:32:58+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "RELIANCE"
-   ]
-  },
-  {
-   "title": "Flat market, wild year: The lesson 2026 offers for 2027 - The Economic Times",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWG93VXNWdmNrV05rTUc1cVdud0dTajJFQTBMVVkxUF9mZVVyUzA5UU51VHBLSFEwb25tME9TMTY4UlNmUElBNDFfT2ktcndmRnBwV2NOZVAzVDZmSWhuMW94N2xNMDhkS1h1Wk5Ya0FuQ044NVdLb0xPdWt3bHhwZzVJVGJJRDdtcXlLNUxPSnEtWkoxa0JiM0FJakJtdS0tdDJnN09teUlHQzFadXZSaDdlUlFZOHVYSlNuUTRnaWRLRWJDTGfSAcsBQVVfeXFMTVBHTGdaaEN5X0J5c3YtWTZ5X2pfbDJLSkhrX3BYWEVBMm5EYXl1QTJWZlFzVHN1dTZTTURGTmFYV0dIcUozdW4tN3J3S1FnWDVBV3VLWTFqa0lKbTlDRXEyNlRFM0ZfajRNenNCNEFnUURlSkxXdVBETjR2N0RpOENqSjNyakZaUEItQU1tWkNfZHU5S3F1Z2RzYkxVYzdVWUNTb2JNaEFRM3hHMUtxanVnTTc3LVpjQm1NTmdHSGxTVk1rRkFFdU1TOXM?oc=5",
-   "published": "2026-12-27T04:30:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-   "published": "2026-12-27T04:30:00+00:00",
-   "sentiment": 0,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-   "published": "2026-12-27T04:20:35+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": []
-  },
-  {
-   "title": "Gold prices fall in Bangladesh market - Somoy News",
-   "source": "Google News: Fed & dollar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wb0p0XzJaOEtkWmcyWHRvSUQ2MldDbW5LaXloNFVXQ0JCb291V2pvd0hvQjhSS2JpX0EwNFN5SVdEbEFqMXE4SnBxcGh0ZGtLYTVvMjV6LXF4MWFWRlZqaVZYZGpnTHNzSGRr?oc=5",
-   "published": "2026-12-27T04:14:05+00:00",
-   "sentiment": -1,
-   "high_impact": false,
-   "markets": [
-    "XAUUSD"
-   ]
-  },
-  {
-   "title": "BSE SENSEX Sinks 786 Points to 82,179.20 as Fed Rate-Hike Fears Hit IT and FMCG Stocks - BBN Times",
-   "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmNabVFpc1NQdGh1Uk5lNFpLS2RCY2ZHM0RZRXVoNk56OGw3ZGNmWmo1emF2NDMzUmJHODVtR0dsbnBKSzFTYnJvQTlxVzFUZjVxTVdYeThvTjEzWDltRDVDTjg4Mm5ySXVYZEViRE14TDFnQ1JISnBxb0JpaExEYWRtdGFPdFI4dDlJUG9WQ0VGWFh6aUhraHRmZHNzRWdMS1JROTBTbEg1R0pYTURXaTl0aTZiSG9LWmQydVdR?oc=5",
-   "published": "2026-12-27T04:12:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2ZjVGpITlltbHk4RjFVOWtmaHZwRldZbGp2N3FmdjFQbGdMVGdOUDJJWW5meXNldEpSellGN3hhSi1KOUhNTXNobm9oaE5MRFFuSkFNWG92eHhxZnBfRFUyYmN3Rmc4UEtsVWJ4YzFaNE8yeV9lU21aaElIdE9ob25aY0tBbjNBQ3NzazlRdHh0UG9iWGg2RkVmSzZWb09kWEVJYTBBaEc?oc=5",
+   "published": "2026-12-27T12:42:52+00:00",
    "sentiment": -1,
    "high_impact": true,
    "markets": [
@@ -13100,19 +12805,159 @@
    "usd_news": true
   },
   {
-   "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-   "source": "Economic Times Markets",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-   "published": "2026-12-27T04:12:20+00:00",
+   "title": "Gold Price Forecast: Gold, silver prices likely to remain volatile this week amid thin holiday trading - The Times of India",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWQ3OGlTamtKQWhWTTJfcmFvVWw0MmgzUFZQdnNfaFNjNkZHSjJfWXZFbjdoMkxzbkFGMWthRnRGV0RSZTl4Z3pMaldKU191UHhuQTZZNjdCbG1CdWhZTVFPVDREd3lRRmtObEVqRk5IeUhIRk5qWURybkVFNVFIOFljX0lvRFlienU2bVBBcnF0OG56aXB2b2VnaFdPNzAyclFvN3A2dVpkanFKVTZoQ2VVWk1qRFhyWnVLRkFDdjZ5N0ZkZTFOMGRQQ2Z6eFlHZm04aHh3dUt0UXdjV2VVanNuZVpqM2h2NV9iREFTNzVXMk1MX2V2MFd3?oc=5",
+   "published": "2026-12-27T12:41:00+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "NCLAT orders SBI to share \u20b9322.65 crore Jet liquidation funds - NewsBytes",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWREcE84d012UXZVTTVPem9wS1lMSDdERUNDbmplSlVsc0s2N09nMnl2UDdEMVh5cC0wMWpYa3hOX18zejhOckNCcXIwV0FfY0xJQ1FabEIxbzNyRjFob195QkdteGgtajNpVzZ5WDFEMG45bS1OVmx5SzJYa2pVVFNsUXBvM3lLZlBBMzNYdG0zQ0Z4YkNfRmV6VkFTSzluQzNJb0toRXY1Y1puTEE?oc=5",
+   "published": "2026-12-27T12:39:55+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "SBIN"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Cooch Behar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
+   "published": "2026-12-27T12:38:49+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Korba, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5",
+   "published": "2026-12-27T12:37:08+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Pratapgarh, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HeVFxeFBkVGp3ajFWaE9PMmgtYk40SlB5dmRzamV0TEF2d05WVjNzRDNMa0Mxc0ZOcHNQaGNsRnhJNHNVX0laM3g1SnFpUEtaUTBfeHVJVlNxWG1WTjJ1bnZWWUhZNk9acGYwaGU3LVhBLVNF?oc=5",
+   "published": "2026-12-27T12:21:58+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Bongaigaon (27 Dec 2026) - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTUludGFXRXQ1SUI0NlBqd0E3ZGU4Q3llZ0tBR3pEVkY4eHZ0X09jYlRwRVU3cnNFdVE2a1NJVWVqbGRZVHh6azBIbXpmbElqd2F0ZGVTcXpDcndjOUxuNlYxX0ptZ0NLbWxKek5WWnAwVEJF?oc=5",
+   "published": "2026-12-27T12:12:32+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "World 24h: Gold price plunges 33%, risk of facing new pressure in 2027 - Laodong.vn",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHJ2S19lbUJ5RHBpU0tjaGdWenMtMGxGa01sVjg4cUl1VDViVlU4RE9maVRVa051N2N6SUlyWDBORDloYjFFaWZJLU5EVTBIMVl0eFVtRzdNb2tfVHpLZml0Q0EyMnNpay1KRTFEd0xnYWhNNTlDY1ZDZ285QTFQRFhqSFRlR2M1TkNzNHc1X0Itek5BUFdUcUF4R3NnbTFtbHF2V09lejdNN2J6VFBoZ3BBbEFsSHBRZTFlclNQaWVEZEha?oc=5",
+   "published": "2026-12-27T12:00:00+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Gopalganj (27 Dec 2026) - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwS29fcHBrOUlzZVdwbGR2bndUSXRuc2h2NjR5Z0tsdDVibGhCaGVNUFo5LVhKeWV5dHZlUk5UWUFJTUVPcklreFA5VF82MGI4dzVrZ1hJSDBPN29pNzZ2dDhydWE3Mk50MU0yS0hNX0NZOFk?oc=5",
+   "published": "2026-12-27T11:55:00+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? - Livemint",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGMxR0FXeXR3YW9fWWluMjNGcUJJcjVVQ1NmYlpzb3lTWTljeGZveERvNXFuQThzVjZuQmgtU0JtVWtuSDRTWDhEUFQ3ZjBnSkpqTGFnVzE4VkhKZnV6WERFTjJucEota1lmZXh6YzVOQ1pLd044ZWJNZWRVckpTREhRQ29WZTVYbEtVcDZwak9kWEpvUVJEWEU2WmlfdGpHdFBlUUxSTU8wUWRsekFlQ2NtYjNCZkNwdExONERrVXU4LW1SbXFJWDNha0JPU0NTbGJyd0V1WU9yeUdyd0gxWk9ta2s3ejI2bkp1X3B5QkZOMG1Qa3oxTkhEUDBsNHgxQUZDekdtYWZhQdIBjwJBVV95cUxPSGtTRXZqWF9GWjcwZENrNWNqVENJb0lsVElsQXdUT1JyVlBtSlhTMEgxWXhKbHlFR1o4aTV4NmwwZENWaXlWVVNNdk1CUFZtdWMxM2RtYjVTOGFsbUVmNnBDdVJES1JhQ2d3Uk9VS05sMTNyOXJIN3IyVHo5cG1iWHhOYUt1LTBxRUlMQUdDZHh1dFRzZ1kyYWZRdDNEZ0dScjI0R183cWFNY0ZsaTNXZlhYTWwwbko3REV6N01jaVRxWXVramo5M1R6a29YVmRRV3lSbjRVZ0gzSTRWNkJzb2tmYXU4cnZvSDVMbUwwd3pLRWlpdkFYTmh6dDQ3WDhqM0JwZklkaE9uaWp0ZFkw?oc=5",
+   "published": "2026-12-27T11:48:23+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Ahead of Market: 10 things that will decide D-Street action on Monday - The Economic Times",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHI4ZHVmUVZxLUI4M1VyaU4yRHZWMy12UEFXRDJrSTFIWnpVaElrbnVLTm5TRW9fdjBXN3I4cDhXYVE0OVdlcFY2cFBVS0lrdUNLS0VuZTlKVVVBbzlnS3ZUQkMyT2ZDZjVPdGU2TUszZGFyVDlqdHZHRHNSNGdHVkVOR2NmaTE4SFU4WENhRG9DZFBMdEI5WFhoWERteHVBZGlBRWV0X3VDZEFoendhdjh2MWNPR3J6S2E3bjY4Y1lLa01paTU3aWJQNU9wWUJ0WG5OTUl1VFBUQdIB3wFBVV95cUxORHQwaGRKZWNFMXVUemRQQXFscVNqRHpqYXo2WThEeFNvYS1fbFJyaFhZNDJkbVlUdG5FY2h0SWtNZklIWW5CZ05jNmhIcno5RFlxUUV0SXd2NWdKeUYzanY4dXVLeHB5SS00aHJfd0NUUy14R3pvUUdWY3IzcVFqNjVUQW5Lb1RhcXNZalFNenZhRVdKMXp0eFM1WF9ZWUJwb084VVB4Njg0WlAxMmN5Zk9iZ1BmRW9QR0xLTHZRTmNreGJGd2puS3AzeWZCRVRJSFJkWTNmTExKQXJaVHFR?oc=5",
+   "published": "2026-12-27T11:31:01+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": []
   },
   {
-   "title": "Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times",
+   "title": "Convert Twin Finance Chilean Peso to Us dollar (CHLT to USD) - BeInCrypto",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JMXRGWWNCZjJLQ3lFY1JTUEVyei1BM1ZRU2tKV2U4aUNMVWVxb2JTLTdVREY1bkVPWWhZWGlRZ0RHaDNqVGVNTzFtRGw5dVYxYVVQd0FuaDNLanNIS05WWFF3dDY4OUp3ZWJqRTdFR3FmQQ?oc=5",
+   "published": "2026-12-27T11:26:17+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold Rate Today in Gwalior, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XTHhBVFNkRXZHSU1aTmo1UVlZb0ZSY2o5T2piSE1PM1A3LXkxbkFmaVBxRGJNREZDYVRKR0VtNGtZYTk5QVdLYmZqQ01GSjJGOWYzQ013QjhSMXpZaXk2eENrSnE0bzBlWm5yMEwtdjU?oc=5",
+   "published": "2026-12-27T11:20:29+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
    "source": "Google News: India markets",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjgtZnZNX0pUSVN2aExHeTFHOWlOT2h6NFViV2hjYUNUaVJUcjdxdTd1dDdzQ3puUGVEVUJxMkNvdXNTMUFialg3ZUVKMzdkb0Z5YTVPWVlEeEpnVFJuN3M1eThkNlBlS2xXVGVHMkhweFlwQVVtclRsb0dhN3RfdDBISkdObVZMM2VtZDJQM2hxTHgzOWt1YV9zQzJWcXA3RVhENnh1RHYzRXEzRXhhbGlINEJxdzdOLVRyd3djal85cnBXMHl6aUpFeVlXWXNoMXJXZHJhNHN6N0JUVUlLLTI3SXdaVHZNb1lrWWtaR3fSAfYBQVVfeXFMUFREa0MwT3pRSHQ2M20tVXlFVW1Qdm4yRmxoWEcwTmVOSk9SZEMxNDJoeXNLaDNRVExXenZfaTd3Yzd2Z1BteFBzUDFrdlNPam53YXZGYko0dEp6Y0hib0ZFdWFhZDFHaGduOV9sWERQd2swdXdnNUNyWGZrYU14dEVYcEFDcWFPRUo2X2xuVTdMd2lGQllzSzJFTXBEakFadnMwbGF0RGFUcW5EQktwdUZmcHJwVXZJaWRfcC1KR3V1cWwzc3hNam1xUlRpaVM4VkhRemhzMm5xU2ZIMUlWSDJCTHlTSGx3X2pDTGtsWURVeHBYRVN3?oc=5",
-   "published": "2026-12-27T04:05:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
+   "published": "2026-12-27T11:09:56+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "These Nifty Pharma stocks rallied up to 163% in 2026 - NewsBytes",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF9ZMkoxamM3NWxmcEhtS0JuLVR6QVpBU05maXROVHowRHhUQWFGMV82V045Q2ZkY05pVTZqYnRqUDlKSkdxM2cwVnF1QTRSalFYdGp0TFZPMmV0YTJVYkNXTzlnT1V5anpqcDhkeFZVaWNsR2pUZDVVSmVHdVZKRzdGdGd5THB5LW5CVnRwNWVQVFZzV0Jmd0psemNVMWJJTGZuYm1rdXU?oc=5",
+   "published": "2026-12-27T11:06:13+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": [
@@ -13120,10 +12965,195 @@
    ]
   },
   {
-   "title": "Gold price hits $4,390 as Ghana\u2019s export outlook strengthens - GhanaWeb",
+   "title": "Sensex, Nifty Extend Losing Streak Ahead of RBI Policy Decision - INDIA New England News",
+   "source": "Google News: India markets",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+   "published": "2026-12-27T11:04:05+00:00",
+   "sentiment": 0,
+   "high_impact": true,
+   "markets": [
+    "NIFTY",
+    "BANKNIFTY"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Kalahandi (27 Dec 2026) - Kotak Neo",
    "source": "Google News: Forex & gold",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXd4blg0VWJoWFlJRTEzdTNDVnAzN2pzZ2huYXpkRDBBNWpoUEdfdGdIWlc4eFRjVXBTaVdBQnRZZ2FrVGF4MzFXNGdhZktBY1hJZEliTHRiZzczeW1MRy11Yk1HbzhjcWdOLUdyWm1jYlZUdDRLTk02UmNNVFNuX0JLbTcyWGw1T09yMTg1dUZMaENRQXlxSllJaXZ2RmU2dmhJV1BIMHFCOFBlVGgtRG1CV183VVJYVWNrZVZ3STFfUXc?oc=5",
-   "published": "2026-12-27T04:03:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5",
+   "published": "2026-12-27T10:58:26+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Jorhat, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vRnRYVXgyYVEyM2p0OWR6WWdQQVEyclpsbVVDQlNJQkFwLVhBb2twWUxHN3pGOUVCT3ZpTkpGUmpyT1k0UG5XRjM0SE85Y2h1OHdtTlU1a3c4SUc1cU5EREU3NlB0OURhOFpPSmw3UQ?oc=5",
+   "published": "2026-12-27T10:55:47+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold price is the biggest bet by investors in 2027 - Laodong.vn",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUlYZl9MTktURmo3OWlHOVF2Y0JMWWpOUTI5c1hDWHRIRHZQZm44VTB0bjM0QWhlVUdOZ2dMZmZRTG1yUFZNa3gwWFZJakdIQ3F2MU9IeDBkSVZGRkhQT09rWlY0NU13a2VBTG8zS3FsUmtDOE94Q0NBRUpjZFVOVjlqNUxNcHZOMldXWnltU2h4R25pdS16SXhMeUMxOGRONXVPQkNjeDdjVEhG?oc=5",
+   "published": "2026-12-27T10:55:40+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Bargarh, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fbFlWQTNZN0NBNFd5elRDeGtCWFlRNzR2WVVieVFNTjBRNTQ3Vlp3cTFkTGx5MDloV2NTUFJ2U01zaS1RRlNCcGVoU2IxRVhtbjRNbjZ2WllxNFV2Rm5PZFhZRU41SWdqS3Z5MDlQUTE?oc=5",
+   "published": "2026-12-27T10:53:00+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Dhanbad (27 Dec 2026) - Kotak Neo",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTnptM1dpU3diV1hiUXF1dXJHeXlsZGdhLUpoMlFHYjN5Ty04ZU1LVkdrd2tpcm85SExtMHNkbm56U1dobXUxYjA4ZDFiaU44UnVwbWdkVXQyYllQaTlhT2x5cGxvOWFyY00tMzNOTTU?oc=5",
+   "published": "2026-12-27T10:52:05+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold prices rebound in Syria after Saturday\u2019s decline - \u0633\u0627\u0646\u0627",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wbWhEa01XVHZmaHpyT1lTd05qRU43c1FId3FZbVB2YThNN3pHTnlUelowLXljeVRmU0hVNUlVTVZMZEVCOElKeUZjWHU?oc=5",
+   "published": "2026-12-27T10:45:28+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Reliance Industries seeks nod for \u20b91.45 lakh crore RPTs and new business - scanx.trade",
+   "source": "Google News: Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzV0bnNBRGVqOWVYX0ZXdjQyVUF1dlVpaDVfQVBfQWpXejBHZ29ETUZPTFQyWjZUUERVbU5XcWZMMUh5V216RFR0aFA1NUI4NFd1Q0E4NHdqVm1VNGNzYWNHeXlzUWZaeEt5NTdXX3prajdaUElRclgyX2YtN1NZNllUYURNQmhDWkZXemtJcHJCcmtCVGVpSUhraGdySW5KTEstRHNqTzRxblpuTTBwcldGWQ?oc=5",
+   "published": "2026-12-27T10:32:10+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "RELIANCE"
+   ]
+  },
+  {
+   "title": "EUR/USD forecast: dollar eases as US data surprises fade at Christmas - www.stonex.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWNjM25RUEhqRTFqaHJEMGE1Ym1MVmFDZUNhbDJkNlpzUmhBeFhoS0ZJdXBMUFZWNU1aZEthWUFoeWRMR1FmVEhuNExUNUR5MUdhUUR3aTk2YS1rdFc2dTVIejNXUXdtUGRFOVFfSkdCR2ZLOWJyR0VCLWJGemZxVjFUcjV4N2dyWGRwRmJrcHVNTmh4M3FsS1ZTVHlpeHI0VmtncnhCRkxmSndaMXQzd2wyTVgwdkU?oc=5",
+   "published": "2026-12-27T10:31:07+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record - investingLive",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5",
+   "published": "2026-12-27T10:31:06+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold price at the close of the session on December 27: Solid price, low liquidity may amplify fluctuations - Laodong.vn",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNajUyNmxmMmRpX0xUTGwtZTNyaU9UdnhQeUZmcTcyQjlPdVdqRE9KbTNmWWxsRkw2OGM4YU5Qc09xX0JNSl9DVy04dlU3cWZmVmVrUVBfbXJDVzVrODVrbEpnRzBvdEZVVzc3UjE2R2dvREJWc2hwOFlzLXRMUnpoRzFaQTI2YzltSk1EMnh2NWh4aTZCcG9odjVPZHZ5eEZTaTFsME43ZmYyVzktcDg1alEzUHNkaVFjS1Q3ekxybG5UUUxFOHhzdmJjVXI?oc=5",
+   "published": "2026-12-27T10:28:26+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Exchange Rates: US Dollar, Euro And British Pound Today On 24 December 2026 - NileFM",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVFDcWtOTkp2ZlJ5TkctUmFGem8xcFBMRDJlaGduSzdGQ0dUOTJ0STNwM0FFMkd5eW4zREtQUTJVcUc4WXd3QkxBMXRnQzBwT0VVWVRnTkxKT0VGRkVEckNNWkRTUWgzYkE4ZlhNQm5YaGowT29HTlRQZ01mOUNsYjI4d0E2UzVKQkRUOHVnNXBhM1JBRTc0UURFZFpZUQ?oc=5",
+   "published": "2026-12-27T10:23:52+00:00",
+   "sentiment": 0,
+   "high_impact": false,
+   "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "usd_news": true
+  },
+  {
+   "title": "Gold prices today (December 27): Investors predict a sharp rise in gold prices next week. - Vietnam.vn",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2tFOGtWYkhMbEdIdVVieEwtV1NyWnZ5VmxtX2dZa0h2WkluRGpIY1NjWWRqZ1JCZVN5OVJ2Q2lnLUp6MFFjZDUtbUZuVm4xeXpFSkUtd1lkNk95bkJMR1hVRlF3OVRwUUx0cFVSWHVsQnhoc0gtcmtKWmRPaDR1WVpDVmlDSDNKdk1NSmNwUmp0T19zLTdWaVg3b2VuUDNhWk1GTA?oc=5",
+   "published": "2026-12-27T10:22:42+00:00",
+   "sentiment": 1,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnVqN2NxWFloUHJHN2FSQm1CRXZsSWFCd3o3eXdhMWEyc2lleklnM2p0QkRJT1pEWlNaZVdtTHlOelhoWVRuTzUzdFF3Tjl4YlJNenkyT2V6aHhKa3U0azFxVHYxOGFBSUhxSkJyLXVlclRLdm84SUVhbHZmbHBtdXdabW90NFJCMWpvdjhBeE8xc0lEQWR2QTlOel93eHM?oc=5",
+   "published": "2026-12-27T10:18:41+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "USDJPY"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
+   "published": "2026-12-27T10:12:45+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold price drops by Tk 1,574 a bhari to Tk 2,00,504 in Bangladesh - Dainik Shiksha",
+   "source": "Google News: Forex & gold",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHV5dXROOC10blg0dTVZLVg4MHU2ZThzTlNTaDhLREprYzVINDNSRExHeHFLQXlTRk5YWm9vbW1ia29ua1pQVzZTQ09DbWFkbzdjVWJKMGZmX3h3RU1QTXFjUTAyZkk2dmtKODd1U0FOM19iQ0tBaVlLRUlNLVhRZ1FTazBLUGh3Vkw2ZDB6ajVZalNGNk4zSEs1WEN1SzVzMUVIN3lta0RMbTQ?oc=5",
+   "published": "2026-12-27T09:55:14+00:00",
+   "sentiment": -1,
+   "high_impact": false,
+   "markets": [
+    "XAUUSD"
+   ]
+  },
+  {
+   "title": "Gold rate today in Hyderabad, December 27, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+   "source": "Google News: Fed & dollar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamI0OXNiZ0Jld3ZIYVNfQnQxZk9lX3ZBeVlwLXdtOUI5LWJuWVBmdzFBWW9sMHVsVlBvY21JbVBOUTNia2MtMlhYUjVHX193UGg3cFFDV0hsRC1oMjNSckR5OHFqZ3ZlNTRqYUxxUXVCWXRvVDlxSTJ1RHJYR0Y3UHFB?oc=5",
+   "published": "2026-12-27T09:33:07+00:00",
    "sentiment": 0,
    "high_impact": false,
    "markets": [
