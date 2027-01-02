@@ -1,27 +1,27 @@
 {
- "generated": "26 Dec 2026 16:28 IST",
- "stocks": 94,
- "split": "2023-12-02",
+ "generated": "02 Jan 2027 16:59 IST",
+ "stocks": 93,
+ "split": "2023-12-10",
  "cost_pct": 0.4,
  "stop_pct": 8.0,
- "nifty_cagr": 11.2,
+ "nifty_cagr": 11.4,
  "patterns": [
   {
    "name": "big_drop_bounce",
    "desc": "Falls more than 5% in a day while in an uptrend - sell after 5 days",
    "hold": 5,
    "train": {
-    "trades": 662,
-    "win": 48,
-    "avg": 0.1,
+    "trades": 657,
+    "win": 49,
+    "avg": 0.13,
     "edge": 0.23,
-    "t": 0.41
+    "t": 0.53
    },
    "test": {
-    "trades": 239,
+    "trades": 242,
     "win": 55,
     "avg": 0.44,
-    "edge": 0.76,
+    "edge": 0.73,
     "t": 1.38
    },
    "per_year_trades": 90,
@@ -35,52 +35,24 @@
    ]
   },
   {
-   "name": "gap_up_volume",
-   "desc": "Gaps up more than 2% on 2x volume and closes strong - hold 5 days",
-   "hold": 5,
-   "train": {
-    "trades": 344,
-    "win": 48,
-    "avg": 0.42,
-    "edge": 0.56,
-    "t": 1.13
-   },
-   "test": {
-    "trades": 212,
-    "win": 54,
-    "avg": 0.12,
-    "edge": 0.44,
-    "t": 0.33
-   },
-   "per_year_trades": 56,
-   "verdict": "YELLOW",
-   "best_stocks": [
-    "HAL (+6.4%, 8 trades)",
-    "TRENT (+4.2%, 7 trades)",
-    "ABB (+4.0%, 6 trades)",
-    "CHOLAFIN (+3.7%, 10 trades)",
-    "INDUSINDBK (+3.3%, 7 trades)"
-   ]
-  },
-  {
    "name": "golden_cross",
    "desc": "50-day avg crosses above 200-day avg - hold until it crosses back (max 250 days)",
    "hold": 250,
    "train": {
-    "trades": 407,
+    "trades": 401,
     "win": 35,
-    "avg": 16.02,
-    "edge": 7.44,
-    "t": 5.48
+    "avg": 16.05,
+    "edge": 7.4,
+    "t": 5.42
    },
    "test": {
     "trades": 153,
     "win": 29,
-    "avg": 0.35,
+    "avg": 0.18,
     "edge": -4.48,
-    "t": 0.24
+    "t": 0.12
    },
-   "per_year_trades": 56,
+   "per_year_trades": 55,
    "verdict": "YELLOW",
    "best_stocks": [
     "ADANIGREEN (+202.2%, 5 trades)",
@@ -95,27 +67,55 @@
    "desc": "RSI(14) below 30 (any trend) - sell when RSI(14) > 50",
    "hold": 20,
    "train": {
-    "trades": 1756,
+    "trades": 1717,
     "win": 46,
-    "avg": -0.37,
-    "edge": -0.84,
-    "t": -1.57
+    "avg": -0.34,
+    "edge": -0.78,
+    "t": -1.42
    },
    "test": {
-    "trades": 596,
-    "win": 61,
-    "avg": 0.89,
-    "edge": 0.82,
-    "t": 3.05
+    "trades": 591,
+    "win": 60,
+    "avg": 0.9,
+    "edge": 0.84,
+    "t": 3.08
    },
-   "per_year_trades": 235,
+   "per_year_trades": 231,
    "verdict": "RED",
    "best_stocks": [
     "VBL (+4.7%, 21 trades)",
     "POWERGRID (+4.0%, 16 trades)",
-    "SHRIRAMFIN (+2.4%, 30 trades)",
-    "INDIGO (+2.3%, 28 trades)",
-    "FEDERALBNK (+2.2%, 25 trades)"
+    "TORNTPHARM (+3.5%, 8 trades)",
+    "SHRIRAMFIN (+2.9%, 29 trades)",
+    "NAUKRI (+2.6%, 18 trades)"
+   ]
+  },
+  {
+   "name": "gap_up_volume",
+   "desc": "Gaps up more than 2% on 2x volume and closes strong - hold 5 days",
+   "hold": 5,
+   "train": {
+    "trades": 347,
+    "win": 50,
+    "avg": 0.55,
+    "edge": 0.65,
+    "t": 1.47
+   },
+   "test": {
+    "trades": 205,
+    "win": 53,
+    "avg": -0.02,
+    "edge": 0.28,
+    "t": -0.05
+   },
+   "per_year_trades": 55,
+   "verdict": "RED",
+   "best_stocks": [
+    "HAL (+6.4%, 8 trades)",
+    "TRENT (+4.2%, 7 trades)",
+    "ABB (+4.0%, 6 trades)",
+    "CHOLAFIN (+3.7%, 10 trades)",
+    "INDUSINDBK (+3.3%, 7 trades)"
    ]
   },
   {
@@ -123,83 +123,27 @@
    "desc": "RSI(2) below 10 in an uptrend (above 200-day avg) - buy the dip, sell when close > 5-day avg",
    "hold": 10,
    "train": {
-    "trades": 4348,
+    "trades": 4304,
     "win": 59,
     "avg": -0.21,
-    "edge": 0.04,
-    "t": -3.73
+    "edge": -0.0,
+    "t": -3.6
    },
    "test": {
-    "trades": 2103,
+    "trades": 2098,
     "win": 59,
-    "avg": -0.13,
-    "edge": 0.21,
-    "t": -1.79
+    "avg": -0.12,
+    "edge": 0.2,
+    "t": -1.71
    },
-   "per_year_trades": 645,
+   "per_year_trades": 640,
    "verdict": "RED",
    "best_stocks": [
     "JINDALSTEL (+0.7%, 79 trades)",
     "DIVISLAB (+0.6%, 79 trades)",
     "HINDALCO (+0.4%, 61 trades)",
-    "SBILIFE (+0.4%, 62 trades)",
-    "SHRIRAMFIN (+0.4%, 73 trades)"
-   ]
-  },
-  {
-   "name": "monday_buy",
-   "desc": "Buy at Monday's open, sell at Monday's close",
-   "hold": 1,
-   "train": {
-    "trades": 32265,
-    "win": 35,
-    "avg": -0.57,
-    "edge": -0.09,
-    "t": -48.79
-   },
-   "test": {
-    "trades": 14006,
-    "win": 37,
-    "avg": -0.41,
-    "edge": 0.05,
-    "t": -28.78
-   },
-   "per_year_trades": 4627,
-   "verdict": "RED",
-   "best_stocks": [
-    "TECHM (-0.3%, 497 trades)",
-    "HCLTECH (-0.3%, 497 trades)",
-    "POWERGRID (-0.3%, 497 trades)",
-    "INFY (-0.4%, 497 trades)",
-    "TCS (-0.4%, 497 trades)"
-   ]
-  },
-  {
-   "name": "ibs_low",
-   "desc": "Closes in the bottom 15% of its day range, uptrend - sell when it closes in the top 30%",
-   "hold": 5,
-   "train": {
-    "trades": 8142,
-    "win": 52,
-    "avg": -0.4,
-    "edge": -0.1,
-    "t": -11.32
-   },
-   "test": {
-    "trades": 4241,
-    "win": 54,
-    "avg": -0.31,
-    "edge": 0.01,
-    "t": -7.38
-   },
-   "per_year_trades": 1238,
-   "verdict": "RED",
-   "best_stocks": [
-    "WIPRO (+0.2%, 115 trades)",
-    "COFORGE (+0.1%, 163 trades)",
-    "ICICIBANK (+0.1%, 151 trades)",
-    "IOC (+0.1%, 131 trades)",
-    "TECHM (+0.0%, 151 trades)"
+    "CHOLAFIN (+0.4%, 91 trades)",
+    "SBILIFE (+0.4%, 62 trades)"
    ]
   },
   {
@@ -207,20 +151,20 @@
    "desc": "Buy at the open of the month's last trading day, sell 3 trading days later",
    "hold": 3,
    "train": {
-    "trades": 7974,
+    "trades": 7888,
     "win": 50,
-    "avg": 0.11,
-    "edge": 0.4,
-    "t": 2.67
+    "avg": 0.12,
+    "edge": 0.39,
+    "t": 2.77
    },
    "test": {
-    "trades": 3384,
+    "trades": 3348,
     "win": 45,
     "avg": -0.3,
-    "edge": 0.01,
-    "t": -5.28
+    "edge": 0.13,
+    "t": -5.25
    },
-   "per_year_trades": 1136,
+   "per_year_trades": 1124,
    "verdict": "RED",
    "best_stocks": [
     "VBL (+0.8%, 121 trades)",
@@ -231,24 +175,108 @@
    ]
   },
   {
+   "name": "ibs_low",
+   "desc": "Closes in the bottom 15% of its day range, uptrend - sell when it closes in the top 30%",
+   "hold": 5,
+   "train": {
+    "trades": 8085,
+    "win": 53,
+    "avg": -0.38,
+    "edge": -0.1,
+    "t": -10.8
+   },
+   "test": {
+    "trades": 4201,
+    "win": 54,
+    "avg": -0.3,
+    "edge": 0.12,
+    "t": -7.11
+   },
+   "per_year_trades": 1229,
+   "verdict": "RED",
+   "best_stocks": [
+    "WIPRO (+0.2%, 114 trades)",
+    "COFORGE (+0.2%, 164 trades)",
+    "ICICIBANK (+0.1%, 151 trades)",
+    "IOC (+0.1%, 131 trades)",
+    "TECHM (+0.0%, 152 trades)"
+   ]
+  },
+  {
+   "name": "monday_buy",
+   "desc": "Buy at Monday's open, sell at Monday's close",
+   "hold": 1,
+   "train": {
+    "trades": 31925,
+    "win": 35,
+    "avg": -0.56,
+    "edge": -0.09,
+    "t": -48.07
+   },
+   "test": {
+    "trades": 13764,
+    "win": 37,
+    "avg": -0.41,
+    "edge": 0.04,
+    "t": -28.51
+   },
+   "per_year_trades": 4569,
+   "verdict": "RED",
+   "best_stocks": [
+    "TECHM (-0.3%, 496 trades)",
+    "HCLTECH (-0.3%, 496 trades)",
+    "POWERGRID (-0.3%, 496 trades)",
+    "INFY (-0.4%, 496 trades)",
+    "TCS (-0.4%, 496 trades)"
+   ]
+  },
+  {
+   "name": "strong_close_atr",
+   "desc": "Big up day (> 1.5x ATR) closing in its top 10% - hold 3 days",
+   "hold": 3,
+   "train": {
+    "trades": 1154,
+    "win": 45,
+    "avg": 0.08,
+    "edge": 0.36,
+    "t": 0.74
+   },
+   "test": {
+    "trades": 721,
+    "win": 44,
+    "avg": -0.42,
+    "edge": 0.01,
+    "t": -3.58
+   },
+   "per_year_trades": 188,
+   "verdict": "RED",
+   "best_stocks": [
+    "ADANIGREEN (+3.9%, 18 trades)",
+    "JINDALSTEL (+2.1%, 20 trades)",
+    "ADANIPOWER (+2.0%, 18 trades)",
+    "AMBUJACEM (+1.9%, 8 trades)",
+    "DLF (+1.7%, 16 trades)"
+   ]
+  },
+  {
    "name": "bb_lower_uptrend",
    "desc": "Close below lower Bollinger band in an uptrend - sell at the 20-day average",
    "hold": 15,
    "train": {
-    "trades": 1338,
+    "trades": 1328,
     "win": 60,
     "avg": 0.08,
-    "edge": -0.2,
-    "t": 0.53
+    "edge": -0.19,
+    "t": 0.52
    },
    "test": {
-    "trades": 594,
+    "trades": 592,
     "win": 62,
     "avg": -0.04,
-    "edge": -0.0,
-    "t": -0.18
+    "edge": 0.0,
+    "t": -0.21
    },
-   "per_year_trades": 193,
+   "per_year_trades": 192,
    "verdict": "RED",
    "best_stocks": [
     "UNIONBANK (+3.1%, 17 trades)",
@@ -263,55 +291,27 @@
    "desc": "Uptrend stock (50 > 200 avg) pulls back to touch its 20-day avg and closes above it - hold 10 days",
    "hold": 10,
    "train": {
-    "trades": 2965,
-    "win": 50,
-    "avg": 0.29,
-    "edge": -0.04,
-    "t": 2.57
+    "trades": 2931,
+    "win": 51,
+    "avg": 0.33,
+    "edge": 0.02,
+    "t": 2.84
    },
    "test": {
-    "trades": 1387,
+    "trades": 1379,
     "win": 49,
-    "avg": -0.02,
-    "edge": 0.0,
-    "t": -0.12
+    "avg": -0.06,
+    "edge": -0.02,
+    "t": -0.36
    },
-   "per_year_trades": 435,
+   "per_year_trades": 431,
    "verdict": "RED",
    "best_stocks": [
     "TRENT (+2.6%, 58 trades)",
     "HAL (+2.5%, 33 trades)",
     "JINDALSTEL (+2.2%, 47 trades)",
     "POLYCAB (+1.9%, 33 trades)",
-    "DRREDDY (+1.8%, 40 trades)"
-   ]
-  },
-  {
-   "name": "three_down",
-   "desc": "3 down days in a row in an uptrend - sell after 5 days",
-   "hold": 5,
-   "train": {
-    "trades": 4985,
-    "win": 46,
-    "avg": -0.2,
-    "edge": -0.12,
-    "t": -3.28
-   },
-   "test": {
-    "trades": 2385,
-    "win": 47,
-    "avg": -0.31,
-    "edge": -0.01,
-    "t": -3.85
-   },
-   "per_year_trades": 737,
-   "verdict": "RED",
-   "best_stocks": [
-    "HAL (+0.9%, 90 trades)",
-    "PERSISTENT (+0.6%, 77 trades)",
-    "INDUSINDBK (+0.6%, 70 trades)",
-    "TATACONSUM (+0.5%, 78 trades)",
-    "TORNTPHARM (+0.4%, 101 trades)"
+    "DRREDDY (+1.6%, 41 trades)"
    ]
   },
   {
@@ -319,27 +319,55 @@
    "desc": "Narrowest range of 7 days, in an uptrend, then closes above that day's high - hold 5 days",
    "hold": 5,
    "train": {
-    "trades": 4110,
+    "trades": 4091,
     "win": 45,
-    "avg": -0.24,
-    "edge": -0.15,
-    "t": -3.41
+    "avg": -0.21,
+    "edge": -0.14,
+    "t": -3.05
    },
    "test": {
-    "trades": 1891,
+    "trades": 1871,
     "win": 45,
-    "avg": -0.31,
-    "edge": -0.01,
-    "t": -3.77
+    "avg": -0.35,
+    "edge": -0.03,
+    "t": -4.13
    },
-   "per_year_trades": 600,
+   "per_year_trades": 596,
    "verdict": "RED",
    "best_stocks": [
     "ADANIPOWER (+2.3%, 64 trades)",
     "ADANIENT (+1.2%, 58 trades)",
-    "TRENT (+0.9%, 63 trades)",
-    "PERSISTENT (+0.8%, 71 trades)",
-    "SIEMENS (+0.7%, 69 trades)"
+    "TRENT (+1.0%, 61 trades)",
+    "TATAPOWER (+0.8%, 52 trades)",
+    "PERSISTENT (+0.7%, 72 trades)"
+   ]
+  },
+  {
+   "name": "three_down",
+   "desc": "3 down days in a row in an uptrend - sell after 5 days",
+   "hold": 5,
+   "train": {
+    "trades": 4945,
+    "win": 46,
+    "avg": -0.18,
+    "edge": -0.1,
+    "t": -2.8
+   },
+   "test": {
+    "trades": 2357,
+    "win": 46,
+    "avg": -0.36,
+    "edge": -0.04,
+    "t": -4.57
+   },
+   "per_year_trades": 730,
+   "verdict": "RED",
+   "best_stocks": [
+    "HAL (+0.8%, 91 trades)",
+    "PERSISTENT (+0.6%, 78 trades)",
+    "INDUSINDBK (+0.6%, 70 trades)",
+    "TATACONSUM (+0.5%, 78 trades)",
+    "FEDERALBNK (+0.4%, 79 trades)"
    ]
   },
   {
@@ -347,55 +375,27 @@
    "desc": "Inside day, then close above its high, uptrend - hold 5 days",
    "hold": 5,
    "train": {
-    "trades": 3819,
+    "trades": 3807,
     "win": 45,
-    "avg": -0.22,
-    "edge": -0.14,
-    "t": -3.06
+    "avg": -0.21,
+    "edge": -0.13,
+    "t": -2.89
    },
    "test": {
-    "trades": 1703,
+    "trades": 1678,
     "win": 44,
-    "avg": -0.37,
+    "avg": -0.38,
     "edge": -0.07,
-    "t": -4.1
+    "t": -4.24
    },
-   "per_year_trades": 552,
+   "per_year_trades": 548,
    "verdict": "RED",
    "best_stocks": [
     "ADANIGREEN (+2.6%, 47 trades)",
     "ADANIPOWER (+2.4%, 59 trades)",
     "ADANIENT (+1.3%, 62 trades)",
-    "TRENT (+1.0%, 62 trades)",
-    "AMBUJACEM (+0.9%, 47 trades)"
-   ]
-  },
-  {
-   "name": "strong_close_atr",
-   "desc": "Big up day (> 1.5x ATR) closing in its top 10% - hold 3 days",
-   "hold": 3,
-   "train": {
-    "trades": 1156,
-    "win": 46,
-    "avg": 0.09,
-    "edge": 0.37,
-    "t": 0.76
-   },
-   "test": {
-    "trades": 745,
-    "win": 44,
-    "avg": -0.4,
-    "edge": -0.1,
-    "t": -3.5
-   },
-   "per_year_trades": 190,
-   "verdict": "RED",
-   "best_stocks": [
-    "ADANIGREEN (+3.9%, 18 trades)",
-    "JINDALSTEL (+2.1%, 20 trades)",
-    "ADANIPOWER (+2.0%, 18 trades)",
-    "AMBUJACEM (+1.9%, 8 trades)",
-    "DLF (+1.7%, 16 trades)"
+    "TRENT (+1.1%, 60 trades)",
+    "AMBUJACEM (+0.7%, 50 trades)"
    ]
   },
   {
@@ -403,20 +403,20 @@
    "desc": "New 52-week high on 1.5x volume - hold 20 days (or 8% stop)",
    "hold": 20,
    "train": {
-    "trades": 1213,
+    "trades": 1214,
     "win": 50,
-    "avg": 1.06,
-    "edge": 0.02,
-    "t": 3.85
+    "avg": 1.09,
+    "edge": 0.04,
+    "t": 3.93
    },
    "test": {
-    "trades": 592,
-    "win": 47,
-    "avg": -0.07,
-    "edge": -0.49,
-    "t": -0.21
+    "trades": 575,
+    "win": 46,
+    "avg": -0.18,
+    "edge": -0.54,
+    "t": -0.54
    },
-   "per_year_trades": 180,
+   "per_year_trades": 179,
    "verdict": "RED",
    "best_stocks": [
     "ADANIGREEN (+14.7%, 16 trades)",
